@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "source_files": 84,
+  "source_manifest_sha256": "b432a1f09900524f646878e8d69bf3bffb6e0ff5225fc6a5483115e3655264dd",
+  "cache_builder_identity_unchanged": true,
+  "plan_sha256": "22de01b04c2aad4978d894c08597f59ddf0fffbf2a65f39eec4b43c2c8b20395",
+  "plan_copy_note": "Server root plan6.md was absent; copied the unchanged pre-existing run snapshot using exclusive creation; no existing file overwritten."
+}

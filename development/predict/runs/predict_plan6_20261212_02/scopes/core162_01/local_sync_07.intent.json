@@ -1,0 +1,10 @@
+{
+  "files": {
+    "plan6.md": "88e7979b249fef1e9e7adc5b4f58fe1accb7f290716eb396a2669aa598927546",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/parallel_observation_01.json": "8c10d712aa4e87fad36a4970f0e4e8527afb8c8050f2dfedd3b5a1843d6b230d",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/inventory_05/core_progress.csv": "20d390cddc2149f88369fc48b888d7a7c7880c9c99a4d330ef42bd1dcc51c1b1",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/inventory_05/complete.json": "6c74becb78fa953c1ec13cbcc46699c3b3ee2195c467d58711c1d5ec9ef8399e",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/inventory_05/core_ledger.jsonl": "778036ced2e99d43825388ef8172eef8b2f59805d0b461b914639942e396cff1"
+  },
+  "purpose": "Actual 24-task concurrency evidence and verified 119-group partial inventory."
+}

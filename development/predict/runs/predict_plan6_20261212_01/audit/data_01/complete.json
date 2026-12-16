@@ -1,0 +1,36 @@
+{
+  "source_manifest_sha256": "16c93f938c98f04ce564c8ec9fdad8f4f0e3e2fb0d3f929866891964469c473d",
+  "audit_code_sha256": "e0e25938273a9e5964c6ac5370da8ef21ab3efa1f7665a2ff7c645f0fbbd5be6",
+  "python": "3.13.18 | packaged by conda-forge | (main, Nov 27 2026, 04:06:01) [GCC 15.3.0]",
+  "final_period_labels_read": false,
+  "files": 2112,
+  "raw_rows": {
+    "ETF": 5141521,
+    "IM": 27220273
+  },
+  "unit_checks": {
+    "IM": {
+      "training_session_median_implied_multiplier_quantiles": [
+        200.0,
+        200.0,
+        200.0,
+        200.0,
+        200.0
+      ],
+      "expected_multiplier": 200
+    },
+    "ETF": {
+      "training_session_median_implied_multiplier_quantiles": [
+        0.9999980112602446,
+        1.0,
+        1.0,
+        1.0,
+        1.0000190283559165
+      ],
+      "expected_multiplier": 1
+    }
+  },
+  "training_started": false,
+  "days_sha256": "68006417c3e52a4192de1b939e7a501bcbbe8646a6623892a3d39c233c5c6ebf",
+  "elapsed_seconds": 38.14949655532837
+}

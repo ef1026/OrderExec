@@ -1,0 +1,51 @@
+{
+  "regression": {
+    "best_rounds": 20,
+    "explicit_parameters": {
+      "n_estimators": 20,
+      "criterion": "squared_error",
+      "min_samples_split": 2,
+      "bootstrap": true,
+      "max_samples": 0.7,
+      "oob_score": false,
+      "ccp_alpha": 0.0,
+      "min_impurity_decrease": 0.0,
+      "max_leaf_nodes": null,
+      "min_weight_fraction_leaf": 0.0,
+      "max_depth": 12,
+      "min_samples_leaf": 200,
+      "max_features": 0.7,
+      "n_jobs": 4,
+      "random_state": 0
+    },
+    "resolved_parameters": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": 12,
+      "max_features": 0.7,
+      "max_leaf_nodes": null,
+      "max_samples": 0.7,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 200,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 20,
+      "n_jobs": 4,
+      "oob_score": false,
+      "random_state": 0,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "history": {}
+  },
+  "leaf_distribution": {
+    "trees": 20,
+    "training_rows": 713,
+    "unique_labels": 123,
+    "bootstrap": true,
+    "max_leaf_mean_error": 2.3592239273284576e-16,
+    "effective_weights": "bootstrap_multiplicity"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "positive_cases": 1,
+  "rejected_incomplete_or_failed_cases": 6,
+  "started_training_commands": 0,
+  "script_sha256": "4fa03f7687faf8eddeea701d979a006812e777dc85767f018fbfc914731b247b"
+}

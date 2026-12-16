@@ -1,0 +1,12 @@
+{
+  "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+  "statistics_definition": "2a319f3eebf09e212b329f14e7d6d7e14c36caa2484f3091debce34565d6a724",
+  "combinations": 16208,
+  "ci_strategies": 388,
+  "files": {
+    "comparisons.csv": "913c9486d55a504f01496b6f8fd2027b3a19281c0bd27f31bf9e7c827c7c64d6",
+    "all_point_contrasts.csv": "dbce1886bffeca4835eada9fab4734c1640a0c9282f8ed4ef3f8075bad28261d",
+    "summary.csv": "bf754131493e2c951aaf273302e126bb1c6384588ec7026aa6cd294654dfc368",
+    "grid.csv": "c323458e7acf60b5cbced19f244bcb488d019830c96faa92fc77f29ba20a9db1"
+  }
+}

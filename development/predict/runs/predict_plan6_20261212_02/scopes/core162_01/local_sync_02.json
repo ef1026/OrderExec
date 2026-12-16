@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "checked": {
+    "continuation_01": {
+      "source_manifest_sha256": "3ac37da5fbe65189f15a964f5e799c21f7415d59ac7fba7ce1f617c659f926eb",
+      "verification_sha256": "29bbd7fea0c3ba159e0fe0689d9e08b77a85fa4553a629d848bfc0594da5c486",
+      "launch": {
+        "pid": 3276174,
+        "command": [
+          "python",
+          "-u",
+          "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/continuation_01/source/continue_plan6_core.py",
+          "--run",
+          "development/predict/runs/predict_plan6_20261212_02",
+          "--scope",
+          "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+          "--attempt",
+          "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/continuation_01"
+        ],
+        "check_only_passed": true
+      }
+    },
+    "final14_01": {
+      "source_manifest_sha256": "d35817c13fb38f2fab579ceb2ff4a8478f12d8eb7ecc4c9735177c046312df35",
+      "verification_sha256": "9a62eade03d2a70f17c90f287c9b416e63627228c6c5bf794538726190bd39fc",
+      "launch": {
+        "pid": 3448348,
+        "command": [
+          "python",
+          "-u",
+          "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/source/continue_plan6_final.py",
+          "--run",
+          "development/predict/runs/predict_plan6_20261212_02",
+          "--core-scope",
+          "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+          "--final-scope",
+          "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01"
+        ],
+        "check_only_passed": true
+      }
+    },
+    "inventory_02": {
+      "states": {
+        "verified_completed": 57,
+        "live_worker_observed": 18,
+        "pending": 87
+      },
+      "receipt_sha256": "256c858ffcb04389c0797e0f16130a53015bfcc098451df56396f8b8a2021e0a"
+    },
+    "daily_dedup": {
+      "verified": 1860,
+      "released_bytes": 3200524288,
+      "receipt_sha256": "dd5c71b19e284e1775c648a7f6ec5b4a70d51ba6bc2ed8df0aa91f5acb83936c"
+    }
+  },
+  "large_models_and_caches_not_copied": true,
+  "all_experiments_complete": false
+}

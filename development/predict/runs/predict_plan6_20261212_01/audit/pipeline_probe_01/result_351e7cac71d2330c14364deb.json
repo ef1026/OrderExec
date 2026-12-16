@@ -1,0 +1,11 @@
+{
+  "task_id": "351e7cac71d2330c14364deb",
+  "family": "catboost",
+  "mode": "T2",
+  "symbol": "IM",
+  "seconds": 0.7158490857109427,
+  "worker_peak_rss_bytes": 899612672,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

@@ -1,0 +1,23 @@
+{
+  "base_admission_sha256": "cc4b8e37a8b59d77fc36d2b2d3def1d1464ae7732f0f5c4ccc6bd8c1a005f133",
+  "gpu_slots_per_device": 2,
+  "worker_cpu_affinity": true,
+  "evidence": [
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_01/audit/parallel_probe_01/complete.json",
+      "sha256": "b875e7968783728aeb4d70acd3a215368c772c081c0932e090a07c570013597e"
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_01/audit/physical_gpu2_probe_01/complete.json",
+      "sha256": "b875e7968783728aeb4d70acd3a215368c772c081c0932e090a07c570013597e"
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/audit/runtime_slots_tests_01.json",
+      "sha256": "4ea56fe3cb853ba5a73c9c563b03529444a7cefdef18877f04959045341d142f"
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/audit/resource_io_fix_01/complete.json",
+      "sha256": "ce90ece79580c012da1438798507b78df29791a1dcac94647601f63dc8dd6968"
+    }
+  ]
+}

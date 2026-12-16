@@ -1,0 +1,12 @@
+{"event": "waiting_core", "time_ns": 1797061950907714081, "expected": 162}
+{"event": "core_progress", "time_ns": 1797061950908843382, "completed": 53, "expected": 162}
+{"event": "stage_started", "time_ns": 1797061950909263902, "stage": "retire_completed", "pid": 3276179, "command": ["taskset", "-c", "248-251", "python", "development/predict/runs/predict_plan6_20261212_02/retention/source/run_with_retention.py", "--run", "development/predict/runs/predict_plan6_20261212_02", "--action", "retire-completed"]}
+{"event": "stage_exited", "time_ns": 1797061954487819356, "stage": "retire_completed", "returncode": 0}
+{"event": "core_progress", "time_ns": 1797061984489418034, "completed": 54, "expected": 162}
+{"event": "core_progress", "time_ns": 1797062224502106384, "completed": 55, "expected": 162}
+{"event": "core_progress", "time_ns": 1797062254503854682, "completed": 57, "expected": 162}
+{"event": "stage_started", "time_ns": 1797062254504670773, "stage": "retire_completed", "pid": 3397398, "command": ["taskset", "-c", "248-251", "python", "development/predict/runs/predict_plan6_20261212_02/retention/source/run_with_retention.py", "--run", "development/predict/runs/predict_plan6_20261212_02", "--action", "retire-completed"]}
+{"event": "stage_exited", "time_ns": 1797062257278448776, "stage": "retire_completed", "returncode": 0}
+{"event": "stage_started", "time_ns": 1797062557295294770, "stage": "retire_completed", "pid": 3454988, "command": ["taskset", "-c", "248-251", "python", "development/predict/runs/predict_plan6_20261212_02/retention/source/run_with_retention.py", "--run", "development/predict/runs/predict_plan6_20261212_02", "--action", "retire-completed"]}
+{"event": "stage_exited", "time_ns": 1797062559299338610, "stage": "retire_completed", "returncode": 0}
+{"event": "core_progress", "time_ns": 1797062589300886403, "completed": 58, "expected": 162}

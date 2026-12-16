@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "family": "gru",
+    "mode": "T1",
+    "symbol": "IM",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "device": "cuda:0",
+    "config": "A",
+    "seed": 0,
+    "stage": "smoke",
+    "maximum_epochs": 2,
+    "maximum_trees_or_rounds": 20
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model.pt": {
+      "bytes": 35825,
+      "sha256": "ce891066444fcc1676a84c5219e2d9562989f1d793b6246317ce6b6023b44f36"
+    },
+    "parameters_history.json": {
+      "bytes": 1814,
+      "sha256": "c37f4baafea9a95c491ecf1f353ea2e8cd92b124bfcf25a2fe1488f0bff1a510"
+    },
+    "preprocessing.json": {
+      "bytes": 12803,
+      "sha256": "f7188ddc755b116c64f748eb9da1c23bd82ddff38490df0dd829984477b72d0e"
+    },
+    "probe_predictions.npz": {
+      "bytes": 1255,
+      "sha256": "d10b3d41fbe710793fd7a49c70e9752fc001229d0a0fb467254091ccd77fadac"
+    }
+  },
+  "passed": true,
+  "symbol": "IM",
+  "family": "gru",
+  "mode": "T1",
+  "training_rows": 713,
+  "seconds": 0.8514236491173506,
+  "worker_lifetime_peak_rss_bytes": 1660477440,
+  "validation_reuses_training_dates": true,
+  "used_for_selection": false,
+  "physical_cuda_visible_devices": "2"
+}

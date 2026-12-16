@@ -1,0 +1,15 @@
+{
+  "manifest": "dbb2eeb55d362a91a80e187f5ef6bc88dceb2d0ccdb213e761ed2e9b2818db2a",
+  "partitions": {
+    "analysis/execution_validation/ETF": "2dc688d7f60ef30e7aa3ba3f0fbbe0bdab055260360a722801f626686b1cfb80",
+    "analysis/execution_validation/IM": "5937b17d70ee2cd683c5b8bad32bdde7a1ad3ab6a97b8a2e6df140571a1e2af5",
+    "analysis/historical_test/ETF": "ea7227c787cb29c27f8845ad770c62ba0c2ade6a23a71965366d64135a85f94b",
+    "analysis/historical_test/IM": "35ff5242a3e420e2716f462fcd974724765d794e4b4cdd771415266dda784057"
+  },
+  "released": "075586d438803e98983d8f7817a2d512abe82400c3965fb11b210acd4d4c66a0",
+  "run_id": "execution_plan10_20261214_01",
+  "totals": {
+    "execution_validation": 18900480,
+    "historical_test": 68934400
+  }
+}

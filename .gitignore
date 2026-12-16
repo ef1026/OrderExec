@@ -1,0 +1,11 @@
+# Exclude market data at every level, including documentation aliases.
+data
+
+# Local Python environments and system caches.
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

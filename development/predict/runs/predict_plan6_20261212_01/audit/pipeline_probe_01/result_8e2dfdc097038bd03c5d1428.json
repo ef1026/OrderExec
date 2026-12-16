@@ -1,0 +1,11 @@
+{
+  "task_id": "8e2dfdc097038bd03c5d1428",
+  "family": "tcn",
+  "mode": "T3",
+  "symbol": "IM",
+  "seconds": 6.015529030933976,
+  "worker_peak_rss_bytes": 2214686720,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

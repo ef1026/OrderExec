@@ -1,0 +1,30 @@
+{
+  "files": {
+    "plan6.md": "a6c9c27eaa61681036717485d16d5cce2e9c6dc87ff0b48fe5045b8fdaca2d12",
+    "development/maintenance/runs/legacy_prediction_retirement_01/intent.json": "3e7afd3bb6c5ce675de3a362f93c75074c7f5fd2a6ebb864508ce778972d4ad3",
+    "development/maintenance/runs/legacy_prediction_retirement_01/writer.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "development/maintenance/runs/legacy_prediction_retirement_01/authorization.json": "500a004359d9090d8bb96f8f6954c92640de5bd86d9db7c7385bf0d698f96379",
+    "development/maintenance/runs/legacy_prediction_retirement_01/complete.json": "d2379f90f31b3f06f9841cd98a7f0b6fb53cd16c7d144f49a9d063ce333ab2cb",
+    "development/maintenance/runs/legacy_prediction_retirement_01/operations_1797064773722840030.jsonl": "07011d69df44831fa91f04fb3a5ee849d4a1756f1b8ba9c576b5575714b59b62",
+    "development/maintenance/runs/legacy_prediction_retirement_01/process_check_1797064770142869490.json": "b79b9a94979a00f277d600be98a1244d3097735cc00255a2f2126479f5145189",
+    "development/maintenance/runs/legacy_prediction_retirement_launch_01/source_manifest.json": "0f368f2a40b22160d7029667371e54210d7100557723776aa9fa04e4a27a8acd",
+    "development/maintenance/runs/legacy_prediction_retirement_launch_01/run.log": "89b9db3a5c7b97f64c9cc42d4d31a08f26992f2e5d1b982e9d739f96adb87d6d",
+    "development/maintenance/runs/legacy_prediction_retirement_launch_01/launch.json": "e7f747acdc12814c6267e76ef4f8717654d3a8afb945b608f8148355b47f93a0",
+    "development/maintenance/runs/legacy_prediction_retirement_launch_01/source/retire_legacy_predictions.py": "ce0c6dbccc0a7a0a5ce18d1f7506ebdf825ab9802214bd0ced55b8df5b8ba384",
+    "development/maintenance/runs/legacy_prediction_retirement_launch_01/source/plan6_retention.py": "04e900c347c0cb13e58307a019c45aa6f7019d7c9b88805e3c26a3277f863dab",
+    "development/maintenance/runs/legacy_prediction_retirement_launch_01/source/__pycache__/plan6_retention.cpython-313.pyc": "67f1e5e010d9dc5845619628be788929f1a52ee652770eb524a2d53e32f5910b",
+    "development/maintenance/runs/legacy_prediction_retirement_postcheck_01/ridge_ETF.json": "f9e7fef4cc67b2068f49a6cfc0525da8ec667c14c45f0b8a74a365765d3e63e0",
+    "development/maintenance/runs/legacy_prediction_retirement_postcheck_01/ridge_IM.json": "19d7dd1d1d7a97d2b3da66dc60b8514957d6eda89906b9167ee94f0b7225381f",
+    "development/maintenance/runs/legacy_prediction_retirement_postcheck_01/complete.json": "36f9228dbb2cab16d589b186bce4320b0a2226c5a31418c63f63a8796e75f819",
+    "development/maintenance/runs/legacy_prediction_retirement_postcheck_01/mlp_ETF.json": "cc27173b75052bc2605e8ff473c433a6c2f1cb46c07ed4e7d8afc980556f8d89",
+    "development/maintenance/runs/legacy_prediction_retirement_postcheck_01/mlp_IM.json": "49db53ae8681f0f21105f439fa7ee9f1247b9938deb78ae5de8b42dc4b7479a2",
+    "development/maintenance/runs/legacy_prediction_dependency_01/source_search.json": "2c8c80bbfa25d289083adfa6af5ba47174a4a0df573202ad9b2a9a0be020415c",
+    "development/maintenance/runs/legacy_prediction_dependency_01/review.json": "1281d48acdfc9b7924f184fed7cd6e4fa47cff33473b7c65f349b3cdf5713ce2",
+    "development/maintenance/runs/legacy_prediction_retention_tests_01/complete.json": "71be10c26786dfeb4ce491480c4cbe87387b4a07d9c272ba59b9477fefb2c19c",
+    "development/maintenance/runs/legacy_prediction_retention_tests_01/tests.log": "610b1ef3d6ad42935f7af22e9547402ddeee38849ffa815c581c80b16d5fea39",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/inventory_04/core_progress.csv": "07021791856e58b841a6545a1fd1bbd91b9ba06c10200346dd75099648cd450f",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/inventory_04/complete.json": "fe0f0d6a307d62245ec6177dfaa4d94944be7b74114a3234186ff29136de768f",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/inventory_04/core_ledger.jsonl": "297ff8e80202ed7b0480ed0cf4d0172fb18e0aa159174fe0282bf5402d870868"
+  },
+  "purpose": "Verified local copies of legacy retirement evidence and core inventory 04; no training artifacts copied."
+}

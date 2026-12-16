@@ -1,0 +1,24 @@
+{
+  "task": {
+    "symbol": "IM",
+    "family": "transformer",
+    "pack": "P2",
+    "mode": "T2",
+    "horizon": null
+  },
+  "training_days": 469,
+  "training_rows": 484811,
+  "prepared_array_bytes": {
+    "x": 162896496,
+    "y": 23270928,
+    "valid": 2908866,
+    "weight": 3878488,
+    "sequence": 1419526608
+  },
+  "parameter_updates": 0,
+  "used_for_selection": false,
+  "original_IQR_rule_unchanged": true,
+  "forward_backward_batch": 256,
+  "seconds": 52.41403025109321,
+  "peak_process_rss_bytes": 16224051200
+}

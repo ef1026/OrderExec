@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "new_scheduler_pid": 139775,
+  "new_continuation_pid": 139851,
+  "interrupted_workers": [
+    {
+      "pid": 3929858,
+      "task_id": "fdf48654e71ac352bea98f81",
+      "start_ticks": 446458371
+    },
+    {
+      "pid": 4074957,
+      "task_id": "d438c8f00ca1f292d98a5236",
+      "start_ticks": 446522316
+    },
+    {
+      "pid": 4098380,
+      "task_id": "91a6c0cfb71c7e1644ef7892",
+      "start_ticks": 446550555
+    },
+    {
+      "pid": 4134207,
+      "task_id": "3c47191ccd40012da45ec369",
+      "start_ticks": 446593500
+    },
+    {
+      "pid": 122506,
+      "task_id": "a314d5ecb75b6bb1ac0e3766",
+      "start_ticks": 446697157
+    },
+    {
+      "pid": 124231,
+      "task_id": "237110d0cf462e4e7a5f0afd",
+      "start_ticks": 446698058
+    }
+  ],
+  "committed_manifests_preserved": 1719,
+  "scientific_code_hash_unchanged": true,
+  "runtime_policy_sha256": "c0d882115d8bdd935a87304c3fd2af08904a2d897b1525e3c85f9d8f575bdb19",
+  "completed_groups_after": 12,
+  "all_experiments_complete": false
+}

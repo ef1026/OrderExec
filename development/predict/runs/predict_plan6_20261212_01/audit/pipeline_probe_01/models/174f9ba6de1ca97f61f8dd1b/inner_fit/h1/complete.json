@@ -1,0 +1,81 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "IM",
+      "family": "xgboost",
+      "pack": "P2",
+      "mode": "T3",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "inner_fit",
+    "horizon_index": 1,
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "91a0f228aa274715d95b8eb689420b69663180f7ed6b7477bc5d32d02cb3e532",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "selected": null,
+    "device": "cpu",
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model_contract.json": {
+      "bytes": 307,
+      "sha256": "70211148ef63dc2f1d1b50adedc495fd027b9808b1b5024603fe795f7dfbb96b"
+    },
+    "models.joblib": {
+      "bytes": 27333,
+      "sha256": "03c3ae870121157f6a0c0f5da8536bece38ca41545fbbb096251e4ba9773d8d5"
+    },
+    "parameters_history.json": {
+      "bytes": 7896,
+      "sha256": "c110f285627e8a30b5830a54a68c14850584bc9f2d361090105636085499ad70"
+    },
+    "preprocessing.json": {
+      "bytes": 3415,
+      "sha256": "99ff47c7a0cc3433942f6de9c65e0f1976b35d6910b51e88d89d53963e45ad07"
+    },
+    "reload_probe.npz": {
+      "bytes": 49649,
+      "sha256": "5dbab7f1c7fdc19c458a602b3445970b5e793dbfc90e146d5e60bf0d1f2bcb8f"
+    },
+    "selection.json": {
+      "bytes": 174,
+      "sha256": "b377ae4c9d0c049aaab69fbe53ab266ea86eecccc8e5fb5986fbdf59285038c1"
+    }
+  },
+  "selection": {
+    "classifier": {
+      "rounds": 20,
+      "actual_fits": 1
+    },
+    "up": {
+      "rounds": 10,
+      "actual_fits": 1
+    },
+    "down": {
+      "rounds": 3,
+      "actual_fits": 1
+    }
+  },
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 776
+  },
+  "fit_rows": 704,
+  "seconds": 0.23440421652048826,
+  "reload_exact": true
+}

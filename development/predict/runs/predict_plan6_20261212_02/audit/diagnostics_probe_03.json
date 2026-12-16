@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "real_cases": 16,
+  "source_cases": [
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/e1b8f3a625f72f1569b99b32/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/74f8f3d0129537baf7027169/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/348d97ee53821a2381280442/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/351e7cac71d2330c14364deb/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/309952a0da09bf3795865d77/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/174f9ba6de1ca97f61f8dd1b/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/8e0a053076d5ad45fb5303eb/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/8e2dfdc097038bd03c5d1428/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/bc1199ccc48af2a7a16edb9b/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/816eb1b665752cf9bab74a84/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/d41c0680a0c70c5dfd47019c/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/ce87107eb257fb9f6fd7ff73/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/32335b9ac91cedb37e52e407/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/8258dcebe4c9ba3548f2f27a/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/calibration_pipeline_01/metrics/309952a0da09bf3795865d77/engineering_evaluation",
+    "development/predict/runs/predict_plan6_20261212_01/audit/calibration_pipeline_01/metrics/bc1199ccc48af2a7a16edb9b/engineering_evaluation"
+  ],
+  "incomplete_run_guard_passed": true,
+  "final_period_labels_read": false,
+  "exporter_sha256": "a3d97ae56f10f73bcac4a867a7aa66b8b0dd833cb3bb2a19cefbcdb643f2a104",
+  "full_final_export_executed": false,
+  "full_final_export_pending_all_4299_and_134_groups": true
+}

@@ -1,0 +1,32 @@
+{
+  "execution_fit": {
+    "ETF": {
+      "parents": 6072,
+      "skipped": 0
+    },
+    "IM": {
+      "parents": 6072,
+      "skipped": 0
+    }
+  },
+  "execution_validation": {
+    "ETF": {
+      "parents": 5520,
+      "skipped": 0
+    },
+    "IM": {
+      "parents": 5520,
+      "skipped": 0
+    }
+  },
+  "historical_review": {
+    "ETF": {
+      "parents": 20148,
+      "skipped": 0
+    },
+    "IM": {
+      "parents": 20116,
+      "skipped": 16
+    }
+  }
+}

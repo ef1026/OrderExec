@@ -1,0 +1,73 @@
+{
+  "attempt": "attempt_001",
+  "files": {
+    "selection.json": {
+      "bytes": 13863,
+      "sha256": "37be6a32cce8cb0db975879fd9f08cfb60e25b74fd71cb69b9906fe29c4a3679"
+    }
+  },
+  "finished_at": "2026-12-13T02:46:51.627900+00:00",
+  "host": "compute-host",
+  "input_sha256": "b4daa9c3e404a6de247ad0b39d5e0c14412a019da0f99663d71a4e807f5fd2fa",
+  "inputs": {
+    "upstream": {
+      "models/IM/F1/LSTM_s0": "837eac2cf4f9b2262399a2d02e50c67a9cb2272a5d977b233c9d77e6635cea8d",
+      "models/IM/F1/LSTM_s1": "07c7f31e439a9ebbbe97901055b7f399cf607a1eab95e12960723265e10af066",
+      "models/IM/F1/LSTM_s2": "62243834f81170810317ccc2d60db4a4676d0643d1322b6885a293c885c47683",
+      "models/IM/F1/MLP_J_s0": "b4fa62acfa04f517a01893ae174278cce2329f21a014cbc17ea675cdc01138e6",
+      "models/IM/F1/MLP_J_s1": "4d89e0241e8a42d81655f1b2d2fd8fb2cd9d01c362d2e5c60c814930e6a2d1d6",
+      "models/IM/F1/MLP_J_s2": "ea77f79567ce92d2ad99f423b329e48b7441e9deeb3a791d48e8e5dfc9647031",
+      "models/IM/F1/P0": "eb81ea11f68279f19c4aef75a491ba01412c3d63f94b91d9f5d4300ee854261e",
+      "models/IM/F1/P1_s0": "6006419ea322ed0873a1dccc2d92f2ab9b4ddd90f6e9e19d7e58211977ce5bd8",
+      "models/IM/F1/P1_s1": "5fa82e798cebcdf2324076153d72a98542b13d7975c8bced36fcc0dbc49b0d90",
+      "models/IM/F1/P1_s2": "bfa78b120f92879f2ee2a4ddcc66658079afb1d10e2bdec7fbc6931021eddce0",
+      "models/IM/F1/P2_s0": "b373a131594a7509331531c4d53ca7130c96beb16130f940dbe2cb3917b6f2bd",
+      "models/IM/F1/P2_s1": "9e2a5d8969af6618337f095b61ef457d17f4f45142feb8db7286a968e1e36572",
+      "models/IM/F1/P2_s2": "8ff215030995209d8e322ec468e2aae425ac543bf09997cd4dae5418dfbdda5d",
+      "models/IM/F1/P3_s0": "c929bd7a97abc2b58d0b86c2f57a7823629acdbc0e3b3a4347f00bcb7a619bae",
+      "models/IM/F1/P3_s1": "fb00c89ce69e6d5eb00a4c216e957780a71fe169e29162d1db3db1fcfb8e2627",
+      "models/IM/F1/P3_s2": "102ca81bab61537d83788ae18400609e8d7606b1537204c5f0d571e4e3f60df1",
+      "models/IM/F1/P4_s0": "7dd9df17551e3c492074491110acd6773d68a12dfd544857615e072945035e64",
+      "models/IM/F1/P4_s1": "571fce09b8d1305397b007857726619c9df0c4f1a7b0461cb28ce7fc459fc1c9",
+      "models/IM/F1/P4_s2": "694788c6051f65927eeb4258f4453e20ad703a0348691ab65fc5af34aa538475"
+    }
+  },
+  "pid": 3812943,
+  "process_started": "Sun Dec 13 00:59:27 2026",
+  "relative": "selections/IM/F1",
+  "result": {
+    "information_cutoff_ns": 1703861999900000000,
+    "p5": [
+      "LSTM",
+      "P2",
+      "P3",
+      "LSTM",
+      "P2",
+      "P0"
+    ],
+    "p6": [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "tolerance_ns": {
+      "1": 100000000,
+      "16": 1000000000,
+      "2": 200000000,
+      "32": 1000000000,
+      "4": 400000000,
+      "8": 800000000
+    },
+    "valid": [
+      694728,
+      690487,
+      681316,
+      710685,
+      688824,
+      630037
+    ]
+  },
+  "run_id": "predict_plan9_20261213_01",
+  "started_at": "2026-12-13T02:46:51.518309+00:00",
+  "task_id": "5ee045a78f0b4bdef49067e2"
+}

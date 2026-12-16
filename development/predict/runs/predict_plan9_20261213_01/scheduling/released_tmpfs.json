@@ -1,0 +1,23 @@
+{
+  "after": 377270939648,
+  "before": 273749917696,
+  "files": {
+    "/dev/shm/predict_plan9_20261213_01_extra_pt2ffpxa": [
+      27554406,
+      68,
+      38383689728
+    ],
+    "/dev/shm/predict_plan9_20261213_01_parallel_ljpz4k5z": [
+      27546255,
+      102,
+      47044419584
+    ],
+    "/dev/shm/predict_plan9_20261213_01_priority_F7_u2m80y_x": [
+      27546342,
+      34,
+      18092912640
+    ]
+  },
+  "freeze": "bf32658f2d2cbeb9d01ad81e94bc8e14f451fb8f92fc347ed0cb09bb1a14e130",
+  "time": 1797147800.947357
+}

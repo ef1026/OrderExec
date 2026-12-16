@@ -1,0 +1,53 @@
+{
+  "record": {
+    "protocol": "plan6_evaluated_weights_v1",
+    "task_id": "6949610d1d816da310d719ea",
+    "task": {
+      "symbol": "ETF",
+      "family": "residual_mlp",
+      "pack": "P2",
+      "mode": "T2",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false,
+      "task_id": "6949610d1d816da310d719ea",
+      "owner_queue": "C",
+      "queues": [
+        "C"
+      ],
+      "input_dim": 124
+    },
+    "created_ns": 1797059216307217970,
+    "strict_validation_passed": true,
+    "policy_sha256": "0ed00c012e396b4db8ab517263f588c43ce1d07851636c4c1c1f2d5ae07e3541",
+    "task_receipt_sha256": "5e2031a065fb11b04f1205d89bf9e34dff0518cde23bea8373ba9e7b445204af",
+    "members": {
+      "models/6949610d1d816da310d719ea/inner_fit/joint": {
+        "manifest_sha256": "6dce8fc97de6338ddcdb13d17de0d2908a95f629bb938c607fe0503073228179",
+        "attempt": "attempt_0001",
+        "removed": {
+          "model.pt": {
+            "bytes": 172797,
+            "sha256": "fd4cb0bb77f65d84329ecb7d0590a2eaec198536cbeffe4853bc4b8639fac537"
+          }
+        }
+      },
+      "models/6949610d1d816da310d719ea/outer_refit/joint": {
+        "manifest_sha256": "e0bd5a5d8500bdd773a343199fa5eddd0967eff167765db4b5b077e79d80a49a",
+        "attempt": "attempt_0001",
+        "removed": {
+          "model.pt": {
+            "bytes": 172797,
+            "sha256": "e599c83a3250d5139ec79156063adf20103a97fe4e107fe9e4b49d2f270693d1"
+          }
+        }
+      }
+    },
+    "scientific_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+    "reproduction": "Use frozen source, task identity, per-member preprocessing/selection/history, environment and data manifests; retrain into a new run and compare saved reload probes and daily statistics. A seed alone does not guarantee cross-device bitwise identity."
+  },
+  "record_sha256": "f39d69ba67590f7e2e6a2f4cc07c69e3e2e9d047057a74fe27852222d65dce19"
+}

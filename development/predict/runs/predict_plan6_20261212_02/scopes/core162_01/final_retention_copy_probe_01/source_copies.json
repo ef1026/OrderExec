@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/models/5294613364b1d9def59d102a/inner_fit/h2",
+      "manifest_sha256": "ed4c2f92dc72f2862e5840c0d86f5af44255dee55cec0f069f9aa7ea5a6617cd",
+      "weight": "model.pt",
+      "weight_sha256": "c5400d897f2226559834736b9f44e0c62ffb3792e0eca0da9103c53b97900205",
+      "source_task": {
+        "symbol": "IM",
+        "family": "mlp",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W1",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 2,
+        "seed": 0,
+        "sequence": false,
+        "task_id": "5294613364b1d9def59d102a",
+        "owner_queue": "D",
+        "queues": [
+          "D"
+        ],
+        "input_dim": 84
+      }
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/models/65c15cbe48cf9e366a1cb0d0/inner_fit/h2",
+      "manifest_sha256": "dbb9d055056eb0cf1905bf02e6a25bc04eb316571b05ceb59d3cf3459417a878",
+      "weight": "models.joblib",
+      "weight_sha256": "88f9aa331766995d785388b7103eeee6eefc096e017c075585b19a8746ae0fa4",
+      "source_task": {
+        "symbol": "IM",
+        "family": "lightgbm",
+        "pack": "P2",
+        "mode": "T3",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 2,
+        "seed": 0,
+        "sequence": false,
+        "task_id": "65c15cbe48cf9e366a1cb0d0",
+        "owner_queue": "C",
+        "queues": [
+          "C"
+        ],
+        "input_dim": 84
+      }
+    }
+  ],
+  "new_training_performed": false,
+  "formal_final_tasks_created": false
+}

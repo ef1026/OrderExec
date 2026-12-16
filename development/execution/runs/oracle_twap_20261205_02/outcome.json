@@ -1,0 +1,69 @@
+{
+  "candidates": [
+    {
+      "symbol": "ETF",
+      "scheme": "A",
+      "strategy": "ETF_A_g4_x2",
+      "gamma": 4.0,
+      "xi_scale": 2.0,
+      "eligible": true,
+      "validation_saving_bps": 0.45584882629387474,
+      "status": "candidate",
+      "evaluation_saving_bps": 1.0738596405282412,
+      "evaluation_cvar_delta_bps": -3.1581712621565785,
+      "evaluation_completion_delta": -0.00014889815366281312,
+      "evaluation_three_metrics_pass": false
+    },
+    {
+      "symbol": "ETF",
+      "scheme": "B",
+      "strategy": "ETF_B_g4_x1",
+      "gamma": 4.0,
+      "xi_scale": 1.0,
+      "eligible": true,
+      "validation_saving_bps": 0.16304957003890225,
+      "status": "candidate",
+      "evaluation_saving_bps": 0.413726046516207,
+      "evaluation_cvar_delta_bps": -1.0336410249373138,
+      "evaluation_completion_delta": -4.963271788760437e-05,
+      "evaluation_three_metrics_pass": false
+    },
+    {
+      "symbol": "IM",
+      "scheme": "A",
+      "strategy": "IM_A_g4_x1",
+      "gamma": 4.0,
+      "xi_scale": 1.0,
+      "eligible": true,
+      "validation_saving_bps": 0.9353029817827352,
+      "status": "candidate",
+      "evaluation_saving_bps": 1.3546017317712058,
+      "evaluation_cvar_delta_bps": -3.668002710473388,
+      "evaluation_completion_delta": -0.0001988466892027807,
+      "evaluation_three_metrics_pass": false
+    },
+    {
+      "symbol": "IM",
+      "scheme": "B",
+      "strategy": "IM_B_g4_x1",
+      "gamma": 4.0,
+      "xi_scale": 1.0,
+      "eligible": true,
+      "validation_saving_bps": 0.6655775324036002,
+      "status": "candidate",
+      "evaluation_saving_bps": 0.9220886100145536,
+      "evaluation_cvar_delta_bps": -3.704268862744457,
+      "evaluation_completion_delta": 0.0,
+      "evaluation_three_metrics_pass": true
+    }
+  ],
+  "successful_candidates": [
+    "IM/B"
+  ],
+  "figures": {
+    "validation_grid.png": "3baba2f80f68132eab12a4d70017c544f179c89672553321649ad6b2e77b49c4",
+    "selected_quality.png": "c972a90ddf5a9bb58a716b4cb0329a92bba032ce635e85df68196d887106b767",
+    "evaluation_grid.png": "8e6aedc908709a3293418d9679f27a78704ebde5e08cc01d96f6c6ffd43ad5e1",
+    "monthly.png": "0f711a52409698c0a98a574ecc559919dea499d0fcd67e5f9411de70102454e2"
+  }
+}

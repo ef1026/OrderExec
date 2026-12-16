@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "export_sha256": "33d4f120281fbe04694a8be1bb56e9eabfe1b4c7555250b9e36395004e74de1b",
+  "renderer_sha256": "5422521fc5a89b8f7cec74feb4efee14aaacf45c04d37df462b72e66ed5e2eb6",
+  "complete_three_fold_configurations": 49,
+  "common_two_fold_configurations": 50,
+  "horizon_rows": 894,
+  "quantile_groups": 12,
+  "all_experiments_complete": false,
+  "files": {
+    "report6_stage.md": {
+      "sha256": "8282d8c437958b83c4ce1fcdfafe96d9a863f87cef0591917e5eed4887aa05cd",
+      "bytes": 18251
+    },
+    "parameters.md": {
+      "sha256": "5e98932919c69ee4957beddf8bf1b2573c7e95864c232d17c6ca606cc71fc077",
+      "bytes": 2564120
+    },
+    "figures/IM_all_scores.png": {
+      "sha256": "2ab04ea3f88ae7885ce938040f149bcb962e0b0301c8ab646bb958c13ae338a8",
+      "bytes": 125818
+    },
+    "figures/ETF_all_scores.png": {
+      "sha256": "d19cf65c0536c4e2ee5bf168e4e7356b9a6131f21338dc2a235e31d030f4eabf",
+      "bytes": 120773
+    }
+  }
+}

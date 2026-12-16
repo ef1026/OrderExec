@@ -1,0 +1,23 @@
+{
+  "time_ns": 1797017112699629853,
+  "source_sync_passed": true,
+  "source_files": 90,
+  "cache_identity_unchanged": true,
+  "plan_sha256": "22de01b04c2aad4978d894c08597f59ddf0fffbf2a65f39eec4b43c2c8b20395",
+  "data1_available_bytes": 83959705600,
+  "data1_required_free_floor_bytes": 10737418240,
+  "data2_available_bytes": 1125614071808,
+  "requested_archive_path": "/data2/user/OrderExec_plan6",
+  "requested_archive_exists": false,
+  "requested_archive_writable": false,
+  "cfs_write_probe": {
+    "passed": false,
+    "path": "/data_cfs/user_orderexec_plan6_20261212/write_probe_03.bin",
+    "errno": 28,
+    "error": "[Errno 28] No space left on device: '/data_cfs/user_orderexec_plan6_20261212/write_probe_03.bin'"
+  },
+  "active_plan6_training_or_measurement_processes": [],
+  "formal_development_completed": 0,
+  "storage_admission_passed": false,
+  "preprocessing_rule_changed": false
+}

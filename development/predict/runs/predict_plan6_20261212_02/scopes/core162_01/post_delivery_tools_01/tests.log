@@ -1,0 +1,17 @@
+test_active_worker_rejected (test_plan6_final_retention.FinalRetentionTests.test_active_worker_rejected) ... ok
+test_delivery_evidence_change_rejected_before_deletion (test_plan6_final_retention.FinalRetentionTests.test_delivery_evidence_change_rejected_before_deletion) ... ok
+test_interrupted_deletion_can_resume (test_plan6_final_retention.FinalRetentionTests.test_interrupted_deletion_can_resume) ... ok
+test_kept_metadata_change_rejected (test_plan6_final_retention.FinalRetentionTests.test_kept_metadata_change_rejected) ... ok
+test_manifest_change_rejected (test_plan6_final_retention.FinalRetentionTests.test_manifest_change_rejected) ... ok
+test_missing_local_delivery_stops_authorization (test_plan6_final_retention.FinalRetentionTests.test_missing_local_delivery_stops_authorization) ... ok
+test_open_reader_rejected (test_plan6_final_retention.FinalRetentionTests.test_open_reader_rejected) ... ok
+test_release_and_repeat_preserve_original_evidence_but_not_loadability (test_plan6_final_retention.FinalRetentionTests.test_release_and_repeat_preserve_original_evidence_but_not_loadability) ... ok
+test_unregistered_missing_weight_still_fails (test_plan6_final_retention.FinalRetentionTests.test_unregistered_missing_weight_still_fails) ... ok
+test_false_memory_mode_or_partial_shape_rejected (test_plan6_memory_results.MemoryResultsTests.test_false_memory_mode_or_partial_shape_rejected) ... ok
+test_memory_sizes_derived_from_recorded_shape_and_dtype (test_plan6_memory_results.MemoryResultsTests.test_memory_sizes_derived_from_recorded_shape_and_dtype) ... ok
+test_unregistered_saved_prediction_array_rejected (test_plan6_memory_results.MemoryResultsTests.test_unregistered_saved_prediction_array_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.079s
+
+OK

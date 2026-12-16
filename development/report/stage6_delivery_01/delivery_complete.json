@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "files_verified": 38,
+  "all_experiments_complete": false,
+  "delivery_scope": "161 of 162 core tasks, seed0 development snapshot only",
+  "server_root": ".",
+  "local_root": ".",
+  "hash_manifest_sha256": "0eb8e5cb8df4758164327c2b673c70832f4f430cfead82bed66e3173d10edc7a",
+  "export_sha256": "33d4f120281fbe04694a8be1bb56e9eabfe1b4c7555250b9e36395004e74de1b",
+  "render_sha256": "d07f98e080ebef5811a0c75f7c991657cca71bf4440f256ab82c1bb62509d5bc",
+  "numeric_audit_sha256": "af16e68a8f280a0b3e17fee0e97d8fac6bfea6f9747c9e90f7bb53e8d80694a6",
+  "visual_review_sha256": "e35e5afc4ea69e97633533d66d4d4e0d696b890aabbe5afca08e1f7c1d78321d"
+}

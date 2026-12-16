@@ -1,0 +1,21 @@
+{
+  "config_sha256": "5a3698993ed9805d11f5bc923da3eb16bdd3bd9719f4bfeee9f5618b9f749343",
+  "decay": null,
+  "epochs": 10,
+  "fit_id": "IM_B_E8_main_blind_s2_cd4d469b63ead1f0",
+  "folder": "fit/signal_rl/IM/IM_B_E8_main_blind_s2_cd4d469b63ead1f0",
+  "historical": false,
+  "input_group": "E5",
+  "method": "signal_rl",
+  "method_id": "E8",
+  "parameters": {},
+  "policy_seed": 2,
+  "predictor_id": null,
+  "predictor_seed": null,
+  "registered_decay": null,
+  "scheme": "B",
+  "source": "blind",
+  "source_kind": "blind",
+  "symbol": "IM",
+  "variant": "main"
+}

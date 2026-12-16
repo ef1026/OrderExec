@@ -1,0 +1,60 @@
+{
+  "best_epoch": 2,
+  "best_validation_loss": 2.083832999368744,
+  "epochs_executed": 2,
+  "early_stopping": true,
+  "history": [
+    {
+      "epoch": 1,
+      "training_online_loss": 2.377138614654541,
+      "validation_loss": 2.0965756502364385,
+      "seconds": 0.19597078766673803
+    },
+    {
+      "epoch": 2,
+      "training_online_loss": 2.356762170791626,
+      "validation_loss": 2.083832999368744,
+      "seconds": 0.05823269300162792
+    }
+  ],
+  "parameter_count": 7685,
+  "architecture": "MLP(\n  (network): Sequential(\n    (0): Linear(in_features=84, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=32, bias=True)\n    (3): ReLU()\n    (4): Linear(in_features=32, out_features=5, bias=True)\n  )\n)",
+  "decay_groups": {
+    "decay": [
+      "network.0.weight",
+      "network.2.weight",
+      "network.4.weight"
+    ],
+    "exempt": [
+      "network.0.bias",
+      "network.2.bias",
+      "network.4.bias"
+    ]
+  },
+  "initial_state_sha256": "dda53ed9b9e64936c368afacbffdff00e45eea4ba9b76e222fdd4f12cd9abd80",
+  "state_sha256": "9503f73b6b07f424be75675ce8490cb121b5df6039c636a84bd200417308bf71",
+  "optimizer": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": false,
+    "capturable": false,
+    "differentiable": false,
+    "fused": false,
+    "decoupled_weight_decay": true
+  },
+  "effective_batch_size": 1024,
+  "microbatch_size": 1024,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "gradient_clip_norm": 1.0,
+  "gradient_norm_accumulation_dtype": "float64",
+  "peak_cuda_allocated_bytes": 69452800,
+  "peak_cuda_reserved_bytes": 71303168
+}

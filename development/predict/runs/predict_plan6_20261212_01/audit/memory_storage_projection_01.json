@@ -1,0 +1,14 @@
+{
+  "retention": "memory_daily_exact_statistics",
+  "maximum_audited_ready_rows_per_day": 28534,
+  "maximum_prediction_array_bytes_per_day": 8217792,
+  "concatenation_peak_prediction_bytes_upper": 16435584,
+  "prediction_device_batch_rows": 1024,
+  "batch_float64_output_bytes_upper": 294912,
+  "remaining_full_run_model_projection_gib": 275.06124375951117,
+  "full_run_projection_with_existing_allowances_and_20pct_gib": 416.4734925114134,
+  "full_run_storage_available": false,
+  "bounded_launch_allowed_by_user": true,
+  "retain_all_models": true,
+  "iqr_rule": "unchanged_exact_zero"
+}

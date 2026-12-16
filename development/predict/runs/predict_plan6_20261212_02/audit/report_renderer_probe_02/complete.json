@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "synthetic_tests": 2,
+  "all_44_family_period_cases_and_88_baseline_rows_retained": true,
+  "all_22_acceptance_rows_retained": true,
+  "incomplete_run_rejected": true,
+  "report6_created": false,
+  "final_period_metrics_read": false,
+  "all_experiments_complete": false,
+  "files": {
+    "render_report6.py": {
+      "sha256": "dc4ca384e383fa36dc3d8b0a8c5659de24c622f807ed16e43d7b987f800d0c1c",
+      "bytes": 18739
+    },
+    "test_plan6_report_text.py": {
+      "sha256": "fe44a4dfb2dafada998681e11ed23d2ed0647b75b76db635a4a13133b85ef5ff",
+      "bytes": 3334
+    },
+    "tests.txt": {
+      "sha256": "5cdf669a3c0a701572148b05e7cb3e00b60927b97984cc1e728d5d39f122d706",
+      "bytes": 446
+    },
+    "guard.txt": {
+      "sha256": "c1103fe0851c6dd2ea900326623050c478ebeb63b2243b50cda579e6ae99df15",
+      "bytes": 598
+    }
+  }
+}

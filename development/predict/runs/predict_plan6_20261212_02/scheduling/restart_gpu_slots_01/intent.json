@@ -1,0 +1,13 @@
+{
+  "old_scheduler": {
+    "pid": 3926102,
+    "started_ns": 1797039019125659863
+  },
+  "old_scheduler_start_ticks": 446453816,
+  "runtime_policy_sha256": "c0d882115d8bdd935a87304c3fd2af08904a2d897b1525e3c85f9d8f575bdb19",
+  "reason": "Use two GPU task slots per physical card after measured reproducibility; RAM stays at 128 GiB.",
+  "scientific_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "committed_manifests_captured": 1719,
+  "completed_groups_before": 12,
+  "interrupted_uncommitted_members_will_restart": true
+}

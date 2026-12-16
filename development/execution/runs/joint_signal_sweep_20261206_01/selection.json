@@ -1,0 +1,735 @@
+{
+  "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+  "development_only": true,
+  "primary_fill": "queue",
+  "candidates": [
+    {
+      "unit": "ETF_A_E3_mlp",
+      "symbol": "ETF",
+      "scheme": "A",
+      "group": "E3",
+      "method": "mlp",
+      "kind": "model",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 11,
+      "robust": 1,
+      "selected": {
+        "gamma": 8.0,
+        "xi_scale": 2.0,
+        "grid_i": 5,
+        "grid_j": 3,
+        "strategies": [
+          "ETF_A_E3_mlp_s0_g5_b3",
+          "ETF_A_E3_mlp_s1_g5_b3",
+          "ETF_A_E3_mlp_s2_g5_b3"
+        ]
+      },
+      "failures": {
+        "mean": 37,
+        "tail": 15,
+        "completion": 9,
+        "quantity": 9
+      }
+    },
+    {
+      "unit": "ETF_A_E3_ridge",
+      "symbol": "ETF",
+      "scheme": "A",
+      "group": "E3",
+      "method": "ridge",
+      "kind": "model",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 13,
+      "robust": 2,
+      "selected": {
+        "gamma": 4.0,
+        "xi_scale": 2.0,
+        "grid_i": 4,
+        "grid_j": 3,
+        "strategies": [
+          "ETF_A_E3_ridge_s0_g4_b3"
+        ]
+      },
+      "failures": {
+        "mean": 35,
+        "tail": 15,
+        "completion": 8,
+        "quantity": 8
+      }
+    },
+    {
+      "unit": "ETF_A_E5_mlp",
+      "symbol": "ETF",
+      "scheme": "A",
+      "group": "E5",
+      "method": "mlp",
+      "kind": "model",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 12,
+      "robust": 1,
+      "selected": {
+        "gamma": 8.0,
+        "xi_scale": 2.0,
+        "grid_i": 5,
+        "grid_j": 3,
+        "strategies": [
+          "ETF_A_E5_mlp_s0_g5_b3",
+          "ETF_A_E5_mlp_s1_g5_b3",
+          "ETF_A_E5_mlp_s2_g5_b3"
+        ]
+      },
+      "failures": {
+        "mean": 37,
+        "tail": 14,
+        "completion": 9,
+        "quantity": 9
+      }
+    },
+    {
+      "unit": "ETF_A_E5_ridge",
+      "symbol": "ETF",
+      "scheme": "A",
+      "group": "E5",
+      "method": "ridge",
+      "kind": "model",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 11,
+      "robust": 1,
+      "selected": {
+        "gamma": 8.0,
+        "xi_scale": 2.0,
+        "grid_i": 5,
+        "grid_j": 3,
+        "strategies": [
+          "ETF_A_E5_ridge_s0_g5_b3"
+        ]
+      },
+      "failures": {
+        "mean": 36,
+        "tail": 16,
+        "completion": 8,
+        "quantity": 8
+      }
+    },
+    {
+      "unit": "ETF_A_None_oracle",
+      "symbol": "ETF",
+      "scheme": "A",
+      "group": null,
+      "method": "oracle",
+      "kind": "oracle",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 14,
+      "robust": 2,
+      "selected": {
+        "gamma": 8.0,
+        "xi_scale": 2.0,
+        "grid_i": 5,
+        "grid_j": 3,
+        "strategies": [
+          "ETF_A_g4_x2_g5_b3"
+        ]
+      },
+      "failures": {
+        "mean": 2,
+        "tail": 7,
+        "completion": 32,
+        "quantity": 32
+      }
+    },
+    {
+      "unit": "ETF_B_E3_mlp",
+      "symbol": "ETF",
+      "scheme": "B",
+      "group": "E3",
+      "method": "mlp",
+      "kind": "model",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 14,
+      "robust": 3,
+      "selected": {
+        "gamma": 4.0,
+        "xi_scale": 2.0,
+        "grid_i": 4,
+        "grid_j": 3,
+        "strategies": [
+          "ETF_B_E3_mlp_s0_g4_b3",
+          "ETF_B_E3_mlp_s1_g4_b3",
+          "ETF_B_E3_mlp_s2_g4_b3"
+        ]
+      },
+      "failures": {
+        "mean": 31,
+        "tail": 14,
+        "completion": 10,
+        "quantity": 10
+      }
+    },
+    {
+      "unit": "ETF_B_E3_ridge",
+      "symbol": "ETF",
+      "scheme": "B",
+      "group": "E3",
+      "method": "ridge",
+      "kind": "model",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 15,
+      "robust": 3,
+      "selected": {
+        "gamma": 4.0,
+        "xi_scale": 2.0,
+        "grid_i": 4,
+        "grid_j": 3,
+        "strategies": [
+          "ETF_B_E3_ridge_s0_g4_b3"
+        ]
+      },
+      "failures": {
+        "mean": 32,
+        "tail": 14,
+        "completion": 9,
+        "quantity": 9
+      }
+    },
+    {
+      "unit": "ETF_B_E5_mlp",
+      "symbol": "ETF",
+      "scheme": "B",
+      "group": "E5",
+      "method": "mlp",
+      "kind": "model",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 14,
+      "robust": 3,
+      "selected": {
+        "gamma": 4.0,
+        "xi_scale": 2.0,
+        "grid_i": 4,
+        "grid_j": 3,
+        "strategies": [
+          "ETF_B_E5_mlp_s0_g4_b3",
+          "ETF_B_E5_mlp_s1_g4_b3",
+          "ETF_B_E5_mlp_s2_g4_b3"
+        ]
+      },
+      "failures": {
+        "mean": 31,
+        "tail": 14,
+        "completion": 10,
+        "quantity": 10
+      }
+    },
+    {
+      "unit": "ETF_B_E5_ridge",
+      "symbol": "ETF",
+      "scheme": "B",
+      "group": "E5",
+      "method": "ridge",
+      "kind": "model",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 14,
+      "robust": 3,
+      "selected": {
+        "gamma": 4.0,
+        "xi_scale": 2.0,
+        "grid_i": 4,
+        "grid_j": 3,
+        "strategies": [
+          "ETF_B_E5_ridge_s0_g4_b3"
+        ]
+      },
+      "failures": {
+        "mean": 32,
+        "tail": 14,
+        "completion": 11,
+        "quantity": 11
+      }
+    },
+    {
+      "unit": "ETF_B_None_oracle",
+      "symbol": "ETF",
+      "scheme": "B",
+      "group": null,
+      "method": "oracle",
+      "kind": "oracle",
+      "selection_mode": "isolated_or_boundary",
+      "eligible": 8,
+      "robust": 0,
+      "selected": {
+        "gamma": 8.0,
+        "xi_scale": 4.0,
+        "grid_i": 5,
+        "grid_j": 4,
+        "strategies": [
+          "ETF_B_g4_x1_g5_b4"
+        ]
+      },
+      "failures": {
+        "mean": 4,
+        "tail": 13,
+        "completion": 35,
+        "quantity": 35
+      }
+    },
+    {
+      "unit": "IM_A_E3_mlp",
+      "symbol": "IM",
+      "scheme": "A",
+      "group": "E3",
+      "method": "mlp",
+      "kind": "model",
+      "selection_mode": "none",
+      "eligible": 0,
+      "robust": 0,
+      "selected": null,
+      "failures": {
+        "mean": 39,
+        "tail": 15,
+        "completion": 16,
+        "quantity": 16
+      }
+    },
+    {
+      "unit": "IM_A_E3_ridge",
+      "symbol": "IM",
+      "scheme": "A",
+      "group": "E3",
+      "method": "ridge",
+      "kind": "model",
+      "selection_mode": "isolated_or_boundary",
+      "eligible": 1,
+      "robust": 0,
+      "selected": {
+        "gamma": 16.0,
+        "xi_scale": 1.0,
+        "grid_i": 6,
+        "grid_j": 2,
+        "strategies": [
+          "IM_A_E3_ridge_s0_g6_b2"
+        ]
+      },
+      "failures": {
+        "mean": 38,
+        "tail": 14,
+        "completion": 17,
+        "quantity": 17
+      }
+    },
+    {
+      "unit": "IM_A_E5_mlp",
+      "symbol": "IM",
+      "scheme": "A",
+      "group": "E5",
+      "method": "mlp",
+      "kind": "model",
+      "selection_mode": "none",
+      "eligible": 0,
+      "robust": 0,
+      "selected": null,
+      "failures": {
+        "mean": 38,
+        "tail": 14,
+        "completion": 16,
+        "quantity": 16
+      }
+    },
+    {
+      "unit": "IM_A_E5_ridge",
+      "symbol": "IM",
+      "scheme": "A",
+      "group": "E5",
+      "method": "ridge",
+      "kind": "model",
+      "selection_mode": "isolated_or_boundary",
+      "eligible": 1,
+      "robust": 0,
+      "selected": {
+        "gamma": 16.0,
+        "xi_scale": 1.0,
+        "grid_i": 6,
+        "grid_j": 2,
+        "strategies": [
+          "IM_A_E5_ridge_s0_g6_b2"
+        ]
+      },
+      "failures": {
+        "mean": 38,
+        "tail": 14,
+        "completion": 17,
+        "quantity": 17
+      }
+    },
+    {
+      "unit": "IM_A_None_oracle",
+      "symbol": "IM",
+      "scheme": "A",
+      "group": null,
+      "method": "oracle",
+      "kind": "oracle",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 9,
+      "robust": 1,
+      "selected": {
+        "gamma": 8.0,
+        "xi_scale": 2.0,
+        "grid_i": 5,
+        "grid_j": 3,
+        "strategies": [
+          "IM_A_g4_x1_g5_b3"
+        ]
+      },
+      "failures": {
+        "mean": 0,
+        "tail": 0,
+        "completion": 40,
+        "quantity": 40
+      }
+    },
+    {
+      "unit": "IM_B_E3_mlp",
+      "symbol": "IM",
+      "scheme": "B",
+      "group": "E3",
+      "method": "mlp",
+      "kind": "model",
+      "selection_mode": "isolated_or_boundary",
+      "eligible": 1,
+      "robust": 0,
+      "selected": {
+        "gamma": 8.0,
+        "xi_scale": 1.0,
+        "grid_i": 5,
+        "grid_j": 2,
+        "strategies": [
+          "IM_B_E3_mlp_s0_g5_b2",
+          "IM_B_E3_mlp_s1_g5_b2",
+          "IM_B_E3_mlp_s2_g5_b2"
+        ]
+      },
+      "failures": {
+        "mean": 37,
+        "tail": 14,
+        "completion": 12,
+        "quantity": 12
+      }
+    },
+    {
+      "unit": "IM_B_E3_ridge",
+      "symbol": "IM",
+      "scheme": "B",
+      "group": "E3",
+      "method": "ridge",
+      "kind": "model",
+      "selection_mode": "isolated_or_boundary",
+      "eligible": 1,
+      "robust": 0,
+      "selected": {
+        "gamma": 16.0,
+        "xi_scale": 1.0,
+        "grid_i": 6,
+        "grid_j": 2,
+        "strategies": [
+          "IM_B_E3_ridge_s0_g6_b2"
+        ]
+      },
+      "failures": {
+        "mean": 37,
+        "tail": 14,
+        "completion": 12,
+        "quantity": 12
+      }
+    },
+    {
+      "unit": "IM_B_E5_mlp",
+      "symbol": "IM",
+      "scheme": "B",
+      "group": "E5",
+      "method": "mlp",
+      "kind": "model",
+      "selection_mode": "none",
+      "eligible": 0,
+      "robust": 0,
+      "selected": null,
+      "failures": {
+        "mean": 38,
+        "tail": 14,
+        "completion": 13,
+        "quantity": 13
+      }
+    },
+    {
+      "unit": "IM_B_E5_ridge",
+      "symbol": "IM",
+      "scheme": "B",
+      "group": "E5",
+      "method": "ridge",
+      "kind": "model",
+      "selection_mode": "isolated_or_boundary",
+      "eligible": 1,
+      "robust": 0,
+      "selected": {
+        "gamma": 16.0,
+        "xi_scale": 1.0,
+        "grid_i": 6,
+        "grid_j": 2,
+        "strategies": [
+          "IM_B_E5_ridge_s0_g6_b2"
+        ]
+      },
+      "failures": {
+        "mean": 37,
+        "tail": 14,
+        "completion": 12,
+        "quantity": 12
+      }
+    },
+    {
+      "unit": "IM_B_None_oracle",
+      "symbol": "IM",
+      "scheme": "B",
+      "group": null,
+      "method": "oracle",
+      "kind": "oracle",
+      "selection_mode": "complete_neighborhood",
+      "eligible": 37,
+      "robust": 15,
+      "selected": {
+        "gamma": 8.0,
+        "xi_scale": 2.0,
+        "grid_i": 5,
+        "grid_j": 3,
+        "strategies": [
+          "IM_B_g4_x1_g5_b3"
+        ]
+      },
+      "failures": {
+        "mean": 0,
+        "tail": 0,
+        "completion": 12,
+        "quantity": 12
+      }
+    }
+  ],
+  "ci_strategies": [
+    "ETF_A_E3_mlp_s0_g3_b3",
+    "ETF_A_E3_mlp_s0_g4_b2",
+    "ETF_A_E3_mlp_s0_g4_b3",
+    "ETF_A_E3_mlp_s0_g4_b4",
+    "ETF_A_E3_mlp_s0_g5_b2",
+    "ETF_A_E3_mlp_s0_g5_b3",
+    "ETF_A_E3_mlp_s0_g5_b4",
+    "ETF_A_E3_mlp_s0_g6_b3",
+    "ETF_A_E3_mlp_s1_g3_b3",
+    "ETF_A_E3_mlp_s1_g4_b2",
+    "ETF_A_E3_mlp_s1_g4_b3",
+    "ETF_A_E3_mlp_s1_g4_b4",
+    "ETF_A_E3_mlp_s1_g5_b2",
+    "ETF_A_E3_mlp_s1_g5_b3",
+    "ETF_A_E3_mlp_s1_g5_b4",
+    "ETF_A_E3_mlp_s1_g6_b3",
+    "ETF_A_E3_mlp_s2_g3_b3",
+    "ETF_A_E3_mlp_s2_g4_b2",
+    "ETF_A_E3_mlp_s2_g4_b3",
+    "ETF_A_E3_mlp_s2_g4_b4",
+    "ETF_A_E3_mlp_s2_g5_b2",
+    "ETF_A_E3_mlp_s2_g5_b3",
+    "ETF_A_E3_mlp_s2_g5_b4",
+    "ETF_A_E3_mlp_s2_g6_b3",
+    "ETF_A_E3_ridge_s0_g3_b3",
+    "ETF_A_E3_ridge_s0_g4_b2",
+    "ETF_A_E3_ridge_s0_g4_b3",
+    "ETF_A_E3_ridge_s0_g4_b4",
+    "ETF_A_E3_ridge_s0_g5_b3",
+    "ETF_A_E5_mlp_s0_g3_b3",
+    "ETF_A_E5_mlp_s0_g4_b2",
+    "ETF_A_E5_mlp_s0_g4_b3",
+    "ETF_A_E5_mlp_s0_g4_b4",
+    "ETF_A_E5_mlp_s0_g5_b2",
+    "ETF_A_E5_mlp_s0_g5_b3",
+    "ETF_A_E5_mlp_s0_g5_b4",
+    "ETF_A_E5_mlp_s0_g6_b3",
+    "ETF_A_E5_mlp_s1_g3_b3",
+    "ETF_A_E5_mlp_s1_g4_b2",
+    "ETF_A_E5_mlp_s1_g4_b3",
+    "ETF_A_E5_mlp_s1_g4_b4",
+    "ETF_A_E5_mlp_s1_g5_b2",
+    "ETF_A_E5_mlp_s1_g5_b3",
+    "ETF_A_E5_mlp_s1_g5_b4",
+    "ETF_A_E5_mlp_s1_g6_b3",
+    "ETF_A_E5_mlp_s2_g3_b3",
+    "ETF_A_E5_mlp_s2_g4_b2",
+    "ETF_A_E5_mlp_s2_g4_b3",
+    "ETF_A_E5_mlp_s2_g4_b4",
+    "ETF_A_E5_mlp_s2_g5_b2",
+    "ETF_A_E5_mlp_s2_g5_b3",
+    "ETF_A_E5_mlp_s2_g5_b4",
+    "ETF_A_E5_mlp_s2_g6_b3",
+    "ETF_A_E5_ridge_s0_g3_b3",
+    "ETF_A_E5_ridge_s0_g4_b2",
+    "ETF_A_E5_ridge_s0_g4_b3",
+    "ETF_A_E5_ridge_s0_g4_b4",
+    "ETF_A_E5_ridge_s0_g5_b2",
+    "ETF_A_E5_ridge_s0_g5_b3",
+    "ETF_A_E5_ridge_s0_g5_b4",
+    "ETF_A_E5_ridge_s0_g6_b3",
+    "ETF_A_g4_x2_g3_b3",
+    "ETF_A_g4_x2_g4_b2",
+    "ETF_A_g4_x2_g4_b3",
+    "ETF_A_g4_x2_g4_b4",
+    "ETF_A_g4_x2_g5_b2",
+    "ETF_A_g4_x2_g5_b3",
+    "ETF_A_g4_x2_g5_b4",
+    "ETF_A_g4_x2_g5_b5",
+    "ETF_A_g4_x2_g6_b3",
+    "ETF_A_g4_x2_g6_b4",
+    "ETF_A_twap",
+    "ETF_B_E3_mlp_s0_g3_b3",
+    "ETF_B_E3_mlp_s0_g4_b2",
+    "ETF_B_E3_mlp_s0_g4_b3",
+    "ETF_B_E3_mlp_s0_g4_b4",
+    "ETF_B_E3_mlp_s0_g5_b2",
+    "ETF_B_E3_mlp_s0_g5_b3",
+    "ETF_B_E3_mlp_s0_g5_b4",
+    "ETF_B_E3_mlp_s0_g6_b3",
+    "ETF_B_E3_mlp_s1_g3_b3",
+    "ETF_B_E3_mlp_s1_g4_b2",
+    "ETF_B_E3_mlp_s1_g4_b3",
+    "ETF_B_E3_mlp_s1_g4_b4",
+    "ETF_B_E3_mlp_s1_g5_b2",
+    "ETF_B_E3_mlp_s1_g5_b3",
+    "ETF_B_E3_mlp_s1_g5_b4",
+    "ETF_B_E3_mlp_s1_g6_b3",
+    "ETF_B_E3_mlp_s2_g3_b3",
+    "ETF_B_E3_mlp_s2_g4_b2",
+    "ETF_B_E3_mlp_s2_g4_b3",
+    "ETF_B_E3_mlp_s2_g4_b4",
+    "ETF_B_E3_mlp_s2_g5_b2",
+    "ETF_B_E3_mlp_s2_g5_b3",
+    "ETF_B_E3_mlp_s2_g5_b4",
+    "ETF_B_E3_mlp_s2_g6_b3",
+    "ETF_B_E3_ridge_s0_g3_b3",
+    "ETF_B_E3_ridge_s0_g4_b2",
+    "ETF_B_E3_ridge_s0_g4_b3",
+    "ETF_B_E3_ridge_s0_g4_b4",
+    "ETF_B_E3_ridge_s0_g5_b3",
+    "ETF_B_E5_mlp_s0_g3_b3",
+    "ETF_B_E5_mlp_s0_g4_b2",
+    "ETF_B_E5_mlp_s0_g4_b3",
+    "ETF_B_E5_mlp_s0_g4_b4",
+    "ETF_B_E5_mlp_s0_g5_b2",
+    "ETF_B_E5_mlp_s0_g5_b3",
+    "ETF_B_E5_mlp_s0_g5_b4",
+    "ETF_B_E5_mlp_s0_g6_b3",
+    "ETF_B_E5_mlp_s1_g3_b3",
+    "ETF_B_E5_mlp_s1_g4_b2",
+    "ETF_B_E5_mlp_s1_g4_b3",
+    "ETF_B_E5_mlp_s1_g4_b4",
+    "ETF_B_E5_mlp_s1_g5_b2",
+    "ETF_B_E5_mlp_s1_g5_b3",
+    "ETF_B_E5_mlp_s1_g5_b4",
+    "ETF_B_E5_mlp_s1_g6_b3",
+    "ETF_B_E5_mlp_s2_g3_b3",
+    "ETF_B_E5_mlp_s2_g4_b2",
+    "ETF_B_E5_mlp_s2_g4_b3",
+    "ETF_B_E5_mlp_s2_g4_b4",
+    "ETF_B_E5_mlp_s2_g5_b2",
+    "ETF_B_E5_mlp_s2_g5_b3",
+    "ETF_B_E5_mlp_s2_g5_b4",
+    "ETF_B_E5_mlp_s2_g6_b3",
+    "ETF_B_E5_ridge_s0_g3_b3",
+    "ETF_B_E5_ridge_s0_g4_b2",
+    "ETF_B_E5_ridge_s0_g4_b3",
+    "ETF_B_E5_ridge_s0_g4_b4",
+    "ETF_B_E5_ridge_s0_g5_b2",
+    "ETF_B_E5_ridge_s0_g5_b3",
+    "ETF_B_E5_ridge_s0_g5_b4",
+    "ETF_B_E5_ridge_s0_g6_b3",
+    "ETF_B_g4_x1_g3_b3",
+    "ETF_B_g4_x1_g4_b2",
+    "ETF_B_g4_x1_g4_b3",
+    "ETF_B_g4_x1_g4_b4",
+    "ETF_B_g4_x1_g5_b2",
+    "ETF_B_g4_x1_g5_b3",
+    "ETF_B_g4_x1_g5_b4",
+    "ETF_B_g4_x1_g5_b5",
+    "ETF_B_g4_x1_g6_b3",
+    "ETF_B_g4_x1_g6_b4",
+    "ETF_B_twap",
+    "IM_A_E3_mlp_s0_g4_b2",
+    "IM_A_E3_mlp_s0_g5_b1",
+    "IM_A_E3_mlp_s0_g5_b2",
+    "IM_A_E3_mlp_s0_g5_b3",
+    "IM_A_E3_mlp_s0_g6_b2",
+    "IM_A_E3_mlp_s1_g4_b2",
+    "IM_A_E3_mlp_s1_g5_b1",
+    "IM_A_E3_mlp_s1_g5_b2",
+    "IM_A_E3_mlp_s1_g5_b3",
+    "IM_A_E3_mlp_s1_g6_b2",
+    "IM_A_E3_mlp_s2_g4_b2",
+    "IM_A_E3_mlp_s2_g5_b1",
+    "IM_A_E3_mlp_s2_g5_b2",
+    "IM_A_E3_mlp_s2_g5_b3",
+    "IM_A_E3_mlp_s2_g6_b2",
+    "IM_A_E3_ridge_s0_g4_b2",
+    "IM_A_E3_ridge_s0_g5_b2",
+    "IM_A_E3_ridge_s0_g6_b1",
+    "IM_A_E3_ridge_s0_g6_b2",
+    "IM_A_E3_ridge_s0_g6_b3",
+    "IM_A_E5_mlp_s0_g4_b2",
+    "IM_A_E5_mlp_s1_g4_b2",
+    "IM_A_E5_mlp_s2_g4_b2",
+    "IM_A_E5_ridge_s0_g4_b2",
+    "IM_A_E5_ridge_s0_g5_b2",
+    "IM_A_E5_ridge_s0_g6_b1",
+    "IM_A_E5_ridge_s0_g6_b2",
+    "IM_A_E5_ridge_s0_g6_b3",
+    "IM_A_g4_x1_g4_b2",
+    "IM_A_g4_x1_g4_b3",
+    "IM_A_g4_x1_g5_b2",
+    "IM_A_g4_x1_g5_b3",
+    "IM_A_g4_x1_g5_b4",
+    "IM_A_g4_x1_g6_b1",
+    "IM_A_g4_x1_g6_b2",
+    "IM_A_g4_x1_g6_b3",
+    "IM_A_twap",
+    "IM_B_E3_mlp_s0_g4_b2",
+    "IM_B_E3_mlp_s0_g5_b1",
+    "IM_B_E3_mlp_s0_g5_b2",
+    "IM_B_E3_mlp_s0_g5_b3",
+    "IM_B_E3_mlp_s0_g6_b2",
+    "IM_B_E3_mlp_s1_g4_b2",
+    "IM_B_E3_mlp_s1_g5_b1",
+    "IM_B_E3_mlp_s1_g5_b2",
+    "IM_B_E3_mlp_s1_g5_b3",
+    "IM_B_E3_mlp_s1_g6_b2",
+    "IM_B_E3_mlp_s2_g4_b2",
+    "IM_B_E3_mlp_s2_g5_b1",
+    "IM_B_E3_mlp_s2_g5_b2",
+    "IM_B_E3_mlp_s2_g5_b3",
+    "IM_B_E3_mlp_s2_g6_b2",
+    "IM_B_E3_ridge_s0_g4_b2",
+    "IM_B_E3_ridge_s0_g5_b2",
+    "IM_B_E3_ridge_s0_g6_b1",
+    "IM_B_E3_ridge_s0_g6_b2",
+    "IM_B_E3_ridge_s0_g6_b3",
+    "IM_B_E5_mlp_s0_g4_b2",
+    "IM_B_E5_mlp_s1_g4_b2",
+    "IM_B_E5_mlp_s2_g4_b2",
+    "IM_B_E5_ridge_s0_g4_b2",
+    "IM_B_E5_ridge_s0_g5_b2",
+    "IM_B_E5_ridge_s0_g6_b1",
+    "IM_B_E5_ridge_s0_g6_b2",
+    "IM_B_E5_ridge_s0_g6_b3",
+    "IM_B_g4_x1_g4_b2",
+    "IM_B_g4_x1_g4_b3",
+    "IM_B_g4_x1_g5_b1",
+    "IM_B_g4_x1_g5_b2",
+    "IM_B_g4_x1_g5_b3",
+    "IM_B_g4_x1_g5_b4",
+    "IM_B_g4_x1_g6_b1",
+    "IM_B_g4_x1_g6_b2",
+    "IM_B_g4_x1_g6_b3",
+    "IM_B_twap"
+  ],
+  "rules": "plan4 section 6; robust pool, saving, worst neighbor, larger gamma, b closest to 1, smaller b"
+}

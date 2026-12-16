@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "source_export_sha256": "33d4f120281fbe04694a8be1bb56e9eabfe1b4c7555250b9e36395004e74de1b",
+  "source_delivery_sha256": "5bb4a854a0701cae7df196802f54b2028f37eb96a517e884184892f33e48b308",
+  "renderer_sha256": "255489880c2af508068be9c1ee2cf2dd965c7fad84805fac6e09c1b4ac464b8b",
+  "report_sha256": "8cc1eef0ab74443b52a22c86b0a07459c6ba0a41f93b483b2da656ba6a5d4f13",
+  "snapshot_tasks": 161,
+  "new_training": false,
+  "all_experiments_complete": false,
+  "files": {
+    "candidate_horizons.csv": "187546f83ff89168fb6450c52b7d76b07dca044361191d7b78daee482421958a",
+    "horizon_improvement.png": "35668ddae5dc49006f375150a8f98f5621bb1965aefff8809ea7761f4277cfbd",
+    "candidate_folds.csv": "eb985d7424b488c2f8e5848159acb211521801b3c77f0177eece4dc5589d1150",
+    "fold_improvement.png": "c360907ef5ced45f5aec9a922fd0a457916de24d608e24d6beded9e2d280c27e"
+  }
+}

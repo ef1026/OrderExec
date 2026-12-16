@@ -1,0 +1,110 @@
+{
+  "timestamp_utc": "2026-12-04T18:04:28.023732+00:00",
+  "host": "compute-host",
+  "python": "3.13.18 | packaged by conda-forge | (main, Nov 27 2026, 04:06:01) [GCC 15.3.0]",
+  "executable": "python",
+  "prefix": ".venv",
+  "platform": "Linux-5.15.0-181-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "numpy": "2.5.5",
+    "polars": "2.2.0",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "torch": "2.10.0+cu128"
+  },
+  "cpu_utilization_percent_sample": 8.992272266021384,
+  "meminfo": "MemTotal:       779096936 kB\nMemFree:         4156472 kB\nMemAvailable:   227237756 kB\nBuffers:          880344 kB\nCached:         531275968 kB\nSwapCached:            0 kB\nActive:         405675384 kB\nInactive:       343866828 kB\nActive(anon):   292428852 kB\nInactive(anon): 236051628 kB\nActive(file):   113246532 kB\nInactive(file): 107815200 kB\nUnevictable:       29272 kB\nMlocked:           27736 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:             51572 kB\nWriteback:             0 kB\nAnonPages:      217415840 kB\nMapped:          8396100 kB\nShmem:          311085964 kB\nKReclaimable:    6339396 kB\nSlab:           11762952 kB\nSReclaimable:    6339396 kB\nSUnreclaim:      5423556 kB\nKernelStack:      345072 kB\nPageTables:      1598256 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    389548468 kB\nCommitted_AS:   1024402600 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:     1475308 kB\nVmallocChunk:          0 kB\nPercpu:           607232 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:   1083392 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:    316831604 kB\nDirectMap2M:    434997248 kB\nDirectMap1G:    42991616 kB\n",
+  "disk": {
+    "total": 3779302981632,
+    "used": 3493989548032,
+    "free": 93258858496
+  },
+  "torch_cuda": "12.8",
+  "gpu": [
+    {
+      "index": 0,
+      "name": "NVIDIA GPU",
+      "capability": [
+        12,
+        0
+      ],
+      "free_bytes": 52256309248,
+      "total_bytes": 76368510976
+    },
+    {
+      "index": 1,
+      "name": "NVIDIA GPU",
+      "capability": [
+        12,
+        0
+      ],
+      "free_bytes": 54387081216,
+      "total_bytes": 76368510976
+    },
+    {
+      "index": 2,
+      "name": "NVIDIA GPU",
+      "capability": [
+        12,
+        0
+      ],
+      "free_bytes": 53403189248,
+      "total_bytes": 76368510976
+    },
+    {
+      "index": 3,
+      "name": "NVIDIA GPU",
+      "capability": [
+        12,
+        0
+      ],
+      "free_bytes": 54530080768,
+      "total_bytes": 76368510976
+    },
+    {
+      "index": 4,
+      "name": "NVIDIA GPU",
+      "capability": [
+        12,
+        0
+      ],
+      "free_bytes": 54985621504,
+      "total_bytes": 76368510976
+    },
+    {
+      "index": 5,
+      "name": "NVIDIA GPU",
+      "capability": [
+        12,
+        0
+      ],
+      "free_bytes": 59596734464,
+      "total_bytes": 76368510976
+    },
+    {
+      "index": 6,
+      "name": "NVIDIA GPU",
+      "capability": [
+        12,
+        0
+      ],
+      "free_bytes": 62400692224,
+      "total_bytes": 76368510976
+    },
+    {
+      "index": 7,
+      "name": "NVIDIA GPU",
+      "capability": [
+        12,
+        0
+      ],
+      "free_bytes": 57149620224,
+      "total_bytes": 76368510976
+    }
+  ],
+  "gpu_check_device": 6,
+  "gpu_check_result": 4096.0,
+  "nvidia_smi": "index, name, driver_version, memory.free [MiB]\n0, NVIDIA GPU, 580.126.20, 49836 MiB\n1, NVIDIA GPU, 580.126.20, 51868 MiB\n2, NVIDIA GPU, 580.126.20, 50930 MiB\n3, NVIDIA GPU, 580.126.20, 52004 MiB\n4, NVIDIA GPU, 580.126.20, 51496 MiB\n5, NVIDIA GPU, 580.126.20, 56836 MiB\n6, NVIDIA GPU, 580.126.20, 59426 MiB\n7, NVIDIA GPU, 580.126.20, 54503 MiB\n"
+}

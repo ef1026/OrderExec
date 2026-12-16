@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "admission_scope": "bounded_launch_only",
+  "measured_capacity": true,
+  "preprocessing_decision_resolved": true,
+  "preprocessing_rule": "plan6_original_exact_zero_unchanged",
+  "plan_sha256": "4e03828b8728be453a53568e1e8caf4ea82bf5b2a113b0a0cf892e1354711718",
+  "prediction_storage": "memory",
+  "cpu_workers": 4,
+  "gpu_index": 6,
+  "gpu_indices": [
+    6,
+    2
+  ],
+  "gpu_reservation_bytes": 8589934592,
+  "xgboost_cpu_cuda_context": true,
+  "task_ram_reservation_bytes": {
+    "table": 8589934592,
+    "sequence_or_flat": 34359738368
+  },
+  "task_write_reservation_bytes": {
+    "forest": 8589934592,
+    "other": 4294967296
+  },
+  "archive_root": "development/predict/runs/predict_plan6_20261212_02",
+  "archive_free_floor_bytes": 10737418240,
+  "final_preparation_reservation_bytes": 0,
+  "final_cache_reservation_bytes": 34359738368,
+  "final_preparation_note": "Deferred capacity admission: full-run capacity is not available; final cache checks still require 32 GiB plus 10 GiB floor.",
+  "data1_available_bytes": 83953840128,
+  "full_run_storage_available": false,
+  "full_run_storage_projection_gib": 416.4734925114134,
+  "evidence_sha256": {
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/complete.json": "c258a626ceaeb20da30a7826e9a5c349605154e9ccafc283b5c2da8470c2a5f9",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_legacy_01/complete.json": "daa7128c2eabd5c626d17a04d6e8de6f43e28fdbce263756b3dad063226e36b6",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_population_01/complete.json": "7bfde2bfd9e212975873fc68407492dd827abfb6cfdb6335305e91b0a1038d65",
+    "development/predict/runs/predict_plan6_20261212_01/audit/cache_development_verified_01.json": "b77a6682e143958d9e8ea358bde2838de9ab9b1ec5e8c26a7c831d683273fe9b",
+    "development/predict/runs/predict_plan6_20261212_01/audit/memory_mode_tests_03.txt": "4bd985177e0a6259804180901c7231e1404c92c5e197a493b0cd45b5ffa47fb1"
+  },
+  "time_ns": 1797038881810999289,
+  "retain_all_models": true,
+  "delete_existing_data": false
+}

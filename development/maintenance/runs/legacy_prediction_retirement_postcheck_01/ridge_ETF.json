@@ -1,0 +1,10 @@
+{
+  "model": "development/predict/runs/ridge/E1_lambda_0.0/ETF/decoupled_20261205_03",
+  "split": "model_validation",
+  "day": "2025-01-03",
+  "rows": 983,
+  "sha256": "7a42452d1ca239a419fd6dfb40747318454365c28f052eb5b072c0a5f60288c6",
+  "exact_original_parquet_bytes": true,
+  "chunk_rows": 65536,
+  "bytes": 178533
+}

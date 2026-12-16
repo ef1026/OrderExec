@@ -1,0 +1,70 @@
+{
+  "references": [
+    {
+      "reference_id": "legacy_ETF_mlp_seed0",
+      "path": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed0",
+      "symbol": "ETF",
+      "method": "mlp",
+      "seed": 0,
+      "complete_sha256": "6b906ce428b4b55724c094bb21917bfd8f640f15c43260b7c18e60f1d7ea9afc"
+    },
+    {
+      "reference_id": "legacy_ETF_mlp_seed1",
+      "path": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed1",
+      "symbol": "ETF",
+      "method": "mlp",
+      "seed": 1,
+      "complete_sha256": "d1150377c291f23303df71b99eb68d2e3dced8212de850e5dd95f25a54b0e37b"
+    },
+    {
+      "reference_id": "legacy_ETF_mlp_seed2",
+      "path": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed2",
+      "symbol": "ETF",
+      "method": "mlp",
+      "seed": 2,
+      "complete_sha256": "d5c8ab9e16b811b96c76319eb08a8e81f249d52d8103c841471de28f4e55e9f9"
+    },
+    {
+      "reference_id": "legacy_ETF_ridge_seed0",
+      "path": "development/predict/runs/ridge/E6_lambda_0.0/ETF/decoupled_20261205_03",
+      "symbol": "ETF",
+      "method": "ridge",
+      "seed": 0,
+      "complete_sha256": "8787ab2aefb8c916268d34ae94cea84b79bbc0f5ef9e966bb3290c4601702ee9"
+    },
+    {
+      "reference_id": "legacy_IM_mlp_seed0",
+      "path": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed0",
+      "symbol": "IM",
+      "method": "mlp",
+      "seed": 0,
+      "complete_sha256": "46b48f7d464e6c4ab2b014cdf12febd64ce0675420f78ab2b80807d2737cdc18"
+    },
+    {
+      "reference_id": "legacy_IM_mlp_seed1",
+      "path": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed1",
+      "symbol": "IM",
+      "method": "mlp",
+      "seed": 1,
+      "complete_sha256": "648c12e160381d660a9019d7bc5f919e5ad89fdcd3bf40a0a3f7eb4f3c630d71"
+    },
+    {
+      "reference_id": "legacy_IM_mlp_seed2",
+      "path": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed2",
+      "symbol": "IM",
+      "method": "mlp",
+      "seed": 2,
+      "complete_sha256": "ca29631c9897ae9529664d4f3b78e5a43b07a89e723a85f9f5d0b1033bf9dbf5"
+    },
+    {
+      "reference_id": "legacy_IM_ridge_seed0",
+      "path": "development/predict/runs/ridge/E5_lambda_0.0/IM/decoupled_20261205_03",
+      "symbol": "IM",
+      "method": "ridge",
+      "seed": 0,
+      "complete_sha256": "bad2dc63cf57388a069d69052126635525435f7e8d1581dc3b29297266e6f3d4"
+    }
+  ],
+  "source_manifest_sha256": "5fc931f8a26dd564595e1a6d4935e5e0d834f89d6de2bf017de3ef51805430ea",
+  "compatibility_receipt_sha256": "a91d5e01834dcdd70c95d7f853a2f7051abca3a006cf06a4852228f6f0ee46f1"
+}

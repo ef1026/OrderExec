@@ -1,0 +1,75 @@
+{
+  "minutes": [
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    30.0
+  ],
+  "algos": [
+    "twap",
+    "bestlimit",
+    "ridge"
+  ],
+  "stride": null,
+  "skip_open": 5,
+  "instrument": {},
+  "sim": {
+    "latency_ms": 500,
+    "cancel_ms": 500,
+    "fill": "cross"
+  },
+  "symbols": [
+    "IM",
+    "ETF"
+  ],
+  "start": "None",
+  "end": "None",
+  "skipped_windows": 459,
+  "days": {
+    "IM": 1056,
+    "ETF": 1056
+  },
+  "instruments": {
+    "IM": {
+      "symbol": "IM",
+      "tick": 0.2,
+      "lot": 1,
+      "multiplier": 200,
+      "quantity": 5,
+      "max_child": 5,
+      "fee_bps": 0.23,
+      "sessions": [
+        [
+          "09:30",
+          "11:30"
+        ],
+        [
+          "13:00",
+          "15:00"
+        ]
+      ],
+      "max_gap": 5
+    },
+    "ETF": {
+      "symbol": "ETF",
+      "tick": 0.001,
+      "lot": 100,
+      "multiplier": 1,
+      "quantity": 1000000,
+      "max_child": 1000000,
+      "fee_bps": 0.5,
+      "sessions": [
+        [
+          "09:30",
+          "11:30"
+        ],
+        [
+          "13:00",
+          "14:57"
+        ]
+      ],
+      "max_gap": 10
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "inference_without_label_directory": true,
+  "records": [
+    {
+      "symbol": "IM",
+      "mode": "T0-I",
+      "training_anchors": 364,
+      "full_validation_rows": 4685,
+      "counts": [
+        4685.0
+      ]
+    },
+    {
+      "symbol": "IM",
+      "mode": "T1",
+      "training_anchors": 713,
+      "full_validation_rows": 8557,
+      "counts": [
+        8557.0
+      ]
+    },
+    {
+      "symbol": "IM",
+      "mode": "T2",
+      "training_anchors": 851,
+      "full_validation_rows": 9881,
+      "counts": [
+        8557.0,
+        8451.0,
+        8185.0,
+        8688.0,
+        8085.0,
+        6604.0
+      ]
+    },
+    {
+      "symbol": "ETF",
+      "mode": "T0-I",
+      "training_anchors": 604,
+      "full_validation_rows": 1416,
+      "counts": [
+        1416.0
+      ]
+    },
+    {
+      "symbol": "ETF",
+      "mode": "T1",
+      "training_anchors": 1789,
+      "full_validation_rows": 4178,
+      "counts": [
+        4178.0
+      ]
+    },
+    {
+      "symbol": "ETF",
+      "mode": "T2",
+      "training_anchors": 3266,
+      "full_validation_rows": 7725,
+      "counts": [
+        4178.0,
+        4230.0,
+        4079.0,
+        3986.0,
+        7016.0,
+        6310.0
+      ]
+    }
+  ]
+}

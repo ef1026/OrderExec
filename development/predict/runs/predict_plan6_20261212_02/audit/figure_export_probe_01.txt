@@ -1,0 +1,8 @@
+test_negative_improvement_and_undefined_ic_are_preserved (development.predict.tests.test_plan6_report_figures.ReportFigureTests.test_negative_improvement_and_undefined_ic_are_preserved) ... ok
+test_quantile_units_and_probability_undefined_bins (development.predict.tests.test_plan6_report_figures.ReportFigureTests.test_quantile_units_and_probability_undefined_bins) ... ok
+test_seed_rmse_is_not_recomputed_and_input_unchanged (development.predict.tests.test_plan6_report_figures.ReportFigureTests.test_seed_rmse_is_not_recomputed_and_input_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.951s
+
+OK

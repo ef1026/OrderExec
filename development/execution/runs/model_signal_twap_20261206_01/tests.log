@@ -1,0 +1,20 @@
+test_bad_predictions_are_engineering_failures (test_model_signal_twap.ModelTests.test_bad_predictions_are_engineering_failures) ... ok
+test_horizon_mapping_deadline_and_missing_cache (test_model_signal_twap.ModelTests.test_horizon_mapping_deadline_and_missing_cache) ... ok
+test_level_one_ignores_deep_books_and_future (test_model_signal_twap.ModelTests.test_level_one_ignores_deep_books_and_future) ... ok
+test_model_enters_optimizer_and_buy_sell_sign (test_model_signal_twap.ModelTests.test_model_enters_optimizer_and_buy_sell_sign) ... ok
+test_unknown_or_missing_is_fallback_not_model (test_model_signal_twap.ModelTests.test_unknown_or_missing_is_fallback_not_model) ... ok
+test_buy_sell_symmetry (test_signal_twap.ExecutorTests.test_buy_sell_symmetry) ... ok
+test_full_future_cost_axis_not_signal_only (test_signal_twap.ExecutorTests.test_full_future_cost_axis_not_signal_only) ... ok
+test_integer_optimizer_matches_exhaustive (test_signal_twap.ExecutorTests.test_integer_optimizer_matches_exhaustive) ... ok
+test_ioc_fill_modes (test_signal_twap.ExecutorTests.test_ioc_fill_modes) ... ok
+test_label_deadline_tolerance_and_missing_timestamp (test_signal_twap.ExecutorTests.test_label_deadline_tolerance_and_missing_timestamp) ... ok
+test_monotonic_signal_and_irreversible_fills (test_signal_twap.ExecutorTests.test_monotonic_signal_and_irreversible_fills) ... ok
+test_oracle_strict_level_one_and_no_future_readiness (test_signal_twap.ExecutorTests.test_oracle_strict_level_one_and_no_future_readiness) ... ok
+test_tail_ignores_provider_and_deadline (test_signal_twap.ExecutorTests.test_tail_ignores_provider_and_deadline) ... ok
+test_window_target_is_fixed_and_feedback_updates_due (test_signal_twap.ExecutorTests.test_window_target_is_fixed_and_feedback_updates_due) ... ok
+test_zero_signal_matches_twap_all_grid_and_late_start (test_signal_twap.ExecutorTests.test_zero_signal_matches_twap_all_grid_and_late_start) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.123s
+
+OK

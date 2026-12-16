@@ -1,0 +1,11 @@
+{
+  "freeze": "57bdb55e1e8ca3c9248285ba0e303b67726a389e3623303f26491fe90c1ee9ef",
+  "report": "55f1bb1d7db33979ca9c5b97a5159f23bd9303e535b164cb807a4dd91b96c58c",
+  "review": "b80c76579f91a827efa2cf7365dfba45b034c0690c501155d6bbe0a55bfbe3ef",
+  "run_id": "execution_plan9_20261213_02",
+  "totals": {
+    "execution_fit": 9954,
+    "execution_validation": 217145760,
+    "historical_test": 284078104
+  }
+}

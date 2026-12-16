@@ -1,0 +1,55 @@
+{
+  "goal_status": "active",
+  "formal_training_started": false,
+  "formal_development_groups_completed": 0,
+  "completed_this_stage": [
+    "All 8 full-window fixed-400-tree capacity measurements passed; 469 training days and no model-selection credit",
+    "Whole-window sequence/flat preparation memory measured for IM and ETF; maximum 18.60 GiB in ETF transformer preparation plus one CPU forward/backward",
+    "22 reproducibility comparisons passed with physical GPU 2 against the original physical GPU 6 engineering results",
+    "55 tests passed on the pinned server interpreter in an immutable unit_05 source snapshot",
+    "Latest frozen mean/probability/quantile inference replay passed for three representative models on both engineering days; every prediction array exactly matches prior outputs",
+    "Multi-GPU physical device assignment, RAM/disk reservations, recovery integrity, final-selection draft/interface-check/lock sequence and final-phase dispatch implemented",
+    "Final same-population per-seed comparisons against Ridge/zero, day/block bootstrap, 44-member Holm and machine-readable result rows implemented; not executed on final-period data",
+    "Latest 57 plan6 source/test files synchronized to server project after capacity processes exited"
+  ],
+  "capacity_measurements": {
+    "passed": true,
+    "count": 8,
+    "maximum_worker_high_water_bytes": 4018102272,
+    "worker_peak_is_lifetime_not_independent_per_task": true
+  },
+  "storage_projection": {
+    "path": "audit/storage_projection_02.json",
+    "nominal_plus_20pct_gib": 1149.4263106607416,
+    "forest_plus_50pct_and_20pct_margin_gib": 1245.0855503563612,
+    "is_measured_total": false,
+    "prediction_compression_credit": 0
+  },
+  "protected_local_files": {
+    "count": 15,
+    "all_unchanged": true,
+    "plan6_sha256": "22de01b04c2aad4978d894c08597f59ddf0fffbf2a65f39eec4b43c2c8b20395"
+  },
+  "pending_user_decisions": [
+    "Input-scaling IQR numerical-zero proposal; original plan6 rule remains unchanged",
+    "Writable overflow storage; updated request asks for about 1.2 TiB free, or /data2 own directory plus roughly 150 GiB additional capacity"
+  ],
+  "pending_required_work": [
+    "Resolve preprocessing decision and writable full-run storage admission before freezing formal run",
+    "Execute and verify all 4299 development groups, then 134 selected final groups and both historical periods",
+    "Finish historical-reference comparison, latency/coverage/resource audits, report6 and delivery audit"
+  ],
+  "active_formal_training_processes": 0,
+  "active_capacity_measurement_processes": 0,
+  "evidence": [
+    "audit/unit_05/complete.json",
+    "audit/capacity_fit_01/complete.json",
+    "audit/physical_gpu2_probe_01/complete.json",
+    "audit/memory_population_01/complete.json",
+    "audit/frozen_evaluation_02/complete.json"
+  ],
+  "scope": [
+    "plan6 sections 13, 14, 15, 16 P1/P2/P4/P5, 17"
+  ],
+  "plan_or_preprocessing_changed": false
+}

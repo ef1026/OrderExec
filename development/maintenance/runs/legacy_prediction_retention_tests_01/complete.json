@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "log_sha256": "610b1ef3d6ad42935f7af22e9547402ddeee38849ffa815c581c80b16d5fea39",
+  "source_sha256": {
+    "development/maintenance/retire_legacy_predictions.py": "ce0c6dbccc0a7a0a5ce18d1f7506ebdf825ab9802214bd0ced55b8df5b8ba384",
+    "development/maintenance/test_retire_legacy_predictions.py": "d2c234578d0c929651579b157b965a3067487a9a21dbef42a79dc55d247050b5"
+  }
+}

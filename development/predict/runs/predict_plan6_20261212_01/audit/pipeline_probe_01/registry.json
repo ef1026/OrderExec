@@ -1,0 +1,224 @@
+[
+  {
+    "symbol": "IM",
+    "family": "lightgbm",
+    "pack": "P2",
+    "mode": "T1",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "ce87107eb257fb9f6fd7ff73",
+    "owner_queue": "A",
+    "queues": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "mlp",
+    "pack": "P2",
+    "mode": "T1",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "8258dcebe4c9ba3548f2f27a",
+    "owner_queue": "A",
+    "queues": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "catboost",
+    "pack": "P2",
+    "mode": "T2",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "351e7cac71d2330c14364deb",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "xgboost",
+    "pack": "P2",
+    "mode": "T3",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "174f9ba6de1ca97f61f8dd1b",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "extra_trees",
+    "pack": "P2",
+    "mode": "T4",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "32335b9ac91cedb37e52e407",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "random_forest",
+    "pack": "P2",
+    "mode": "T0-J",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "74f8f3d0129537baf7027169",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "residual_mlp",
+    "pack": "P2",
+    "mode": "T0-J",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "e1b8f3a625f72f1569b99b32",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "tcn",
+    "pack": "P2",
+    "mode": "T3",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": true,
+    "task_id": "8e2dfdc097038bd03c5d1428",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "gru",
+    "pack": "P2",
+    "mode": "T4",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": true,
+    "task_id": "8e0a053076d5ad45fb5303eb",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "lstm",
+    "pack": "P2",
+    "mode": "T0-I",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": true,
+    "task_id": "816eb1b665752cf9bab74a84",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "transformer",
+    "pack": "P2",
+    "mode": "T2",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": true,
+    "task_id": "d41c0680a0c70c5dfd47019c",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "ridge",
+    "pack": "P2",
+    "mode": "T1",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "348d97ee53821a2381280442",
+    "owner_queue": "ridge_reference",
+    "queues": [
+      "ridge_reference"
+    ],
+    "input_dim": 84
+  }
+]

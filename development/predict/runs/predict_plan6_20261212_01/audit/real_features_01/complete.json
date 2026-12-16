@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "training_started": false,
+  "dates": {
+    "IM": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "ETF": [
+      "2022-07-22",
+      "2022-07-25"
+    ]
+  },
+  "sessions": [
+    {
+      "symbol": "IM",
+      "day": "2022-07-22",
+      "session_id": 0,
+      "ready_rows": 3377,
+      "anchors": 300,
+      "uncompressed_payload_bytes": 4801972,
+      "lossless_npz_bytes": 1202957,
+      "cache_sha256": "58e67c88f25972af89e8d73e78fd4dce7db3fa31b9aabc337197e91bddf6d7d3",
+      "elapsed_seconds": 0.1825559139251709
+    },
+    {
+      "symbol": "IM",
+      "day": "2022-07-22",
+      "session_id": 1,
+      "ready_rows": 1767,
+      "anchors": 172,
+      "uncompressed_payload_bytes": 2611724,
+      "lossless_npz_bytes": 644982,
+      "cache_sha256": "2a4ff5909ee584c05dc6e05c8eebb211a39571a1d9dda37f4717411793ae4d17",
+      "elapsed_seconds": 0.11324501037597656
+    },
+    {
+      "symbol": "IM",
+      "day": "2022-07-25",
+      "session_id": 0,
+      "ready_rows": 3240,
+      "anchors": 276,
+      "uncompressed_payload_bytes": 4529136,
+      "lossless_npz_bytes": 1173526,
+      "cache_sha256": "3ee096dde8bb93d48c19a6442fa8e78975264107d3417665cdc878ef16be3039",
+      "elapsed_seconds": 0.1618499755859375
+    },
+    {
+      "symbol": "IM",
+      "day": "2022-07-25",
+      "session_id": 1,
+      "ready_rows": 1696,
+      "anchors": 155,
+      "uncompressed_payload_bytes": 2440236,
+      "lossless_npz_bytes": 600644,
+      "cache_sha256": "fb4b990d3b694852319be3f76915d97df899bd3466c499d01a2ffa3db35b44c8",
+      "elapsed_seconds": 0.1126716136932373
+    },
+    {
+      "symbol": "ETF",
+      "day": "2022-07-22",
+      "session_id": 0,
+      "ready_rows": 2147,
+      "anchors": 900,
+      "uncompressed_payload_bytes": 7608334,
+      "lossless_npz_bytes": 1888364,
+      "cache_sha256": "f667b12613147b3ad7863b32da1f9f6119423ae36f89fada34df58c6a554ba9e",
+      "elapsed_seconds": 0.14660406112670898
+    },
+    {
+      "symbol": "ETF",
+      "day": "2022-07-22",
+      "session_id": 1,
+      "ready_rows": 2075,
+      "anchors": 889,
+      "uncompressed_payload_bytes": 7454850,
+      "lossless_npz_bytes": 1750129,
+      "cache_sha256": "eb429173861e3c46a8cfd7a35d9d6bbc0adb72ca0e66fd12014ad7ae8efbccf5",
+      "elapsed_seconds": 0.13422369956970215
+    },
+    {
+      "symbol": "ETF",
+      "day": "2022-07-25",
+      "session_id": 0,
+      "ready_rows": 1783,
+      "anchors": 752,
+      "uncompressed_payload_bytes": 6342726,
+      "lossless_npz_bytes": 1525946,
+      "cache_sha256": "7408ff22726c82efdf37ea7189db183cfe419bbd3df2c0ff9929a9ecb6323516",
+      "elapsed_seconds": 0.12616896629333496
+    },
+    {
+      "symbol": "ETF",
+      "day": "2022-07-25",
+      "session_id": 1,
+      "ready_rows": 1967,
+      "anchors": 846,
+      "uncompressed_payload_bytes": 7084174,
+      "lossless_npz_bytes": 1680552,
+      "cache_sha256": "8edcbc840345052fd1358fff1188947f790e0b98b066854cfef8a82b2e70bb5e",
+      "elapsed_seconds": 0.13090038299560547
+    }
+  ],
+  "data_audit_sha256": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+  "code_sha256": "6ea053553a3ed7e6c97b910105d4dd9efce97373e7cc86b4fe3bea8a6961236f"
+}

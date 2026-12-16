@@ -1,0 +1,12 @@
+{
+  "pid": 2829602,
+  "controller_sha256": "59266871844356450ba182a76ee5cf82b3a631a8176d75db8066478bb0199a91",
+  "code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "retention_policy_sha256": "0ed00c012e396b4db8ab517263f588c43ce1d07851636c4c1c1f2d5ae07e3541",
+  "runtime_policy_sha256": "62a748b9e189649663766c65738219abf2e84ad77f2927eb6f8ba9c2a7553c61",
+  "operational_scheduler_sha256": "947bbd0745346c26771c225bcb24160e1ce40928d3606409e90a3a735ac2256d",
+  "operational_observer_sha256": "87cfb1a7ccca65799b4908f797945aa62c03e7502230d88373ee98a74d66d2a1",
+  "development_scheduler_pid": 744913,
+  "development_scheduler_start_ticks": 447109603,
+  "scientific_settings_changed": false
+}

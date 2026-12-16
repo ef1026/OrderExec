@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "historical_models": 8,
+  "new_model_groups": 4,
+  "comparisons": 16,
+  "days_per_symbol": 2,
+  "new_training": 0,
+  "source_artifacts_unchanged": true,
+  "comparison_manifest_sha256": "d292de3c5886bce1969323d1eea492ea3b4c499b11bff03629d5d500e3314180"
+}

@@ -1,0 +1,2594 @@
+{
+  "ETF_E3_mlp_s0": {
+    "archived_vs_batch": {
+      "e1": {
+        "ETF_B_E1_round4_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round4_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "ETF_B_E1_round4_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round4_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_single": {
+      "e1": {
+        "ETF_B_E1_round4_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round4_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round5_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round5_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 1.776250261875667e-07,
+      "max_by_horizon_ticks": [
+        7.991692818620777e-08,
+        1.077755684697479e-07,
+        9.939485778875934e-08,
+        1.7582984185304795e-07,
+        1.756932843655079e-07,
+        1.776250261875667e-07
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "10d4d8c1580dc8099a390f7fb4fdb618f9de48579d41b75aa11d1fb519915c0d",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "17ba676707ed0e4255f6192675bfc6f234ffa2c4a3b8355fbd5fa2c08c2d4bb2",
+        "prediction_sha256": "cdb48ebe65a5b340f45b8084f446793e53af90cc633667159e87b7a22a422804",
+        "rows": 976
+      },
+      "2025-02-05": {
+        "input_sha256": "11334d7eb607169edd87e86493b47ad66136485124d0b0e95cc2e94fba08991d",
+        "prediction_sha256": "20f0a1b8672f7d48ccd21aa415c39cc9bb885ad40d8525f5693b528b235523b0",
+        "rows": 970
+      },
+      "2025-03-03": {
+        "input_sha256": "eb9bed7bec881b9182b7aa7ac03d6ed8201e1ea988c34e3dfa1445324b52be88",
+        "prediction_sha256": "2e139096eeb4b437ee6ddca2b237e88e97af1e48ee3849056627dd913ad1aff2",
+        "rows": 894
+      },
+      "2025-04-01": {
+        "input_sha256": "b77e4080640b14605f760b27c5a17703c773225a6861a55b2959a4ba3093757b",
+        "prediction_sha256": "46ee9756d28f70aa6e6245ff3aca29cc003909bfff091ce02705e75faa6e232c",
+        "rows": 968
+      },
+      "2025-05-06": {
+        "input_sha256": "608ca3169ccd54ddf15a2adef6d2fd0266647e0854e1da2aca3d0cffab23e04d",
+        "prediction_sha256": "211cc92e91d9cfa6914691e91080da009c391c79206f2291a73a54342dd3523f",
+        "rows": 917
+      },
+      "2025-06-03": {
+        "input_sha256": "a26f85db9ee092c99c21d0d82d965d25983c1c508e0c2579fdfe5f330996e9dd",
+        "prediction_sha256": "b0de2957cf063ed7990cce5cc75d46d112faeadfd71ab0dc0128e250f8b00d7a",
+        "rows": 885
+      }
+    },
+    "horizons_seconds": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+    ],
+    "predictor_id": "eb788e739ab7d9ede6ba169de77afa5656d4bca77636e64935b2a05963b95adb",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "f80f30bcc6ebfa34a0cbb37691deeeeffb220672df084ee348307b9c8223eae4",
+    "validation_rows": 110883
+  },
+  "ETF_E3_mlp_s1": {
+    "archived_vs_batch": {
+      "e1": {
+        "ETF_B_E1_round4_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round4_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "ETF_B_E1_round4_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round4_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_single": {
+      "e1": {
+        "ETF_B_E1_round4_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round4_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round5_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round5_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 2.0079232501690747e-07,
+      "max_by_horizon_ticks": [
+        6.659744017367686e-08,
+        9.879427104175775e-08,
+        9.939485789978164e-08,
+        1.0549790511321655e-07,
+        2.0079232501690747e-07,
+        1.421000209861356e-07
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "10d4d8c1580dc8099a390f7fb4fdb618f9de48579d41b75aa11d1fb519915c0d",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "17ba676707ed0e4255f6192675bfc6f234ffa2c4a3b8355fbd5fa2c08c2d4bb2",
+        "prediction_sha256": "52439a701a18d8e5215bc3648e7462291284ffa1f58fa67c5363e33211dc9201",
+        "rows": 976
+      },
+      "2025-02-05": {
+        "input_sha256": "11334d7eb607169edd87e86493b47ad66136485124d0b0e95cc2e94fba08991d",
+        "prediction_sha256": "4df78adb30c3b5a2bd440ebc19964cc8b86bd72dc31822712d796c45a07771cf",
+        "rows": 970
+      },
+      "2025-03-03": {
+        "input_sha256": "eb9bed7bec881b9182b7aa7ac03d6ed8201e1ea988c34e3dfa1445324b52be88",
+        "prediction_sha256": "388188a462458da845ee290256ccb6641d2c7e9bdec05286af633f6fad128360",
+        "rows": 894
+      },
+      "2025-04-01": {
+        "input_sha256": "b77e4080640b14605f760b27c5a17703c773225a6861a55b2959a4ba3093757b",
+        "prediction_sha256": "6a8e3382b5e5a75b5f546382e2b54031a83c8c4352dafdf3c01d60e56135ab09",
+        "rows": 968
+      },
+      "2025-05-06": {
+        "input_sha256": "608ca3169ccd54ddf15a2adef6d2fd0266647e0854e1da2aca3d0cffab23e04d",
+        "prediction_sha256": "11249a13aea91bdc59cbefaf6888205f0699efaca9a081cd60d7c257fb699816",
+        "rows": 917
+      },
+      "2025-06-03": {
+        "input_sha256": "a26f85db9ee092c99c21d0d82d965d25983c1c508e0c2579fdfe5f330996e9dd",
+        "prediction_sha256": "dd41603c09ecf58bc920411650b08b47766d1e61efc5a5d43ebdc032b8b0f1da",
+        "rows": 885
+      }
+    },
+    "horizons_seconds": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+    ],
+    "predictor_id": "b57a0bbd072ffe6253a087c6b15a907fd7ca088d5f7a70c987b98745cbe132b0",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "ccec5b78aabc110a438dfe064dc12716980d648ab1ff56ed92616dc6c46b268d",
+    "validation_rows": 110883
+  },
+  "ETF_E3_mlp_s2": {
+    "archived_vs_batch": {
+      "e1": {
+        "ETF_B_E1_round4_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round4_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "ETF_B_E1_round4_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round4_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_single": {
+      "e1": {
+        "ETF_B_E1_round4_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round4_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round5_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round5_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 1.4210002108328013e-07,
+      "max_by_horizon_ticks": [
+        5.327795216114595e-08,
+        7.185037886880963e-08,
+        9.939485778875934e-08,
+        1.0549790513403323e-07,
+        1.2549520311821993e-07,
+        1.4210002108328013e-07
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "10d4d8c1580dc8099a390f7fb4fdb618f9de48579d41b75aa11d1fb519915c0d",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "17ba676707ed0e4255f6192675bfc6f234ffa2c4a3b8355fbd5fa2c08c2d4bb2",
+        "prediction_sha256": "e61b1eb81b77fff41c4c9d21f100fa566a32a83dc11d5a4fd7acd60895934714",
+        "rows": 976
+      },
+      "2025-02-05": {
+        "input_sha256": "11334d7eb607169edd87e86493b47ad66136485124d0b0e95cc2e94fba08991d",
+        "prediction_sha256": "60399b23dced18a23478f5c0822bc72f9d55caf275884e9ad96a72a26533a9e7",
+        "rows": 970
+      },
+      "2025-03-03": {
+        "input_sha256": "eb9bed7bec881b9182b7aa7ac03d6ed8201e1ea988c34e3dfa1445324b52be88",
+        "prediction_sha256": "220112944f75f73d30615af348b45b5e15616510e67ec8176443d6db3316449c",
+        "rows": 894
+      },
+      "2025-04-01": {
+        "input_sha256": "b77e4080640b14605f760b27c5a17703c773225a6861a55b2959a4ba3093757b",
+        "prediction_sha256": "919b14a943a10f596f061774e3db9831f2306f578bef847558bb52d11beb3e26",
+        "rows": 968
+      },
+      "2025-05-06": {
+        "input_sha256": "608ca3169ccd54ddf15a2adef6d2fd0266647e0854e1da2aca3d0cffab23e04d",
+        "prediction_sha256": "193712ad4fa1be0eb258d20b8af07ef80a7936efdab4fc1b9aaec5506b18f4e8",
+        "rows": 917
+      },
+      "2025-06-03": {
+        "input_sha256": "a26f85db9ee092c99c21d0d82d965d25983c1c508e0c2579fdfe5f330996e9dd",
+        "prediction_sha256": "7db46ba049915869686be05c07ee6d676955aa252df3b0c15ff2b306d0ae814e",
+        "rows": 885
+      }
+    },
+    "horizons_seconds": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+    ],
+    "predictor_id": "34a979e50465fa101e0e10410d327fa3ce26f97c555f8dc776bfa9ec428510fa",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "91922b89ee4bd9e0b884a7e513174efea4f5cf8528f4bd1a156493e56deb0ba2",
+    "validation_rows": 110883
+  },
+  "ETF_E3_ridge": {
+    "archived_vs_batch": {
+      "e1": {
+        "ETF_B_E1_round4_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round4_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "ETF_B_E1_round4_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round4_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_round5_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_single": {
+      "e1": {
+        "ETF_B_E1_round4_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round4_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round5_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_round5_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 2.220446049250313e-16,
+      "max_by_horizon_ticks": [
+        1.6653345369377348e-16,
+        2.220446049250313e-16,
+        1.1102230246251565e-16,
+        2.220446049250313e-16,
+        0.0,
+        0.0
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "10d4d8c1580dc8099a390f7fb4fdb618f9de48579d41b75aa11d1fb519915c0d",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "17ba676707ed0e4255f6192675bfc6f234ffa2c4a3b8355fbd5fa2c08c2d4bb2",
+        "prediction_sha256": "5f85c2414dd11bd80b5bfef2691b01bcb8026a196402eec9fbd35dd46595f702",
+        "rows": 976
+      },
+      "2025-02-05": {
+        "input_sha256": "11334d7eb607169edd87e86493b47ad66136485124d0b0e95cc2e94fba08991d",
+        "prediction_sha256": "855ef3d5e406c278a43bfdb9de202e8bfa9e45d84e4fc4b05539fce5433d89d6",
+        "rows": 970
+      },
+      "2025-03-03": {
+        "input_sha256": "eb9bed7bec881b9182b7aa7ac03d6ed8201e1ea988c34e3dfa1445324b52be88",
+        "prediction_sha256": "4c7fb905c9345e3450ed1aaa2e711c54fc5b3c1b453c6f3ac4de486d78407e8e",
+        "rows": 894
+      },
+      "2025-04-01": {
+        "input_sha256": "b77e4080640b14605f760b27c5a17703c773225a6861a55b2959a4ba3093757b",
+        "prediction_sha256": "f27f38b7bf056e924b486b111787b2065074b13c983e5e434923a472879020c4",
+        "rows": 968
+      },
+      "2025-05-06": {
+        "input_sha256": "608ca3169ccd54ddf15a2adef6d2fd0266647e0854e1da2aca3d0cffab23e04d",
+        "prediction_sha256": "6e90af32ad8cfe3d45fec0dcaba2dc0dd6ed1d3a98d1a5cbbeb639ca48ef44f8",
+        "rows": 917
+      },
+      "2025-06-03": {
+        "input_sha256": "a26f85db9ee092c99c21d0d82d965d25983c1c508e0c2579fdfe5f330996e9dd",
+        "prediction_sha256": "f1510d3bddb635bdb281d8a6350c7ef24c44cd0c7f5f414c56ae5d0457ea0c64",
+        "rows": 885
+      }
+    },
+    "horizons_seconds": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+    ],
+    "predictor_id": "322935c8ce366b8d010cb48bae94c508fe35a12d6891818216a6fe6cbc392ec7",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-10,
+    "validation_complete_sha256": "dd1d36098565a5f4b78bff57c1e2542a526576279d26213a9a6ae4ed3ec2b30c",
+    "validation_rows": 110883
+  },
+  "ETF_E6_mlp_s0": {
+    "archived_vs_batch": {
+      "e1": {
+        "ETF_B_E1_g4_b2_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g4_b2_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "ETF_B_E1_g4_b2_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g4_b2_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_single": {
+      "e1": {
+        "ETF_B_E1_g4_b2_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g4_b2_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 4.015846502003484e-07,
+      "max_by_horizon_ticks": [
+        1.0655590421126959e-07,
+        1.437007579041527e-07,
+        1.9878971579956328e-07,
+        2.813277468760589e-07,
+        4.015846502003484e-07,
+        3.197250472153357e-07
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "10d4d8c1580dc8099a390f7fb4fdb618f9de48579d41b75aa11d1fb519915c0d",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "17ba676707ed0e4255f6192675bfc6f234ffa2c4a3b8355fbd5fa2c08c2d4bb2",
+        "prediction_sha256": "7776e205374f9e212ce44ced40a76c97a0440c487888ced28152d224ac6322d5",
+        "rows": 976
+      },
+      "2025-02-05": {
+        "input_sha256": "11334d7eb607169edd87e86493b47ad66136485124d0b0e95cc2e94fba08991d",
+        "prediction_sha256": "f8696667357bbfe3541d877e60fd5894fd276fc6099d42df4c47edefeaebe3a6",
+        "rows": 970
+      },
+      "2025-03-03": {
+        "input_sha256": "eb9bed7bec881b9182b7aa7ac03d6ed8201e1ea988c34e3dfa1445324b52be88",
+        "prediction_sha256": "c1946e86e249141309bb14ddc6cc375425d24ff21bcaf26b6a13ffaacfc9b6f1",
+        "rows": 894
+      },
+      "2025-04-01": {
+        "input_sha256": "b77e4080640b14605f760b27c5a17703c773225a6861a55b2959a4ba3093757b",
+        "prediction_sha256": "1117a0f1ea7927fb726074b3274f223895de2f1081348f63dd58dbcff8e7445c",
+        "rows": 968
+      },
+      "2025-05-06": {
+        "input_sha256": "608ca3169ccd54ddf15a2adef6d2fd0266647e0854e1da2aca3d0cffab23e04d",
+        "prediction_sha256": "e1a11e493d6502990f63094ce97fac91096c7e8b5041a0fb123aa4b09ea9380e",
+        "rows": 917
+      },
+      "2025-06-03": {
+        "input_sha256": "a26f85db9ee092c99c21d0d82d965d25983c1c508e0c2579fdfe5f330996e9dd",
+        "prediction_sha256": "e1162f7a89bc2ded4ff2cce7f1d68135d515753f548bfd8a31a70d0439b563fb",
+        "rows": 885
+      }
+    },
+    "horizons_seconds": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+    ],
+    "predictor_id": "ce0cbe25220fcee426adf25521c7b12a9fbcc6c8364dfa2c89126d52ad7d8b0a",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "d85f47d2a26d02db35652ac3742b5636d67123c90329ae09a6d34f6516b7053e",
+    "validation_rows": 110883
+  },
+  "ETF_E6_mlp_s1": {
+    "archived_vs_batch": {
+      "e1": {
+        "ETF_B_E1_g4_b2_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g4_b2_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "ETF_B_E1_g4_b2_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g4_b2_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_single": {
+      "e1": {
+        "ETF_B_E1_g4_b2_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g4_b2_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 2.1315003151389789e-07,
+      "max_by_horizon_ticks": [
+        1.0655590426678074e-07,
+        9.430362234857936e-08,
+        1.9878971557751868e-07,
+        2.1099581026806646e-07,
+        2.0079232504466304e-07,
+        2.1315003151389789e-07
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "10d4d8c1580dc8099a390f7fb4fdb618f9de48579d41b75aa11d1fb519915c0d",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "17ba676707ed0e4255f6192675bfc6f234ffa2c4a3b8355fbd5fa2c08c2d4bb2",
+        "prediction_sha256": "e465bb648a81b63caca83765355242beba876a1f9f7cbd7bb07e8773924c575d",
+        "rows": 976
+      },
+      "2025-02-05": {
+        "input_sha256": "11334d7eb607169edd87e86493b47ad66136485124d0b0e95cc2e94fba08991d",
+        "prediction_sha256": "0c49e1a7d2f0cac06c90bb5d55088f453f2a73c2a2d7e370c5fe6a3ca2b24788",
+        "rows": 970
+      },
+      "2025-03-03": {
+        "input_sha256": "eb9bed7bec881b9182b7aa7ac03d6ed8201e1ea988c34e3dfa1445324b52be88",
+        "prediction_sha256": "f39296fda2066a85a6ff3194219718aa1ebe0ece500aecaea7931d4fcbfa767c",
+        "rows": 894
+      },
+      "2025-04-01": {
+        "input_sha256": "b77e4080640b14605f760b27c5a17703c773225a6861a55b2959a4ba3093757b",
+        "prediction_sha256": "46c27e905e9511ea905896952341f1e50daabb9115b99204ab1feac248679537",
+        "rows": 968
+      },
+      "2025-05-06": {
+        "input_sha256": "608ca3169ccd54ddf15a2adef6d2fd0266647e0854e1da2aca3d0cffab23e04d",
+        "prediction_sha256": "d853c8fb2f2ed59806ea5ddd68647ad75e9a1d0818b99c5a38dffad94d4ec11b",
+        "rows": 917
+      },
+      "2025-06-03": {
+        "input_sha256": "a26f85db9ee092c99c21d0d82d965d25983c1c508e0c2579fdfe5f330996e9dd",
+        "prediction_sha256": "316a4a4d607e559a95d91e1b8d154676c6d4d87e809d74df37ebb963e22bf974",
+        "rows": 885
+      }
+    },
+    "horizons_seconds": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+    ],
+    "predictor_id": "08f62062d4e1322962207e2bcc02bdf451f2ec160bfcd74fe9f02b3b763ef81a",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "8eceb39ef4babb4de17c2a5fcaa3f57a55956e84f9944ec991feccfb4a127480",
+    "validation_rows": 110883
+  },
+  "ETF_E6_mlp_s2": {
+    "archived_vs_batch": {
+      "e1": {
+        "ETF_B_E1_g4_b2_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g4_b2_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "ETF_B_E1_g4_b2_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g4_b2_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_single": {
+      "e1": {
+        "ETF_B_E1_g4_b2_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g4_b2_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5.5_b2.7_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5_b2.7_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 2.8420004216656025e-07,
+      "max_by_horizon_ticks": [
+        1.0655590426678074e-07,
+        1.4370075784864156e-07,
+        1.9878971557751868e-07,
+        1.4066387354905174e-07,
+        2.007923249891519e-07,
+        2.8420004216656025e-07
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "10d4d8c1580dc8099a390f7fb4fdb618f9de48579d41b75aa11d1fb519915c0d",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "17ba676707ed0e4255f6192675bfc6f234ffa2c4a3b8355fbd5fa2c08c2d4bb2",
+        "prediction_sha256": "c0cad8e135ce9a81ad9b9afa75cf18da04041a14e5c0070ffc2b197909a7ba4b",
+        "rows": 976
+      },
+      "2025-02-05": {
+        "input_sha256": "11334d7eb607169edd87e86493b47ad66136485124d0b0e95cc2e94fba08991d",
+        "prediction_sha256": "5d1608efad7b285bcb7bfd81616ba651a52f32d95a743d4cc1aeaf2351ca26cf",
+        "rows": 970
+      },
+      "2025-03-03": {
+        "input_sha256": "eb9bed7bec881b9182b7aa7ac03d6ed8201e1ea988c34e3dfa1445324b52be88",
+        "prediction_sha256": "0cde43f0ae4b52d8461da69c9b5f03b7bfaa58ffe6ab069630aa30ea8145a817",
+        "rows": 894
+      },
+      "2025-04-01": {
+        "input_sha256": "b77e4080640b14605f760b27c5a17703c773225a6861a55b2959a4ba3093757b",
+        "prediction_sha256": "85f13964b04aa5e9e1c5f0a1998677622593be29c0c25f9c3df3f54e230097c0",
+        "rows": 968
+      },
+      "2025-05-06": {
+        "input_sha256": "608ca3169ccd54ddf15a2adef6d2fd0266647e0854e1da2aca3d0cffab23e04d",
+        "prediction_sha256": "211fa5333390c61e68229116d8de086ee2f5ed17471c6e2b7198a9f84feef2f2",
+        "rows": 917
+      },
+      "2025-06-03": {
+        "input_sha256": "a26f85db9ee092c99c21d0d82d965d25983c1c508e0c2579fdfe5f330996e9dd",
+        "prediction_sha256": "8fb53027a8f0cabb6579f2995ec96ac29775c1b42008a9db098ad17aa390311c",
+        "rows": 885
+      }
+    },
+    "horizons_seconds": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+    ],
+    "predictor_id": "5993402294a985bd4ff52ef17ee95232a45c3f05a894ab3049568a0567dac792",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "dd1c28e25598990cf0a72b0b89e6dc27cc855f9b6c573f7d203cc58f5ade9874",
+    "validation_rows": 110883
+  },
+  "ETF_E6_ridge": {
+    "archived_vs_batch": {
+      "e1": {
+        "ETF_B_E1_g4_b2_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g4_b2_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "ETF_B_E1_g4_b2_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g4_b2_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5.5_b2.7_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        },
+        "ETF_B_E1_g5_b2.7_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 78540
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 5610
+    },
+    "batch_vs_single": {
+      "e1": {
+        "ETF_B_E1_g4_b2_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g4_b2_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5.5_b2.7_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5.5_b2.7_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5_b2.7_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "ETF_B_E1_g5_b2.7_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 7.771561172376096e-16,
+      "max_by_horizon_ticks": [
+        3.885780586188048e-16,
+        7.771561172376096e-16,
+        5.551115123125783e-16,
+        6.661338147750939e-16,
+        0.0,
+        0.0
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "10d4d8c1580dc8099a390f7fb4fdb618f9de48579d41b75aa11d1fb519915c0d",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "17ba676707ed0e4255f6192675bfc6f234ffa2c4a3b8355fbd5fa2c08c2d4bb2",
+        "prediction_sha256": "06ac857a3c7ebdd773ff23e822a0c852b825f3b1b94b3bd81c83902dcc4dd7ee",
+        "rows": 976
+      },
+      "2025-02-05": {
+        "input_sha256": "11334d7eb607169edd87e86493b47ad66136485124d0b0e95cc2e94fba08991d",
+        "prediction_sha256": "0d6cecbd3d5e0fcb0ed13d83218bc974834b900873690dd7790621122022422e",
+        "rows": 970
+      },
+      "2025-03-03": {
+        "input_sha256": "eb9bed7bec881b9182b7aa7ac03d6ed8201e1ea988c34e3dfa1445324b52be88",
+        "prediction_sha256": "9cbee05a4597740f63b75d9ca85d830d36dd9bd56cd185bef2c8f9ede8c3b0ff",
+        "rows": 894
+      },
+      "2025-04-01": {
+        "input_sha256": "b77e4080640b14605f760b27c5a17703c773225a6861a55b2959a4ba3093757b",
+        "prediction_sha256": "2844725491b1c49971f946e942f1a8560a8e8d2d8b711621fb3d77d3063ac2a8",
+        "rows": 968
+      },
+      "2025-05-06": {
+        "input_sha256": "608ca3169ccd54ddf15a2adef6d2fd0266647e0854e1da2aca3d0cffab23e04d",
+        "prediction_sha256": "656396181c6d18fcee4955a5e545bdd3f6a732611e38df6bd48b900b66fecb3a",
+        "rows": 917
+      },
+      "2025-06-03": {
+        "input_sha256": "a26f85db9ee092c99c21d0d82d965d25983c1c508e0c2579fdfe5f330996e9dd",
+        "prediction_sha256": "13f3e020dbf67bdf98c17c1d2120ec372dfb35780e183dd2bcf34fda539caf05",
+        "rows": 885
+      }
+    },
+    "horizons_seconds": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+    ],
+    "predictor_id": "84d03034aa105066c79041c46731e95b5535b8c3f9f41f68c8e2c2233e771a7c",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-10,
+    "validation_complete_sha256": "ca555663154a87dc26b7515b4efba4be713285eb87b2ea1b4c48a481fff32cf9",
+    "validation_rows": 110883
+  },
+  "IM_E3_mlp_s0": {
+    "archived_vs_batch": {
+      "e1": {
+        "IM_B_E1_round4_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_round4_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 125250
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "IM_B_E1_round4_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_round4_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 49152
+    },
+    "batch_vs_single": {
+      "e1": {
+        "IM_B_E1_round4_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_round4_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 1.1382896979439394e-06,
+      "max_by_horizon_ticks": [
+        3.2674859440362525e-07,
+        3.133767543239685e-07,
+        4.5128794734505817e-07,
+        9.616757528085884e-07,
+        8.000157138976505e-07,
+        1.1382896979439394e-06
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "1f3573cfbf58708e557402b5ccb7859e6c27f2ac2afa4bc1811e1deebd402759",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "ec3ab5e27deb77d06b1b5f7d42b0f2f0a4927e5634f0cafd4f1bd0d850a0c63e",
+        "prediction_sha256": "9b4ef52a9c7ca533306d977f41b24a891ae3892073f8ca4ae7d4cf0ee0295949",
+        "rows": 22325
+      },
+      "2025-02-05": {
+        "input_sha256": "8b5a8260461661bb758c9f333a35604430724c144156e04410f2218b345e43ef",
+        "prediction_sha256": "5e5e15fea28c843edb9699684015b8ffa759a6c47083aad399735e2d50afad4c",
+        "rows": 23600
+      },
+      "2025-03-03": {
+        "input_sha256": "bd05d8e6f6a73dfe25f937378316ebaf11bad948cb5f343218342d1c9b27cb4e",
+        "prediction_sha256": "9dc010364e76981e5fc65f7cdf4ee160f93e800a7642f3b8dabddec39b1aa830",
+        "rows": 26747
+      },
+      "2025-04-01": {
+        "input_sha256": "946a560ade9f80373f928836c594f2114bfb23af4b09d0fa3189bc4f3d6e3dd6",
+        "prediction_sha256": "f81753790428c73e1ff8787f30a70d51516d37a0af130afd2a94a59f0ef47962",
+        "rows": 16618
+      },
+      "2025-05-06": {
+        "input_sha256": "5f9d5ebe91e979e3135d8ae5c98d994a5383ca64c0509250fa050fe15e8f4dc3",
+        "prediction_sha256": "fac32657c1f581ec6a458803ce47ce4e5c179162c37ff7396db1919562fc0576",
+        "rows": 16846
+      },
+      "2025-06-03": {
+        "input_sha256": "f8d6cf722c6a32eedf7f50a1c0f39d1e71f9d4bdda5e7a2a5a985d36b8397a04",
+        "prediction_sha256": "35bc4e4c0d7c1aff0471e4d11629f3a84dd962aa6735ecf094a9647fbe215de1",
+        "rows": 19114
+      }
+    },
+    "horizons_seconds": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "predictor_id": "af9bb32a97051dba92b9ffd1618d1e1c709a1291164927a432c656ae804be5d8",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "04da18abafe0c890c056d0ffac0e220caf2cc62c01e14a7be7da707cf405db6f",
+    "validation_rows": 2432148
+  },
+  "IM_E3_mlp_s1": {
+    "archived_vs_batch": {
+      "e1": {
+        "IM_B_E1_round4_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_round4_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 125250
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "IM_B_E1_round4_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_round4_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 49152
+    },
+    "batch_vs_single": {
+      "e1": {
+        "IM_B_E1_round4_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_round4_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 7.317576629084499e-07,
+      "max_by_horizon_ticks": [
+        2.722904953733618e-07,
+        3.133767543239685e-07,
+        4.512879474560805e-07,
+        4.808378764042942e-07,
+        4.571518363860605e-07,
+        7.317576629084499e-07
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "1f3573cfbf58708e557402b5ccb7859e6c27f2ac2afa4bc1811e1deebd402759",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "ec3ab5e27deb77d06b1b5f7d42b0f2f0a4927e5634f0cafd4f1bd0d850a0c63e",
+        "prediction_sha256": "2491279752c4bcffcda23bff9dfb8b2eb923b06fe8a0d9e8bf370028e3adde00",
+        "rows": 22325
+      },
+      "2025-02-05": {
+        "input_sha256": "8b5a8260461661bb758c9f333a35604430724c144156e04410f2218b345e43ef",
+        "prediction_sha256": "961f935dd7185d6f39319c4753823d62f983262258d9c6c1b97709d4ea882726",
+        "rows": 23600
+      },
+      "2025-03-03": {
+        "input_sha256": "bd05d8e6f6a73dfe25f937378316ebaf11bad948cb5f343218342d1c9b27cb4e",
+        "prediction_sha256": "1f05a414b3570da61e8dae22f86f7112a7c6ddaf6300f27ffefc53c6979a6218",
+        "rows": 26747
+      },
+      "2025-04-01": {
+        "input_sha256": "946a560ade9f80373f928836c594f2114bfb23af4b09d0fa3189bc4f3d6e3dd6",
+        "prediction_sha256": "426c73aa60e196ff089d013b7a2847c4b1531940cda4aae88a74c8ca1d47d854",
+        "rows": 16618
+      },
+      "2025-05-06": {
+        "input_sha256": "5f9d5ebe91e979e3135d8ae5c98d994a5383ca64c0509250fa050fe15e8f4dc3",
+        "prediction_sha256": "0043830316dd876ab9d1dc38f5954393326695057a52fe9ef42ebaca774aec5e",
+        "rows": 16846
+      },
+      "2025-06-03": {
+        "input_sha256": "f8d6cf722c6a32eedf7f50a1c0f39d1e71f9d4bdda5e7a2a5a985d36b8397a04",
+        "prediction_sha256": "400e94418584409808fdf802921d189114affd245adc2e3fc23092ff1b9bc5f5",
+        "rows": 19114
+      }
+    },
+    "horizons_seconds": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "predictor_id": "0e44dd324919a55262c69135606189d13a5a2b5183ca83e1b44bc4100ac29f58",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "ed98e14f652369b337225c15bbaf943ce943d66eff6d29718ee0cc9f4b10f1ca",
+    "validation_rows": 2432148
+  },
+  "IM_E3_mlp_s2": {
+    "archived_vs_batch": {
+      "e1": {
+        "IM_B_E1_round4_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_round4_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 125250
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "IM_B_E1_round4_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_round4_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 49152
+    },
+    "batch_vs_single": {
+      "e1": {
+        "IM_B_E1_round4_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_round4_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 1.6261281396978688e-06,
+      "max_by_horizon_ticks": [
+        8.713295853723935e-07,
+        1.0968186401338897e-06,
+        1.3538638419241522e-06,
+        1.0418153988389633e-06,
+        1.3714555096022707e-06,
+        1.6261281396978688e-06
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "1f3573cfbf58708e557402b5ccb7859e6c27f2ac2afa4bc1811e1deebd402759",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "ec3ab5e27deb77d06b1b5f7d42b0f2f0a4927e5634f0cafd4f1bd0d850a0c63e",
+        "prediction_sha256": "891fd35073e0308721b86c6cd132d2d69d0b84a6dfe9d499b66a40782d862e80",
+        "rows": 22325
+      },
+      "2025-02-05": {
+        "input_sha256": "8b5a8260461661bb758c9f333a35604430724c144156e04410f2218b345e43ef",
+        "prediction_sha256": "61c48a38018aee2720a54e3a43f3f5c0901a1f4aee3c245e8effb87ca55ab56e",
+        "rows": 23600
+      },
+      "2025-03-03": {
+        "input_sha256": "bd05d8e6f6a73dfe25f937378316ebaf11bad948cb5f343218342d1c9b27cb4e",
+        "prediction_sha256": "97ee2576d56943358cd1c234b23ad5934565769696d47b1dd0a610a9aa63b16b",
+        "rows": 26747
+      },
+      "2025-04-01": {
+        "input_sha256": "946a560ade9f80373f928836c594f2114bfb23af4b09d0fa3189bc4f3d6e3dd6",
+        "prediction_sha256": "d710d598df96e81cfab5a53ca10e24702690660844561a046a48c1e23d8ace17",
+        "rows": 16618
+      },
+      "2025-05-06": {
+        "input_sha256": "5f9d5ebe91e979e3135d8ae5c98d994a5383ca64c0509250fa050fe15e8f4dc3",
+        "prediction_sha256": "2e8664ecd5ea12f20f91495bb2a2744682e2d197db48fc119a5cc44666fb4dfb",
+        "rows": 16846
+      },
+      "2025-06-03": {
+        "input_sha256": "f8d6cf722c6a32eedf7f50a1c0f39d1e71f9d4bdda5e7a2a5a985d36b8397a04",
+        "prediction_sha256": "60500d07c25e9b26b9969c91eff4257248e3e56a4e078520c49ab26a44d7bfa9",
+        "rows": 19114
+      }
+    },
+    "horizons_seconds": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "predictor_id": "9125b609e7db1a90fd45ecef9fa2f5f8979980734ab57c878c549dbb4fd2adc1",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "5b72432ae4abe7d1caa5246406cd123502c3a74f3cdf689d3cd8391dc8e83fd2",
+    "validation_rows": 2432148
+  },
+  "IM_E3_ridge": {
+    "archived_vs_batch": {
+      "e1": {
+        "IM_B_E1_round4_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_round4_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 125250
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "IM_B_E1_round4_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_round4_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 49152
+    },
+    "batch_vs_single": {
+      "e1": {
+        "IM_B_E1_round4_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_round4_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 8.881784197001252e-16,
+      "max_by_horizon_ticks": [
+        6.661338147750939e-16,
+        8.881784197001252e-16,
+        4.440892098500626e-16,
+        4.440892098500626e-16,
+        0.0,
+        0.0
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "1f3573cfbf58708e557402b5ccb7859e6c27f2ac2afa4bc1811e1deebd402759",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "ec3ab5e27deb77d06b1b5f7d42b0f2f0a4927e5634f0cafd4f1bd0d850a0c63e",
+        "prediction_sha256": "30ad2c3bacd5a495e42a58785e5a43102cde389939ab0833336ea924cb9af2dc",
+        "rows": 22325
+      },
+      "2025-02-05": {
+        "input_sha256": "8b5a8260461661bb758c9f333a35604430724c144156e04410f2218b345e43ef",
+        "prediction_sha256": "2e5deb490edbe09cd06ffbc3eb6f4704ca5a2e922e1b02b711aa32f3d53516d7",
+        "rows": 23600
+      },
+      "2025-03-03": {
+        "input_sha256": "bd05d8e6f6a73dfe25f937378316ebaf11bad948cb5f343218342d1c9b27cb4e",
+        "prediction_sha256": "032a308cca2a651e903d21d8d832c9d288956b7e10a6dd0dd471441f4ca47b3d",
+        "rows": 26747
+      },
+      "2025-04-01": {
+        "input_sha256": "946a560ade9f80373f928836c594f2114bfb23af4b09d0fa3189bc4f3d6e3dd6",
+        "prediction_sha256": "820b0f183c3ab874fd3ba135032f67bf8d9f0dbbaf1e5b8144e1ab63d03f9797",
+        "rows": 16618
+      },
+      "2025-05-06": {
+        "input_sha256": "5f9d5ebe91e979e3135d8ae5c98d994a5383ca64c0509250fa050fe15e8f4dc3",
+        "prediction_sha256": "a4d1b3834d50dd603e1738a615a10445fde6a3bcb0bdc3c63cde8bf454db042f",
+        "rows": 16846
+      },
+      "2025-06-03": {
+        "input_sha256": "f8d6cf722c6a32eedf7f50a1c0f39d1e71f9d4bdda5e7a2a5a985d36b8397a04",
+        "prediction_sha256": "26ba556f4ce1b60a4325074e808c43ede4aedca43ee3c31c4a59c1dd32ca6d86",
+        "rows": 19114
+      }
+    },
+    "horizons_seconds": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "predictor_id": "ea968d03b9275e46962ca66163cd1bf6442c2d00e80170bd79317a7c9f858690",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-10,
+    "validation_complete_sha256": "f7499c37533ca415938de16f0b6b0a84aea9c15cf25c295cbc30d748ad15b267",
+    "validation_rows": 2432148
+  },
+  "IM_E5_mlp_s0": {
+    "archived_vs_batch": {
+      "e1": {
+        "IM_B_E1_g16_b1_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g16_b1_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g8_b1_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g8_b1_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 125250
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "IM_B_E1_g16_b1_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g16_b1_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g8_b1_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g8_b1_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 49152
+    },
+    "batch_vs_single": {
+      "e1": {
+        "IM_B_E1_g16_b1_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g16_b1_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g8_b1_mlp_s0_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g8_b1_mlp_s0_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 1.951353767903896e-06,
+      "max_by_horizon_ticks": [
+        1.306994377614501e-06,
+        1.4101953942358136e-06,
+        9.025758944680717e-07,
+        1.2822343369300881e-06,
+        1.3714555096022707e-06,
+        1.951353767903896e-06
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "1f3573cfbf58708e557402b5ccb7859e6c27f2ac2afa4bc1811e1deebd402759",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "ec3ab5e27deb77d06b1b5f7d42b0f2f0a4927e5634f0cafd4f1bd0d850a0c63e",
+        "prediction_sha256": "0718022618cdce02dcfc76806442c8bf0f687979d7e4d059763c09ac3e16f1dc",
+        "rows": 22325
+      },
+      "2025-02-05": {
+        "input_sha256": "8b5a8260461661bb758c9f333a35604430724c144156e04410f2218b345e43ef",
+        "prediction_sha256": "714718379f147fd7087d5aa4c87a327d8de5c4569ed588ab8727a0eb5d2888e4",
+        "rows": 23600
+      },
+      "2025-03-03": {
+        "input_sha256": "bd05d8e6f6a73dfe25f937378316ebaf11bad948cb5f343218342d1c9b27cb4e",
+        "prediction_sha256": "661bb189b67e9b560795b7675be2e76ef3935c962d1daf0fc1b6c4f738699948",
+        "rows": 26747
+      },
+      "2025-04-01": {
+        "input_sha256": "946a560ade9f80373f928836c594f2114bfb23af4b09d0fa3189bc4f3d6e3dd6",
+        "prediction_sha256": "5241ad450507d7d930afb727285e8696028cd1724af16749d81d4b9605c68cd4",
+        "rows": 16618
+      },
+      "2025-05-06": {
+        "input_sha256": "5f9d5ebe91e979e3135d8ae5c98d994a5383ca64c0509250fa050fe15e8f4dc3",
+        "prediction_sha256": "b2aedf7898d947ec0f2cffde239f881c4ef8dfceb3fe61f7d149552dfafc166c",
+        "rows": 16846
+      },
+      "2025-06-03": {
+        "input_sha256": "f8d6cf722c6a32eedf7f50a1c0f39d1e71f9d4bdda5e7a2a5a985d36b8397a04",
+        "prediction_sha256": "7bbf869daf03ddd47f3e695ad2b424c3dedc7e054b835796d3a80c42192f270c",
+        "rows": 19114
+      }
+    },
+    "horizons_seconds": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "predictor_id": "5b3074dc06f1859e224c7cc5a673694efd8c68f2957f898a18ff74ce4c61257f",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "cbd300161a11ed54ce76b785e0978a4ad07a67d3576ff1ba7c4d7058f9b25187",
+    "validation_rows": 2432148
+  },
+  "IM_E5_mlp_s1": {
+    "archived_vs_batch": {
+      "e1": {
+        "IM_B_E1_g16_b1_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g16_b1_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g8_b1_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g8_b1_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 125250
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "IM_B_E1_g16_b1_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g16_b1_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g8_b1_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g8_b1_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 49152
+    },
+    "batch_vs_single": {
+      "e1": {
+        "IM_B_E1_g16_b1_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g16_b1_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g8_b1_mlp_s1_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g8_b1_mlp_s1_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 1.3009025114918416e-06,
+      "max_by_horizon_ticks": [
+        4.3566479268619673e-07,
+        6.26753508647937e-07,
+        9.025758940239825e-07,
+        4.808378764042942e-07,
+        6.285837751973666e-07,
+        1.3009025114918416e-06
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "1f3573cfbf58708e557402b5ccb7859e6c27f2ac2afa4bc1811e1deebd402759",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "ec3ab5e27deb77d06b1b5f7d42b0f2f0a4927e5634f0cafd4f1bd0d850a0c63e",
+        "prediction_sha256": "1bf5d2c3c1fbeb661cf50eb25f3ebc329c9f4f4eb4e67bcaa38a64dd44db7a5c",
+        "rows": 22325
+      },
+      "2025-02-05": {
+        "input_sha256": "8b5a8260461661bb758c9f333a35604430724c144156e04410f2218b345e43ef",
+        "prediction_sha256": "414572d1b873b2fbea9d2d84bdff4188798aa94b7fa9656cf08cd8d56a3cee46",
+        "rows": 23600
+      },
+      "2025-03-03": {
+        "input_sha256": "bd05d8e6f6a73dfe25f937378316ebaf11bad948cb5f343218342d1c9b27cb4e",
+        "prediction_sha256": "619aee3dccf3718a727f0cc6a6fe50632cf28a909b11eedad6e0fed0643d10dc",
+        "rows": 26747
+      },
+      "2025-04-01": {
+        "input_sha256": "946a560ade9f80373f928836c594f2114bfb23af4b09d0fa3189bc4f3d6e3dd6",
+        "prediction_sha256": "b10bef2295224064db738f65808b5388cf37ac28a9bce8d6fc47d54a7d5a0155",
+        "rows": 16618
+      },
+      "2025-05-06": {
+        "input_sha256": "5f9d5ebe91e979e3135d8ae5c98d994a5383ca64c0509250fa050fe15e8f4dc3",
+        "prediction_sha256": "9349a937154cc9e6fcec18290e2d2c6f0d6641c2c4e7c93a68b35cf75efb788d",
+        "rows": 16846
+      },
+      "2025-06-03": {
+        "input_sha256": "f8d6cf722c6a32eedf7f50a1c0f39d1e71f9d4bdda5e7a2a5a985d36b8397a04",
+        "prediction_sha256": "934dfe828eb4ab1e47a888d6fcaef408c04d504c1cb885e4959111da255fe3e7",
+        "rows": 19114
+      }
+    },
+    "horizons_seconds": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "predictor_id": "b712d05edcbc045b5389c025f0c2d1eaf7a330bf385ca8a0001b410c9866f1d4",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "5261ad7fc7f12eb162551fd2e640f7c643df632f931d5f8099ff6f8d55519ef5",
+    "validation_rows": 2432148
+  },
+  "IM_E5_mlp_s2": {
+    "archived_vs_batch": {
+      "e1": {
+        "IM_B_E1_g16_b1_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g16_b1_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g8_b1_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g8_b1_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 125250
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "IM_B_E1_g16_b1_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g16_b1_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g8_b1_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g8_b1_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 49152
+    },
+    "batch_vs_single": {
+      "e1": {
+        "IM_B_E1_g16_b1_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g16_b1_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g8_b1_mlp_s2_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g8_b1_mlp_s2_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 1.951353767903896e-06,
+      "max_by_horizon_ticks": [
+        4.0843574303228714e-07,
+        4.7006513126390814e-07,
+        6.769319211841207e-07,
+        6.411171684650441e-07,
+        1.600031427795301e-06,
+        1.951353767903896e-06
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "1f3573cfbf58708e557402b5ccb7859e6c27f2ac2afa4bc1811e1deebd402759",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "ec3ab5e27deb77d06b1b5f7d42b0f2f0a4927e5634f0cafd4f1bd0d850a0c63e",
+        "prediction_sha256": "b7b11ae78b124d3a3f34058b6285e921519715efbac4eaac0d48b4e55032122a",
+        "rows": 22325
+      },
+      "2025-02-05": {
+        "input_sha256": "8b5a8260461661bb758c9f333a35604430724c144156e04410f2218b345e43ef",
+        "prediction_sha256": "180aec64ebd72e4fa5fb15fb630afd9216199b6a565b8f13a5b7ff7296fcb37b",
+        "rows": 23600
+      },
+      "2025-03-03": {
+        "input_sha256": "bd05d8e6f6a73dfe25f937378316ebaf11bad948cb5f343218342d1c9b27cb4e",
+        "prediction_sha256": "99a85ed289d9212b8082b3f391a5d9333cb5595c82b6614813355a882b4b5790",
+        "rows": 26747
+      },
+      "2025-04-01": {
+        "input_sha256": "946a560ade9f80373f928836c594f2114bfb23af4b09d0fa3189bc4f3d6e3dd6",
+        "prediction_sha256": "82cc5e5c84c8525c8bc4af3ef57f5544f1a3b9a9fd2a0f3d3f2022815f07d86e",
+        "rows": 16618
+      },
+      "2025-05-06": {
+        "input_sha256": "5f9d5ebe91e979e3135d8ae5c98d994a5383ca64c0509250fa050fe15e8f4dc3",
+        "prediction_sha256": "de0d6dbee27225ec8ab70eb54623f17c5bb6782ba9b78c5b2c7a400305a99340",
+        "rows": 16846
+      },
+      "2025-06-03": {
+        "input_sha256": "f8d6cf722c6a32eedf7f50a1c0f39d1e71f9d4bdda5e7a2a5a985d36b8397a04",
+        "prediction_sha256": "d4a66e8016d7f766c2249240460c0d9f7fea0a1e11271d3273e48f079f1fb5a5",
+        "rows": 19114
+      }
+    },
+    "horizons_seconds": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "predictor_id": "ca54be156b372175b38678af0254eb624d9f0db0b1660696ef8254797112df02",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-05,
+    "validation_complete_sha256": "9bab03a96bc5ced31843869bfbbc70b8271fb8c6e6cee67814a8cdd35f86f94a",
+    "validation_rows": 2432148
+  },
+  "IM_E5_ridge": {
+    "archived_vs_batch": {
+      "e1": {
+        "IM_B_E1_g16_b1_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g16_b1_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g8_b1_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        },
+        "IM_B_E1_g8_b1_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 1753500
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 125250
+    },
+    "batch_vs_reload": {
+      "e1": {
+        "IM_B_E1_g16_b1_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g16_b1_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g8_b1_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        },
+        "IM_B_E1_g8_b1_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 688128
+        }
+      },
+      "max_abs_ticks": 0.0,
+      "max_by_horizon_ticks": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 49152
+    },
+    "batch_vs_single": {
+      "e1": {
+        "IM_B_E1_g16_b1_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g16_b1_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g8_b1_ridge_normal_BUY": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        },
+        "IM_B_E1_g8_b1_ridge_normal_SELL": {
+          "changed": 0,
+          "higher": 0,
+          "lower": 0,
+          "probes": 672
+        }
+      },
+      "max_abs_ticks": 8.881784197001252e-16,
+      "max_by_horizon_ticks": [
+        8.881784197001252e-16,
+        8.881784197001252e-16,
+        6.661338147750939e-16,
+        8.881784197001252e-16,
+        0.0,
+        0.0
+      ],
+      "rows": 48
+    },
+    "dataset_manifest_sha256": "1f3573cfbf58708e557402b5ccb7859e6c27f2ac2afa4bc1811e1deebd402759",
+    "days": {
+      "2025-01-02": {
+        "input_sha256": "ec3ab5e27deb77d06b1b5f7d42b0f2f0a4927e5634f0cafd4f1bd0d850a0c63e",
+        "prediction_sha256": "54e15753e0bf74c9b199fb6680277e1c0c70cb4b4a178aeb628f061f3bc399b2",
+        "rows": 22325
+      },
+      "2025-02-05": {
+        "input_sha256": "8b5a8260461661bb758c9f333a35604430724c144156e04410f2218b345e43ef",
+        "prediction_sha256": "8560f2a67a1a4e801ee98bf0ab0d9ccb4cee257ab9901cdc3d339f9f0f7c0d43",
+        "rows": 23600
+      },
+      "2025-03-03": {
+        "input_sha256": "bd05d8e6f6a73dfe25f937378316ebaf11bad948cb5f343218342d1c9b27cb4e",
+        "prediction_sha256": "51a0d3b4c25460785dfdbac1e6ade19c4fc4f009723442f9914db37d377743df",
+        "rows": 26747
+      },
+      "2025-04-01": {
+        "input_sha256": "946a560ade9f80373f928836c594f2114bfb23af4b09d0fa3189bc4f3d6e3dd6",
+        "prediction_sha256": "006c3b546a24fe11fb3c6e94612b53c66ba96bfc193fcd05a6a51664171fa658",
+        "rows": 16618
+      },
+      "2025-05-06": {
+        "input_sha256": "5f9d5ebe91e979e3135d8ae5c98d994a5383ca64c0509250fa050fe15e8f4dc3",
+        "prediction_sha256": "6cb9c949e568065cbe4c36d9ed6e67aa2540c245ea99e9b1a18462b5dab6b022",
+        "rows": 16846
+      },
+      "2025-06-03": {
+        "input_sha256": "f8d6cf722c6a32eedf7f50a1c0f39d1e71f9d4bdda5e7a2a5a985d36b8397a04",
+        "prediction_sha256": "d42b9c81bedefc0dde3fe1d894688b795e21025a25b41366e1f46d9270c1c87e",
+        "rows": 19114
+      }
+    },
+    "horizons_seconds": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "predictor_id": "174ef62985e2493e7ed24fae203f066c0d0fa6c6d2b7fe652a87aee6c2e51554",
+    "probe_state": "F=S_previous, ordinary slots 0..13, current half-spread",
+    "tolerance_ticks": 1e-10,
+    "validation_complete_sha256": "ccade04c4257737f5e038b6da8c898e27bf05305b965a85b254ed9acdbf72750",
+    "validation_rows": 2432148
+  }
+}

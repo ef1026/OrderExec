@@ -1,0 +1,10 @@
+{
+  "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+  "combinations": 3536,
+  "files": {
+    "summary.csv": "0c49ff4351f1dd1664c8ed54f218870a1df25acc59c2a1b53e4fa9fc69803128",
+    "slices.csv.gz": "28eeb5d08df482aca50a09b099231c5396b725ccb2dfa3d356cd51b8e043dbcb",
+    "daily.csv.gz": "7b7c96f5e18c3a6459df28b7a39ab3a0f8eb3ef4eed2439c28d47fc970806c86",
+    "grid.csv": "7621eb0166330304e39bbcbcf11af67a6eb904364ff77ee09497e3ba8755553f"
+  }
+}

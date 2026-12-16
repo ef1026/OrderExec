@@ -1,0 +1,44 @@
+{
+  "fills": [
+    "queue",
+    "cross"
+  ],
+  "format": "parquet+json+npz",
+  "keys": [
+    "run_id",
+    "split",
+    "strategy_id",
+    "symbol",
+    "day",
+    "contract",
+    "nominal_ns",
+    "start_ns",
+    "deadline_ns",
+    "side",
+    "quantity",
+    "fill"
+  ],
+  "null_reasons": {
+    "avg_price": "no fills",
+    "finish_seconds": "incomplete",
+    "maker_markout5_bps": "no measurable maker fill",
+    "market_vwap": "missing volume or turnover",
+    "other": "no valid observation",
+    "seed": "not applicable"
+  },
+  "splits": [
+    "execution_fit",
+    "execution_validation",
+    "historical_review"
+  ],
+  "time": "int64 ns",
+  "units": {
+    "ETF": "shares",
+    "IM": "contracts",
+    "decision_ns": "ns",
+    "is_bps": "bp",
+    "read_ns": "ns",
+    "signals": "ticks"
+  },
+  "version": 1
+}

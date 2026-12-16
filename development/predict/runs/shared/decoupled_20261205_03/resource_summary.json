@@ -1,0 +1,14 @@
+{
+  "max_concurrent_tasks": 32,
+  "tiers_observed": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "max_cpu_percent": 27.464518603759114,
+  "min_available_host_bytes": 187762712576,
+  "resource_backoffs": 0
+}

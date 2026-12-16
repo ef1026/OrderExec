@@ -1,0 +1,17 @@
+{
+  "excluded_session_helpers": [
+    {
+      "pid": 1212637,
+      "comm": "sshd"
+    },
+    {
+      "pid": 1751274,
+      "comm": "(sd-pam)"
+    },
+    {
+      "pid": 2592935,
+      "comm": "sshd"
+    }
+  ],
+  "other_uninspectable_own_processes": 0
+}

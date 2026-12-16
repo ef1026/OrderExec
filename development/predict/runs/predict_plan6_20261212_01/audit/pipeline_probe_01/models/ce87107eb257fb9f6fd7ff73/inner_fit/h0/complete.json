@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "IM",
+      "family": "lightgbm",
+      "pack": "P2",
+      "mode": "T1",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "inner_fit",
+    "horizon_index": 0,
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "91a0f228aa274715d95b8eb689420b69663180f7ed6b7477bc5d32d02cb3e532",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "selected": null,
+    "device": "cpu",
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model_contract.json": {
+      "bytes": 306,
+      "sha256": "313c40c49b361051a9458f73c1eda56c5022e14f6151421503348ea93e2b3fd8"
+    },
+    "models.joblib": {
+      "bytes": 2625,
+      "sha256": "73313635a98bc6c68cc72d3f06b00ac07de73d7ac3260b3d523a540f65ac77df"
+    },
+    "parameters_history.json": {
+      "bytes": 2169,
+      "sha256": "71bcb1767f85b7a400bd5f768ab1608d6322b0706cb9ffa1cd35c3102e3286a7"
+    },
+    "preprocessing.json": {
+      "bytes": 3416,
+      "sha256": "c2fbdda930fe6a215c2e243aed36b501cf8e558cf49d7e4462b5db990d1162d2"
+    },
+    "reload_probe.npz": {
+      "bytes": 46830,
+      "sha256": "5126ae4f2fbf251b2572d5b89397495105abfb8730a41a60735a70dd16a69f62"
+    },
+    "selection.json": {
+      "bytes": 64,
+      "sha256": "856c4f4d9d9ac9a92d9fb7596273bbfc3761285c532d7cb47f25d587d236dcd4"
+    }
+  },
+  "selection": {
+    "regression": {
+      "rounds": 1,
+      "actual_fits": 1
+    }
+  },
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 1
+  },
+  "fit_rows": 713,
+  "seconds": 0.11572774220257998,
+  "reload_exact": true
+}

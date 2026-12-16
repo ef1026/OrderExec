@@ -1,0 +1,46 @@
+{
+  "original_registry_sha256": "fe1e23a3345721299a008406c91b2e60e9b2fd5ae289995cfa63191820c305cf",
+  "core_registry_sha256": "328b3c5d03c58b4c0d233a88a1e9368f5d479ac985cc55dad8051e2be455cd18",
+  "gpu_slots_per_device": 4,
+  "ram_budget_bytes": 240518168576,
+  "admission_overrides": {
+    "cpu_workers": 16,
+    "task_ram_reservation_bytes": {
+      "table": 6442450944,
+      "sequence_or_flat": 21474836480
+    },
+    "task_write_reservation_bytes": {
+      "forest": 4294967296,
+      "other": 2147483648
+    },
+    "final_preparation_reservation_bytes": 0
+  },
+  "evidence": [
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/scheduler_tests_01/complete.json",
+      "sha256": "e7fd60e0bc4fb495bc4c1078a7a5e59b80e713ab893b410377abaa51ae59b4fd"
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/scheduler_tests_02/complete.json",
+      "sha256": "e7fd60e0bc4fb495bc4c1078a7a5e59b80e713ab893b410377abaa51ae59b4fd"
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/gpu_concurrency_02/complete.json",
+      "sha256": "74ef5964db6f9bd9d64f4a28ff3825b0ef86c2fa06e75f955dcab9cba6b106e0"
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_01/audit/memory_population_01/complete.json",
+      "sha256": "7bfde2bfd9e212975873fc68407492dd827abfb6cfdb6335305e91b0a1038d65"
+    }
+  ],
+  "staged_expansion_target": {
+    "cpu_workers": 16,
+    "gpu_slots_per_device": 4
+  },
+  "scientific_worker_settings_changed": false,
+  "change": "Target 24 slots; preserve reservations of already-running tasks. New P2/A tasks use measured 6/20 GiB RAM reserves. Host/GPU 20% headroom and data1 write reservations still gate every dispatch.",
+  "host_memory_at_revision": {
+    "MemTotal": 797795262464,
+    "MemAvailable": 390309183488
+  }
+}

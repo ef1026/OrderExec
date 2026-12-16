@@ -1,0 +1,35 @@
+{
+  "counts": [
+    {
+      "symbol": "IM",
+      "split": "train",
+      "rows": 675257
+    },
+    {
+      "symbol": "IM",
+      "split": "model_validation",
+      "rows": 2432148
+    },
+    {
+      "symbol": "IM",
+      "split": "final_evaluation",
+      "rows": 4996724
+    },
+    {
+      "symbol": "ETF",
+      "split": "train",
+      "rows": 538738
+    },
+    {
+      "symbol": "ETF",
+      "split": "model_validation",
+      "rows": 110883
+    },
+    {
+      "symbol": "ETF",
+      "split": "final_evaluation",
+      "rows": 323279
+    }
+  ],
+  "config_fingerprint": "38f1580bf0d78e18b4d371af48a61443899226354af0b0deec4bd84d5b53e319"
+}

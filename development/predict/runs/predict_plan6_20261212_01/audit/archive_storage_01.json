@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "archive_root": "/data_cfs/user_orderexec_plan6_20261212",
+  "available_bytes_reported": 898520580096,
+  "tests": [
+    {
+      "operation": "exclusive creation of owner.json with inherited layout",
+      "error": "OSError errno 28 ENOSPC"
+    },
+    {
+      "operation": "lfs setstripe -c 1 -i 1755 explicit_ost_probe_02.bin",
+      "error": "ENOSPC; empty failed probe retained"
+    }
+  ],
+  "inode_capacity_available": true,
+  "user_and_group_quotas_reported": {
+    "quota": 0,
+    "limit": 0
+  },
+  "usable_capacity_admitted_bytes": 0,
+  "existing_data_modified": false,
+  "new_probe_directory_only": true,
+  "reference": "https://support.hpe.com/hpesc/public/docDisplay?docId=a00113981en_us&docLocale=en_US&page=Lustre_Users_Report_ENOSPC_Errors.html"
+}

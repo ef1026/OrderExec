@@ -1,0 +1,110 @@
+{
+  "selection": {
+    "kind": "fixed",
+    "alpha": 20.0
+  },
+  "alpha": 20.0,
+  "training_rows": 704,
+  "candidate_history": [
+    {
+      "alpha": 0.000704,
+      "identity": {
+        "kind": "rho",
+        "rho": 1e-06
+      },
+      "aliases": [
+        {
+          "kind": "rho",
+          "rho": 1e-06
+        }
+      ],
+      "validation_unified_mse": 1.051303503527605,
+      "validation_count": 8451
+    },
+    {
+      "alpha": 0.00704,
+      "identity": {
+        "kind": "rho",
+        "rho": 1e-05
+      },
+      "aliases": [
+        {
+          "kind": "rho",
+          "rho": 1e-05
+        }
+      ],
+      "validation_unified_mse": 1.0495792120449978,
+      "validation_count": 8451
+    },
+    {
+      "alpha": 0.0704,
+      "identity": {
+        "kind": "rho",
+        "rho": 0.0001
+      },
+      "aliases": [
+        {
+          "kind": "rho",
+          "rho": 0.0001
+        }
+      ],
+      "validation_unified_mse": 1.0478672082770586,
+      "validation_count": 8451
+    },
+    {
+      "alpha": 0.704,
+      "identity": {
+        "kind": "rho",
+        "rho": 0.001
+      },
+      "aliases": [
+        {
+          "kind": "rho",
+          "rho": 0.001
+        }
+      ],
+      "validation_unified_mse": 1.0456956678491802,
+      "validation_count": 8451
+    },
+    {
+      "alpha": 7.04,
+      "identity": {
+        "kind": "rho",
+        "rho": 0.01
+      },
+      "aliases": [
+        {
+          "kind": "rho",
+          "rho": 0.01
+        }
+      ],
+      "validation_unified_mse": 1.0298048761275707,
+      "validation_count": 8451
+    },
+    {
+      "alpha": 20.0,
+      "identity": {
+        "kind": "fixed",
+        "alpha": 20.0
+      },
+      "aliases": [
+        {
+          "kind": "fixed",
+          "alpha": 20.0
+        }
+      ],
+      "validation_unified_mse": 1.010620443720166,
+      "validation_count": 8451
+    }
+  ],
+  "resolved_parameters": {
+    "alpha": 20.0,
+    "copy_X": true,
+    "fit_intercept": true,
+    "max_iter": null,
+    "positive": false,
+    "random_state": null,
+    "solver": "auto",
+    "tol": 0.0001
+  }
+}

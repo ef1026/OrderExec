@@ -1,0 +1,10 @@
+{
+  "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+  "partitions": 690,
+  "combinations": 7072,
+  "independent_simulations": 112176064,
+  "training_runs": 0,
+  "models": 16,
+  "selection_lock_sha256": "06c1b9ee9dd9ca1970362ba6ab3f4a9a287745ed7418167507d8a3a76a769929",
+  "old_results_unchanged": true
+}

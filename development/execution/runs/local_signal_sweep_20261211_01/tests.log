@@ -1,0 +1,32 @@
+test_flat_ties_and_null (test_local.LocalTests.test_flat_ties_and_null) ... ok
+test_isolated_peak_does_not_win (test_local.LocalTests.test_isolated_peak_does_not_win) ... ok
+test_registry_and_references (test_local.LocalTests.test_registry_and_references) ... ok
+test_wide_neighbors_not_only_adjacent (test_local.LocalTests.test_wide_neighbors_not_only_adjacent) ... ok
+test_bad_predictions_are_engineering_failures (test_model_signal_twap.ModelTests.test_bad_predictions_are_engineering_failures) ... ok
+test_horizon_mapping_deadline_and_missing_cache (test_model_signal_twap.ModelTests.test_horizon_mapping_deadline_and_missing_cache) ... ok
+test_level_one_ignores_deep_books_and_future (test_model_signal_twap.ModelTests.test_level_one_ignores_deep_books_and_future) ... ok
+test_model_enters_optimizer_and_buy_sell_sign (test_model_signal_twap.ModelTests.test_model_enters_optimizer_and_buy_sell_sign) ... ok
+test_unknown_or_missing_is_fallback_not_model (test_model_signal_twap.ModelTests.test_unknown_or_missing_is_fallback_not_model) ... ok
+test_buy_sell_symmetry (test_signal_twap.ExecutorTests.test_buy_sell_symmetry) ... ok
+test_full_future_cost_axis_not_signal_only (test_signal_twap.ExecutorTests.test_full_future_cost_axis_not_signal_only) ... ok
+test_integer_optimizer_matches_exhaustive (test_signal_twap.ExecutorTests.test_integer_optimizer_matches_exhaustive) ... ok
+test_ioc_fill_modes (test_signal_twap.ExecutorTests.test_ioc_fill_modes) ... ok
+test_label_deadline_tolerance_and_missing_timestamp (test_signal_twap.ExecutorTests.test_label_deadline_tolerance_and_missing_timestamp) ... ok
+test_monotonic_signal_and_irreversible_fills (test_signal_twap.ExecutorTests.test_monotonic_signal_and_irreversible_fills) ... ok
+test_oracle_strict_level_one_and_no_future_readiness (test_signal_twap.ExecutorTests.test_oracle_strict_level_one_and_no_future_readiness) ... ok
+test_tail_ignores_provider_and_deadline (test_signal_twap.ExecutorTests.test_tail_ignores_provider_and_deadline) ... ok
+test_window_target_is_fixed_and_feedback_updates_due (test_signal_twap.ExecutorTests.test_window_target_is_fixed_and_feedback_updates_due) ... ok
+test_zero_signal_matches_twap_all_grid_and_late_start (test_signal_twap.ExecutorTests.test_zero_signal_matches_twap_all_grid_and_late_start) ... ok
+test_four_gates (test_sweep.SweepTests.test_four_gates) ... ok
+test_full_grid_integer_and_ties (test_sweep.SweepTests.test_full_grid_integer_and_ties) ... ok
+test_lock_and_partial_recovery (test_sweep.SweepTests.test_lock_and_partial_recovery) ... ok
+test_neighborhood_priority_and_null (test_sweep.SweepTests.test_neighborhood_priority_and_null) ... ok
+test_recording_parallel_and_batch_order (test_sweep.SweepTests.test_recording_parallel_and_batch_order) ... ok
+test_registry (test_sweep.SweepTests.test_registry) ... ok
+test_seed_gate_not_mean (test_sweep.SweepTests.test_seed_gate_not_mean) ... ok
+test_zero_all_gamma (test_sweep.SweepTests.test_zero_all_gamma) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 2.297s
+
+OK

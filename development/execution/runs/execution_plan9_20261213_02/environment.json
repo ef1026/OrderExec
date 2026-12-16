@@ -1,0 +1,15 @@
+{
+  "executable": "python",
+  "python": "3.13.18 | packaged by conda-forge | (main, Nov 27 2026, 04:06:01) [GCC 15.3.0]",
+  "threads": 1,
+  "versions": {
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "polars": "2.2.0",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.10.0+cu128"
+  }
+}

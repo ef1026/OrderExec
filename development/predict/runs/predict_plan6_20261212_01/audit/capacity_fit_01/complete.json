@@ -1,0 +1,166 @@
+{
+  "passed": true,
+  "measurements": [
+    {
+      "task_id": "588ff6946857d5d01a62b74e",
+      "symbol": "IM",
+      "family": "random_forest",
+      "config": "C",
+      "mode": "T1",
+      "horizon_index": 0,
+      "training_days": 469,
+      "fit_rows": 445015,
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 636386
+      },
+      "model_bytes": 18449159,
+      "artifact_bytes": 18590625,
+      "seconds": 787.2558360518888,
+      "peak_worker_rss_bytes": 1981952000,
+      "used_for_model_selection": false,
+      "model_manifest_sha256": "3bd3efda384e8fb08b565e9dc931f41d0d4da123925109cb20af942a129050a9"
+    },
+    {
+      "task_id": "588ff6946857d5d01a62b74e",
+      "symbol": "IM",
+      "family": "random_forest",
+      "config": "C",
+      "mode": "T1",
+      "horizon_index": 5,
+      "training_days": 469,
+      "fit_rows": 406957,
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 276462
+      },
+      "model_bytes": 8271032,
+      "artifact_bytes": 8412369,
+      "seconds": 879.257201555185,
+      "peak_worker_rss_bytes": 1953673216,
+      "used_for_model_selection": false,
+      "model_manifest_sha256": "924188a706170b3e442b4ac1464accfe3280ff37d01ddce584b0845ffda38842"
+    },
+    {
+      "task_id": "7ee6f438034a98001640f7e1",
+      "symbol": "ETF",
+      "family": "random_forest",
+      "config": "C",
+      "mode": "T1",
+      "horizon_index": 0,
+      "training_days": 469,
+      "fit_rows": 460071,
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 661678
+      },
+      "model_bytes": 19279377,
+      "artifact_bytes": 19459053,
+      "seconds": 1443.3776071770117,
+      "peak_worker_rss_bytes": 3588915200,
+      "used_for_model_selection": false,
+      "model_manifest_sha256": "bbf5aca335e9dcbe7e254273df44e3615b582a0db024fe0b3e6b75ebfe309f56"
+    },
+    {
+      "task_id": "1997a79e34a0fbced4cfff00",
+      "symbol": "IM",
+      "family": "extra_trees",
+      "config": "A",
+      "mode": "T4",
+      "horizon_index": 0,
+      "training_days": 469,
+      "fit_rows": 445015,
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 463590
+      },
+      "model_bytes": 66024770,
+      "artifact_bytes": 66167000,
+      "seconds": 274.0880019403994,
+      "peak_worker_rss_bytes": 3588915200,
+      "used_for_model_selection": false,
+      "model_manifest_sha256": "e20e4368ea2e02263f4ca7b587297abc93e1495ce5dd79662ef687c658b02ca9"
+    },
+    {
+      "task_id": "1997a79e34a0fbced4cfff00",
+      "symbol": "IM",
+      "family": "extra_trees",
+      "config": "A",
+      "mode": "T4",
+      "horizon_index": 5,
+      "training_days": 469,
+      "fit_rows": 406957,
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 309712
+      },
+      "model_bytes": 87533474,
+      "artifact_bytes": 87676019,
+      "seconds": 268.59511873684824,
+      "peak_worker_rss_bytes": 3588915200,
+      "used_for_model_selection": false,
+      "model_manifest_sha256": "b82be086d67b518323027053fa63a639053e5e3f4a595558c1235296ee541da7"
+    },
+    {
+      "task_id": "c9bc059def5720cca8a6b8b2",
+      "symbol": "ETF",
+      "family": "extra_trees",
+      "config": "A",
+      "mode": "T4",
+      "horizon_index": 0,
+      "training_days": 469,
+      "fit_rows": 460071,
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 700036
+      },
+      "model_bytes": 41357428,
+      "artifact_bytes": 41536964,
+      "seconds": 361.82382623292506,
+      "peak_worker_rss_bytes": 3674198016,
+      "used_for_model_selection": false,
+      "model_manifest_sha256": "b6111ac2c951034070d1a058e2a5a7db98837d1643d13ca436d8084e012680f8"
+    },
+    {
+      "task_id": "c9bc059def5720cca8a6b8b2",
+      "symbol": "ETF",
+      "family": "extra_trees",
+      "config": "A",
+      "mode": "T4",
+      "horizon_index": 5,
+      "training_days": 469,
+      "fit_rows": 801517,
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 687672
+      },
+      "model_bytes": 85240602,
+      "artifact_bytes": 85420089,
+      "seconds": 720.5933706946671,
+      "peak_worker_rss_bytes": 4018102272,
+      "used_for_model_selection": false,
+      "model_manifest_sha256": "8903de00d1a00d92f788e2d7e243bb8d7ccff901bd1aa44e3a16f19d2a0851a3"
+    },
+    {
+      "task_id": "7ee6f438034a98001640f7e1",
+      "symbol": "ETF",
+      "family": "random_forest",
+      "config": "C",
+      "mode": "T1",
+      "horizon_index": 5,
+      "training_days": 469,
+      "fit_rows": 801517,
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 850874
+      },
+      "model_bytes": 24888107,
+      "artifact_bytes": 25067365,
+      "seconds": 3299.4684678139165,
+      "peak_worker_rss_bytes": 3906355200,
+      "used_for_model_selection": false,
+      "model_manifest_sha256": "f803c7572ae9ac0e66e66c3aea4fcb0f79f461cea671ba4478008e390626555c"
+    }
+  ],
+  "failures": []
+}

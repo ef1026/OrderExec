@@ -1,0 +1,419 @@
+{
+  "passed": true,
+  "run_id": "decoupled_20261205_03",
+  "checks": [
+    {
+      "requirement": "A 全部配置与等价映射",
+      "passed": true,
+      "evidence": {
+        "registered_runs": 160,
+        "unique_fitted_models": 96
+      }
+    },
+    {
+      "requirement": "A model_validation 全量预测文件",
+      "passed": true,
+      "evidence": {
+        "unique_models": 96,
+        "summary_sha256": "9cce2701bc83c86b6755b291585b936befaadb5f9d9f82198e061874cc4dcb3e"
+      }
+    },
+    {
+      "requirement": "A final_evaluation 全量预测文件",
+      "passed": true,
+      "evidence": {
+        "unique_models": 96,
+        "summary_sha256": "3bac2f067181b442fe43946f4f11764a54acee332a25711507890a80ba31641a"
+      }
+    },
+    {
+      "requirement": "B/C execution_validation 两品种双撮合三策略严格配对",
+      "passed": true,
+      "evidence": [
+        {
+          "config": {
+            "interval": 15.0,
+            "ttl": 15.0,
+            "urgent": 0.2,
+            "cooldown_seconds": 3.0,
+            "spread_cap_ticks": {
+              "IM": 5.0,
+              "ETF": 3.0
+            },
+            "take": 1,
+            "signal_reduction": "mean_signed_available_horizons",
+            "threshold": "half_current_spread",
+            "twap": {
+              "interval": 5.0,
+              "ttl": 5.0,
+              "urgent": 0.2
+            },
+            "minutes": 2.0,
+            "stride": 5.0,
+            "skip_open": 5.0,
+            "latency_ms": 500,
+            "cancel_ms": 500
+          },
+          "symbol": "IM",
+          "split": "execution_validation",
+          "fill": "queue",
+          "parent_count": 11592,
+          "days": 126,
+          "paired_keys_verified": true,
+          "skipped_windows": 0,
+          "parents_sha256": "a7e144d5a3eedbfe8e728e50c9944833e41e7c21c79ec85139add0093ace52a9",
+          "paired_sha256": "26e98d89d9c991463b21f4c6ea5e4ff4d91dd67e692682ee2fbb03fdd619c6d5"
+        },
+        {
+          "config": {
+            "interval": 15.0,
+            "ttl": 15.0,
+            "urgent": 0.2,
+            "cooldown_seconds": 3.0,
+            "spread_cap_ticks": {
+              "IM": 5.0,
+              "ETF": 3.0
+            },
+            "take": 1,
+            "signal_reduction": "mean_signed_available_horizons",
+            "threshold": "half_current_spread",
+            "twap": {
+              "interval": 5.0,
+              "ttl": 5.0,
+              "urgent": 0.2
+            },
+            "minutes": 2.0,
+            "stride": 5.0,
+            "skip_open": 5.0,
+            "latency_ms": 500,
+            "cancel_ms": 500
+          },
+          "symbol": "IM",
+          "split": "execution_validation",
+          "fill": "cross",
+          "parent_count": 11592,
+          "days": 126,
+          "paired_keys_verified": true,
+          "skipped_windows": 0,
+          "parents_sha256": "490b72af90ba0942a5bdf1828e12a545b3aadd3ba2a05a949e5a07c3c5b53f3f",
+          "paired_sha256": "73d0dca6020f5aed0181a07c08adea3256fc984f99691f9702c0c8cc48f21572"
+        },
+        {
+          "config": {
+            "interval": 15.0,
+            "ttl": 15.0,
+            "urgent": 0.2,
+            "cooldown_seconds": 3.0,
+            "spread_cap_ticks": {
+              "IM": 5.0,
+              "ETF": 3.0
+            },
+            "take": 1,
+            "signal_reduction": "mean_signed_available_horizons",
+            "threshold": "half_current_spread",
+            "twap": {
+              "interval": 5.0,
+              "ttl": 5.0,
+              "urgent": 0.2
+            },
+            "minutes": 2.0,
+            "stride": 5.0,
+            "skip_open": 5.0,
+            "latency_ms": 500,
+            "cancel_ms": 500
+          },
+          "symbol": "ETF",
+          "split": "execution_validation",
+          "fill": "queue",
+          "parent_count": 11592,
+          "days": 126,
+          "paired_keys_verified": true,
+          "skipped_windows": 0,
+          "parents_sha256": "cd3dfb728def6a02f3e60877e51d3a91394f2ef34ddf17e4bb19c119b5bfea57",
+          "paired_sha256": "510109dcda8849fbc1fb5b0e810d91e7a51fd14fb0bb29eb432f3891018b6643"
+        },
+        {
+          "config": {
+            "interval": 15.0,
+            "ttl": 15.0,
+            "urgent": 0.2,
+            "cooldown_seconds": 3.0,
+            "spread_cap_ticks": {
+              "IM": 5.0,
+              "ETF": 3.0
+            },
+            "take": 1,
+            "signal_reduction": "mean_signed_available_horizons",
+            "threshold": "half_current_spread",
+            "twap": {
+              "interval": 5.0,
+              "ttl": 5.0,
+              "urgent": 0.2
+            },
+            "minutes": 2.0,
+            "stride": 5.0,
+            "skip_open": 5.0,
+            "latency_ms": 500,
+            "cancel_ms": 500
+          },
+          "symbol": "ETF",
+          "split": "execution_validation",
+          "fill": "cross",
+          "parent_count": 11592,
+          "days": 126,
+          "paired_keys_verified": true,
+          "skipped_windows": 0,
+          "parents_sha256": "cc12750cc89677df675865958a6fb469714e0a21fcc2e88a6df7c033ebdc85ad",
+          "paired_sha256": "312328800a8faf3e44168bf0715636d3ec2e345be0ae362b3a76fc37984cf36f"
+        }
+      ]
+    },
+    {
+      "requirement": "B/C final_evaluation 两品种双撮合三策略严格配对",
+      "passed": true,
+      "evidence": [
+        {
+          "config": {
+            "interval": 15.0,
+            "ttl": 15.0,
+            "urgent": 0.2,
+            "cooldown_seconds": 3.0,
+            "spread_cap_ticks": {
+              "IM": 5.0,
+              "ETF": 3.0
+            },
+            "take": 1,
+            "signal_reduction": "mean_signed_available_horizons",
+            "threshold": "half_current_spread",
+            "twap": {
+              "interval": 5.0,
+              "ttl": 5.0,
+              "urgent": 0.2
+            },
+            "minutes": 2.0,
+            "stride": 5.0,
+            "skip_open": 5.0,
+            "latency_ms": 500,
+            "cancel_ms": 500
+          },
+          "symbol": "IM",
+          "split": "final_evaluation",
+          "fill": "queue",
+          "parent_count": 20116,
+          "days": 219,
+          "paired_keys_verified": true,
+          "skipped_windows": 16,
+          "parents_sha256": "f2ed0eb44d9f88a9298181e8bc92a8fa5d9d922e87378f314795df29b6834f40",
+          "paired_sha256": "35b91cfd2228e57775f50ba45e68a6b7378caff365474b466378e66b3339b5d1"
+        },
+        {
+          "config": {
+            "interval": 15.0,
+            "ttl": 15.0,
+            "urgent": 0.2,
+            "cooldown_seconds": 3.0,
+            "spread_cap_ticks": {
+              "IM": 5.0,
+              "ETF": 3.0
+            },
+            "take": 1,
+            "signal_reduction": "mean_signed_available_horizons",
+            "threshold": "half_current_spread",
+            "twap": {
+              "interval": 5.0,
+              "ttl": 5.0,
+              "urgent": 0.2
+            },
+            "minutes": 2.0,
+            "stride": 5.0,
+            "skip_open": 5.0,
+            "latency_ms": 500,
+            "cancel_ms": 500
+          },
+          "symbol": "IM",
+          "split": "final_evaluation",
+          "fill": "cross",
+          "parent_count": 20116,
+          "days": 219,
+          "paired_keys_verified": true,
+          "skipped_windows": 16,
+          "parents_sha256": "34ef0ef3e069cc5c90434ff5b0b5b72a4f6fa05070768d51189edc2785041e38",
+          "paired_sha256": "8247c7be74d4d948d2353e97a644f424077f32560e8791289072a1fbb01a1514"
+        },
+        {
+          "config": {
+            "interval": 15.0,
+            "ttl": 15.0,
+            "urgent": 0.2,
+            "cooldown_seconds": 3.0,
+            "spread_cap_ticks": {
+              "IM": 5.0,
+              "ETF": 3.0
+            },
+            "take": 1,
+            "signal_reduction": "mean_signed_available_horizons",
+            "threshold": "half_current_spread",
+            "twap": {
+              "interval": 5.0,
+              "ttl": 5.0,
+              "urgent": 0.2
+            },
+            "minutes": 2.0,
+            "stride": 5.0,
+            "skip_open": 5.0,
+            "latency_ms": 500,
+            "cancel_ms": 500
+          },
+          "symbol": "ETF",
+          "split": "final_evaluation",
+          "fill": "queue",
+          "parent_count": 20148,
+          "days": 219,
+          "paired_keys_verified": true,
+          "skipped_windows": 0,
+          "parents_sha256": "e69a348d299ec392e503255f03c987d3210e544ba42e9c8678aa35516911bfb7",
+          "paired_sha256": "f32789dd0a38581244ad83bcc53455ea50abaacfc2bf0bbcd1b3037c2ea6b97e"
+        },
+        {
+          "config": {
+            "interval": 15.0,
+            "ttl": 15.0,
+            "urgent": 0.2,
+            "cooldown_seconds": 3.0,
+            "spread_cap_ticks": {
+              "IM": 5.0,
+              "ETF": 3.0
+            },
+            "take": 1,
+            "signal_reduction": "mean_signed_available_horizons",
+            "threshold": "half_current_spread",
+            "twap": {
+              "interval": 5.0,
+              "ttl": 5.0,
+              "urgent": 0.2
+            },
+            "minutes": 2.0,
+            "stride": 5.0,
+            "skip_open": 5.0,
+            "latency_ms": 500,
+            "cancel_ms": 500
+          },
+          "symbol": "ETF",
+          "split": "final_evaluation",
+          "fill": "cross",
+          "parent_count": 20148,
+          "days": 219,
+          "paired_keys_verified": true,
+          "skipped_windows": 0,
+          "parents_sha256": "aa30294b37f2d028e81b139cdfcc0577d41fd5f60489868e35556b0734085573",
+          "paired_sha256": "352381bda59fa511fda4034aeea5fda8e9897ac05a364deecd787079832a1827"
+        }
+      ]
+    },
+    {
+      "requirement": "原代码与全部原始行情未改",
+      "passed": true,
+      "evidence": {
+        "parquet_files": 2112,
+        "protected_code": [
+          "algos.py",
+          "evaluate.py",
+          "requirements.txt",
+          "proposal.md"
+        ]
+      }
+    },
+    {
+      "requirement": "p0_pass.json",
+      "passed": true,
+      "evidence": {
+        "sha256": "b0a6323f1e70c5270d315755f8356938899844fbed50fca1f2de6953a507e7d5"
+      }
+    },
+    {
+      "requirement": "tests_pass.json",
+      "passed": true,
+      "evidence": {
+        "sha256": "b63a951b6e808fc1a880b9fd4f0882a42150ba416f5bbd3c4336ec987d0cfada"
+      }
+    },
+    {
+      "requirement": "smoke_pass.json",
+      "passed": true,
+      "evidence": {
+        "sha256": "056e7411fc46e0ef2f7c1a51df6a0a9764d4bdd1082e6fd51bba5916ed023926"
+      }
+    },
+    {
+      "requirement": "models_frozen.json",
+      "passed": true,
+      "evidence": {
+        "sha256": "5fc931f8a26dd564595e1a6d4935e5e0d834f89d6de2bf017de3ef51805430ea"
+      }
+    },
+    {
+      "requirement": "execution_frozen.json",
+      "passed": true,
+      "evidence": {
+        "sha256": "005eb45d3163702e0c574b0b8f1219faef30ab836a9e58a22bf26e783543b86b"
+      }
+    },
+    {
+      "requirement": "formal_stage_frozen.json",
+      "passed": true,
+      "evidence": {
+        "sha256": "39278d08e4297972d916817fe83a865d128163764e6775fb604b76691cf764d7"
+      }
+    },
+    {
+      "requirement": "全局共享并发预算与资源记录",
+      "passed": true,
+      "evidence": {
+        "max_concurrent_tasks": 32,
+        "tiers_observed": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "max_cpu_percent": 27.464518603759114,
+        "min_available_host_bytes": 187762712576,
+        "resource_backoffs": 0
+      }
+    },
+    {
+      "requirement": "全量索引、模型选择与原始轨迹独立复查",
+      "passed": true,
+      "evidence": {
+        "train_only_target_scaling_and_unique_sample_keys": true,
+        "all_shared_index_rows_checked": 9077029,
+        "ridge_candidate_fits": 144,
+        "mlp_checkpoints_and_early_stopping_verified": 72,
+        "maximum_reloaded_validation_mse_difference": 2.3822999128952915e-10,
+        "original_source_full_trajectory_replays": 48,
+        "preexisting_model_and_data_helpers_unchanged": true,
+        "source_sha256": "a218da3132f612377871187868993a187fb10d907fb8b1efbb232f7e4c8eaa8d"
+      }
+    }
+  ],
+  "failed_tasks": [],
+  "unfinished_items": [],
+  "prediction_report_sha256": "be487e0146057b7b2e622ed2ff700dc3bfb00e02a18ae1979c2f8376380bee13",
+  "execution_report_sha256": "3eec47397e065c24085f53a35761781496528eaf006e0008b37cadccaf6549fb",
+  "generated_report_sha256": {
+    "prediction": "b59fd39143a7b358f7421a2994f1f5e66847e4b3a28d23d4336d2d713f85d65c",
+    "execution": "c79e581461c9c2f5f593f9fe8041b560c389242322b1282d01c0bd64af88150d"
+  },
+  "independent_audit_sha256": "3bf9b585bb3722904c7ef9e6f09b37f2f830041614cdb65fa4abb0c4a9d0c1fc",
+  "recovery_history_sha256": "edc223988ac586db59a6f33359f03853d816013ff7cc113e1d077c8e6468990d",
+  "report_analysis_sources_sha256": {
+    "prediction_metrics.csv": "7443ffaa272beb42da43976527c090bb3515128956f8b05509952d9518bcce29",
+    "execution_final_evaluation_metrics.csv": "7bc1845243e0aa6b7b7eb5b5ff012054098a95ec0fb0e8f6d851ae5213cbf020",
+    "execution_execution_validation_metrics.csv": "c16a031e60de963c7cbe01e0bc84a2b47190dc7256dbbdc8552f0c81dbc7e7f4",
+    "prediction_model_validation_metrics.csv": "c5ebcf14650d29aced09c15788778b2f8ce7c61d519ab2c879499d849bd43a55",
+    "prediction_final_evaluation_metrics.csv": "0ba9feff3e00e98cfdad24271e8232086ca5d826bef021acbc08c3d19fe61b6e"
+  },
+  "source_archive_sha256": "b8c01064bf99be112c5118f07d032cdee30072b364be0650d79dde2fb2ed8300"
+}

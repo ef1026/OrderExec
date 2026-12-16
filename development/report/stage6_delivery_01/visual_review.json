@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checked": "Both actual PNGs inspected: labels legible, all completed three-fold configurations shown, extreme ETF scores retained on logarithmic axis, legend outside plotting area.",
+  "figures": {
+    "IM_all_scores.png": "2ab04ea3f88ae7885ce938040f149bcb962e0b0301c8ab646bb958c13ae338a8",
+    "ETF_all_scores.png": "d19cf65c0536c4e2ee5bf168e4e7356b9a6131f21338dc2a235e31d030f4eabf"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "time_ns": 1797039737630400812,
+  "plan_section": "15",
+  "operation": "CPU affinity bounds for owned workers",
+  "worker_cpu_limit": 4,
+  "maximum_six_worker_cpu_pool": 24,
+  "controller_sha256": "e4ee87dd54cbbc6859a0202b8a1091d092523c629db2a3052924f5fb3ab8cb5d",
+  "prediction_equivalence_sha256": "1a0d4b19e07b991dbafc79d0e6b7ce0e26413b2f30861258bde58e406c57d22d",
+  "frozen_training_code_modified": false,
+  "registered_model_parameters_modified": false,
+  "live_worker_checks": [
+    {
+      "pid": 3929858,
+      "cpu_masks": [
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "all_threads_four_cpus": true
+    },
+    {
+      "pid": 3929859,
+      "cpu_masks": [
+        [
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "all_threads_four_cpus": true
+    },
+    {
+      "pid": 3929861,
+      "cpu_masks": [
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "all_threads_four_cpus": true
+    },
+    {
+      "pid": 4074410,
+      "cpu_masks": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "all_threads_four_cpus": true
+    },
+    {
+      "pid": 4074411,
+      "cpu_masks": [
+        [
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "all_threads_four_cpus": true
+    },
+    {
+      "pid": 4074957,
+      "cpu_masks": [
+        [
+          20,
+          21,
+          22,
+          23
+        ]
+      ],
+      "all_threads_four_cpus": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "evaluation",
+  "done": 438,
+  "total": 438,
+  "last": [
+    "oracle_twap_20261205_02",
+    "evaluation",
+    "ETF",
+    "2026-11-25"
+  ],
+  "elapsed_seconds": 29.4319603969343
+}

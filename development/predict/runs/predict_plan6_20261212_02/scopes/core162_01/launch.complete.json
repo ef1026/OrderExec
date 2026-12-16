@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "pid": 3014083,
+  "reused_groups": 36,
+  "expected_core_groups": 162,
+  "cpu_worker_limit": 8,
+  "gpu_slots_per_device": 2,
+  "all_experiments_complete": false,
+  "start_ticks": 448604183
+}

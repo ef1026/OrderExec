@@ -1,0 +1,1 @@
+{"passed": true, "tests_log_sha256": "d67b336366b5bf388e1b8d8db4e56881e2c1fb1367cb84aa1ed6233d68d42dbc", "check_log_sha256": "6a719ee8c5555bc65b390b36ddb419ba004a13cbacc03011cf1e39617ba43baa", "source_manifest_sha256": "d35817c13fb38f2fab579ceb2ff4a8478f12d8eb7ecc4c9735177c046312df35", "required_development_groups": 186, "final_groups": 14, "primary_tests": 8}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "tests": 43,
+  "server_interpreter": "python",
+  "code_manifest_sha256": "e7f05ad89fc7d1ca354c668c108b23c8b9f1bad4c012bc6ca3c318f48f39ac62",
+  "test_log_sha256": "c685d1de26e2495e863031bdd9fd62967cc649b2069a609d22ca97a960f374a6",
+  "environment_sha256": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5"
+}

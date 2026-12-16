@@ -1,0 +1,42 @@
+[
+  {
+    "identity": "655e66be6f3fa128d23cf834450310804e3b399efbe2c40c51e0a48597ad29d4",
+    "split": "validation",
+    "symbol": "IM",
+    "day": "2025-07-01",
+    "rows": 9568,
+    "parents": 92,
+    "skipped_windows": [],
+    "source_rows": {
+      "rows": 24924,
+      "ready": 16480
+    },
+    "seconds": 1.7348163817077875,
+    "independent_fill_modes_equal": true,
+    "trace_count": 208,
+    "files": {
+      "parents.parquet": "3b91fa32a0a91070854c9d88d1e26e0bce6f5c697c058783373efafc5832aa28",
+      "traces.jsonl.gz": "1a8f4818a1cc8ecc01e23d0aedb72a301a6ecaea016dfc4aa2211f942a5e027d"
+    }
+  },
+  {
+    "identity": "655e66be6f3fa128d23cf834450310804e3b399efbe2c40c51e0a48597ad29d4",
+    "split": "validation",
+    "symbol": "ETF",
+    "day": "2025-07-01",
+    "rows": 9568,
+    "parents": 92,
+    "skipped_windows": [],
+    "source_rows": {
+      "rows": 4708,
+      "ready": 4160
+    },
+    "seconds": 2.187245334032923,
+    "independent_fill_modes_equal": true,
+    "trace_count": 208,
+    "files": {
+      "parents.parquet": "8253d78620d1c85c323c1b523307eaa7697ca379862f232c153b627047493170",
+      "traces.jsonl.gz": "6bd8e51d32b643b1ec5acbe7a47bd29dc137648ee832c49dc363ca51e8896197"
+    }
+  }
+]

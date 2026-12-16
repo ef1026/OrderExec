@@ -1,0 +1,40 @@
+{
+  "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+  "counts": {
+    "traces": 5439960,
+    "decisions": 57119580,
+    "integer_optimality_checks": 54322512,
+    "model_signal_checks": 50772960,
+    "partitions": 345,
+    "simulations": 250238160,
+    "referenced_rows": 6982800,
+    "skipped_arrival_windows": 0,
+    "old_trace_checks": 0
+  },
+  "decision_reasons": {
+    "oracle": 3549552,
+    "invalid_label": 2797068,
+    "model": 50772960
+  },
+  "reproduced_reference_rows": {
+    "development/execution/runs/joint_signal_sweep_20261206_01": 0
+  },
+  "selection_recomputed": true,
+  "all_checks_passed": true,
+  "training_runs": 0,
+  "audit_script_sha256": "76c45a1e90c246768b2d6c73c7bcdc099765c590fd46df2e023fcea9c986be1c",
+  "selection_lock_sha256": "69f99df07326f8d5ab68ae7df3eef2cb2e5cb32983313967104e3a7e5253fff0",
+  "protected": {
+    "development/report/report2.md": "d75403d429e79013f1af10d0fa477a2dbb067e462e1a9d6ac126570e07a31ae2",
+    "development/report/report4.md": "3684827ec234cf367518bfa5872c7ab14864e6652598b5876a96d5e5ac1762c9",
+    "development/report/report1.md": "6c265a30aa4c7e20daf5d1c3abcce2ef6d0cbe692d5fa58d6320250eb769da06",
+    "development/report/report3.md": "602297abf44e95b8c3367469ea0e1b2a7d7ea0a1f6829dfb2db4e7ea1587b317",
+    "development/execution/runs/joint_signal_sweep_20261206_01/manifest.json": "a8e361f6bf2fe36522b9b0d55997fdcff755270d5e6c5027472f2583f13d2a1d",
+    "development/execution/runs/joint_signal_sweep_20261206_01/registry.json": "dd8b633ea64e910ec264c7557e305e7d69daa8d510305c77011366b0a9992565",
+    "development/execution/runs/joint_signal_sweep_20261206_01/complete.json": "d7455721bceb272607500004fde385f5b45a24624706951874ab65c1ccba201a",
+    "development/execution/runs/joint_signal_sweep_20261206_01/replay_complete.json": "a4246560bf1230ff876a441d54aa2a0ec3d376ae229df3844809cd36480747b6",
+    "development/execution/runs/joint_signal_sweep_20261206_01/selection.json": "8b16420592a04dafe7e5a2c79472bb5b15a085256e77c7577739e54bb545ffd5",
+    "development/execution/runs/joint_signal_sweep_20261206_01/selection.lock.json": "06c1b9ee9dd9ca1970362ba6ab3f4a9a287745ed7418167507d8a3a76a769929",
+    "development/execution/runs/joint_signal_sweep_20261206_01/independent_audit.json": "52edc9e818da9027f0315ab3271226b40fbca1b392f7dd785b30f5bf09a2268f"
+  }
+}

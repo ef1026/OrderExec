@@ -1,0 +1,20 @@
+{
+  "task_id": "1997a79e34a0fbced4cfff00",
+  "symbol": "IM",
+  "family": "extra_trees",
+  "config": "A",
+  "mode": "T4",
+  "horizon_index": 5,
+  "training_days": 469,
+  "fit_rows": 406957,
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 309712
+  },
+  "model_bytes": 87533474,
+  "artifact_bytes": 87676019,
+  "seconds": 268.59511873684824,
+  "peak_worker_rss_bytes": 3588915200,
+  "used_for_model_selection": false,
+  "model_manifest_sha256": "b82be086d67b518323027053fa63a639053e5e3f4a595558c1235296ee541da7"
+}

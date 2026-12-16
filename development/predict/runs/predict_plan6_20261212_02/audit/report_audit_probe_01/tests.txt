@@ -1,0 +1,16 @@
+test_plan6_report_audit (unittest.loader._FailedTest.test_plan6_report_audit) ... ERROR
+
+======================================================================
+ERROR: test_plan6_report_audit (unittest.loader._FailedTest.test_plan6_report_audit)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_plan6_report_audit
+Traceback (most recent call last):
+  File ".venv/lib/python3.13/unittest/loader.py", line 141, in loadTestsFromName
+    module = __import__(module_name)
+ModuleNotFoundError: No module named 'development.predict.tests.test_plan6_report_audit'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

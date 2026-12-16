@@ -1,0 +1,9 @@
+# Dedicated orderexec environment; freeze resolved versions with P0 artifacts.
+numpy
+polars
+pyarrow
+matplotlib
+scikit-learn==1.9.1
+joblib
+torch==2.10.0+cu128
+# Obtain torch from https://download.pytorch.org/whl/cu128 (or verified offline wheels).

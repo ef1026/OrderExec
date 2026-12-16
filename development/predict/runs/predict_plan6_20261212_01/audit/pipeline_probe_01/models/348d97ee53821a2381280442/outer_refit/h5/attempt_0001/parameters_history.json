@@ -1,0 +1,19 @@
+{
+  "selection": {
+    "kind": "rho",
+    "rho": 0.01
+  },
+  "alpha": 5.43,
+  "training_rows": 543,
+  "candidate_history": null,
+  "resolved_parameters": {
+    "alpha": 5.43,
+    "copy_X": true,
+    "fit_intercept": true,
+    "max_iter": null,
+    "positive": false,
+    "random_state": null,
+    "solver": "auto",
+    "tol": 0.0001
+  }
+}

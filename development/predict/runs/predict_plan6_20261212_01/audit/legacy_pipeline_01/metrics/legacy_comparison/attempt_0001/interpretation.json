@@ -1,0 +1,8 @@
+{
+  "descriptive_only": true,
+  "new_training": 0,
+  "main_44_test_family_member": false,
+  "historical_2025_first_half_used_for_old_model_selection": true,
+  "old_models_previously_used_development_labels": true,
+  "common_population_recomputed_for_new_models": true
+}

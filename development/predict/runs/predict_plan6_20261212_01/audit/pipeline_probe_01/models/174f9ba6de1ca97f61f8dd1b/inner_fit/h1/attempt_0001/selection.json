@@ -1,0 +1,14 @@
+{
+  "classifier": {
+    "rounds": 20,
+    "actual_fits": 1
+  },
+  "up": {
+    "rounds": 10,
+    "actual_fits": 1
+  },
+  "down": {
+    "rounds": 3,
+    "actual_fits": 1
+  }
+}

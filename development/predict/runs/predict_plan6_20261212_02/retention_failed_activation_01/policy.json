@@ -1,0 +1,50 @@
+{
+  "protocol": "plan6_evaluated_weights_v1",
+  "allowed_weight_names": [
+    "model.pt",
+    "models.joblib"
+  ],
+  "allowed_stages": [
+    "inner_fit",
+    "outer_refit"
+  ],
+  "source_sha256": {
+    "retention/source/continue_formal_04.py": "74ffb2fe1228cc7ad219b5a4c08aaf9e5f3d264a77d8b4528d6effc932a398c9",
+    "retention/source/plan6_resources.py": "87cfb1a7ccca65799b4908f797945aa62c03e7502230d88373ee98a74d66d2a1",
+    "retention/source/run_plan6.py": "947bbd0745346c26771c225bcb24160e1ce40928d3606409e90a3a735ac2256d",
+    "retention/source/run_with_retention.py": "138e766e937eb26456dbe3ab8cfa4b6f16d2b45a322e611dacbfa984ee7fa997",
+    "retention/source/plan6_retention.py": "04e900c347c0cb13e58307a019c45aa6f7019d7c9b88805e3c26a3277f863dab"
+  },
+  "probe": "development/maintenance/runs/retention_probe_05/complete.json",
+  "probe_sha256": "29ac6abb306049c77fbd28899fc1a8ddb0c312d3457acd8ba4e7eef94272cddf",
+  "plan6_sha256_at_activation": "cb36c7a2add0775bdb1fb01ffab5caa1126e7f9c14a99739886c66fa90d0c1b8",
+  "scientific_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "scope": "Completed, exited development candidates only. Final weights remain protected.",
+  "recovery_entrypoint": "development/predict/runs/predict_plan6_20261212_02/retention/source/run_with_retention.py",
+  "running_scheduler": {
+    "pid": 744913,
+    "start_ticks": 447109603,
+    "command": [
+      "python",
+      "-u",
+      "-m",
+      "development.predict.run_plan6",
+      "schedule",
+      "--run",
+      "development/predict/runs/predict_plan6_20261212_02",
+      "--runtime-policy",
+      "development/predict/runs/predict_plan6_20261212_02/scheduling/runtime_policy_02.json"
+    ],
+    "children": [
+      "1785509",
+      "2146968",
+      "2504925",
+      "2635180",
+      "2683882",
+      "2762877",
+      "2770605",
+      "2804287"
+    ]
+  },
+  "scheduler_compatibility": "Existing parent verified pending tasks at startup; its dispatch/finish loop does not reload completed candidate weights. New schedulers and downstream consumers must use the retention entrypoint."
+}

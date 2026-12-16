@@ -1,0 +1,11 @@
+{
+  "root": ".",
+  "cache_run": "development/predict/runs/predict_plan6_20261212_01",
+  "output_run": "development/predict/runs/predict_plan6_20261212_01/audit/capacity_fit_01",
+  "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+  "code_hash": "011ffa55d580409c3594aae870d21c5a3cabb1d3a0ec71b4d13a8863ec9e988d",
+  "device": "cpu",
+  "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+  "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+  "smoke": false
+}

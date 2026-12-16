@@ -1,0 +1,18 @@
+{
+  "report_sha256": "6c265a30aa4c7e20daf5d1c3abcce2ef6d0cbe692d5fa58d6320250eb769da06",
+  "figures": {
+    "execution_lambda0_vs_off_model_execution_20261205_01.png": "fbc412cc8b7b61339b698467925f101c99c4269fa4afb18fde51791779c5c7d2",
+    "execution_lambdas_queue_vs_off_model_execution_20261205_01.png": "f695fdffe4480de516ac24a4877ed280ed3cf36fa50dca36e5b2eac6cc57d280",
+    "execution_lambdas_cross_vs_off_model_execution_20261205_01.png": "0c8f4280b27cf1e26cd868941204925d2771d1496cb73721a90411eb4f912ddf",
+    "execution_lambda0_vs_twap_model_execution_20261205_01.png": "c96333b50e6c5011dd630d9137e9895c58b1614d47f14d4ef354f80dc30d162e",
+    "execution_lambdas_queue_vs_twap_model_execution_20261205_01.png": "fb717dcb1de13112e8e871baf72daac79b7c247f805c225249d8e4de61bd6251",
+    "execution_lambdas_cross_vs_twap_model_execution_20261205_01.png": "309162992a5cacea1bccf57347434cef5a7fc76d19960c19ad364842662417e8",
+    "prediction_execution_model_execution_20261205_01.png": "7c1d262e454315863ef794c13bbe7459c6e7790222fbb8be6c654c34fc03e204",
+    "execution_monthly_stability_model_execution_20261205_01.png": "9da06f94309c78df4f7a250711e113c561f117f97943e1d927e8366673bc9c77",
+    "execution_tail_completion_model_execution_20261205_01.png": "53ed6d50f211cffb281d9e980afe19d4b7b8722363eaca32e586206425aab803"
+  },
+  "analysis_code_sha256": {
+    "development/predict/method/model_executor/reporting.py": "e7d63a38eab1e00dbf13c949ee0df3e2c203412d44d90ae04140b62924215627",
+    "development/predict/method/model_executor/statistics.py": "5bfa2735614cc45c8239e57242412da0809185b60ca6a001bd8ee491193311ea"
+  }
+}

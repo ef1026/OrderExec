@@ -1,0 +1,77 @@
+[
+  {
+    "symbol": "IM",
+    "family": "mlp",
+    "pack": "P2",
+    "mode": "T1",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "8258dcebe4c9ba3548f2f27a",
+    "owner_queue": "A",
+    "queues": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "IM",
+    "family": "ridge",
+    "pack": "P2",
+    "mode": "T1",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "348d97ee53821a2381280442",
+    "owner_queue": "ridge_reference",
+    "queues": [
+      "ridge_reference"
+    ],
+    "input_dim": 84
+  },
+  {
+    "symbol": "ETF",
+    "family": "catboost",
+    "pack": "P2",
+    "mode": "T2",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "309952a0da09bf3795865d77",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 124
+  },
+  {
+    "symbol": "ETF",
+    "family": "mlp",
+    "pack": "P2",
+    "mode": "T3",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "bc1199ccc48af2a7a16edb9b",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 124
+  }
+]

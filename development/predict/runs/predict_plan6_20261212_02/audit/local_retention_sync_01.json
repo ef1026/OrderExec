@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "time_ns": 1797059361192380000,
+  "completed_groups": 136,
+  "released_groups": 136,
+  "released_weight_logical_bytes": 1452678913,
+  "inventory_sha256": "6224c92ce535e1c89ed7e8dccf54e9a88ad37f2811be5f9e94bff12857a79f5f",
+  "policy_sha256": "0ed00c012e396b4db8ab517263f588c43ce1d07851636c4c1c1f2d5ae07e3541",
+  "server_artifact_verification_receipt_synced": true,
+  "original_models_and_caches_not_copied_locally": true,
+  "all_experiments_complete": false
+}

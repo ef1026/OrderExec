@@ -1,0 +1,20 @@
+{
+  "production_retirement_enabled": true,
+  "policy_sha256": "0ed00c012e396b4db8ab517263f588c43ce1d07851636c4c1c1f2d5ae07e3541",
+  "old_controller_pid": 744989,
+  "new_controller": {
+    "pid": 2829602,
+    "start_ticks": 448472948,
+    "command": [
+      "python",
+      "-u",
+      "development/predict/runs/predict_plan6_20261212_02/retention/source/continue_formal_04.py"
+    ],
+    "children": []
+  },
+  "development_scheduler_pid": 744913,
+  "completed_receipts_preserved": 134,
+  "training_workers_interrupted": false,
+  "time_ns": 1797059165133466364,
+  "all_experiments_complete": false
+}

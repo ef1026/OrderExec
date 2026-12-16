@@ -1,0 +1,36 @@
+{
+  "status": "formal_development_running",
+  "formal_run": "predict_plan6_20261212_02",
+  "scheduler_pid": 3926102,
+  "active_tasks": 6,
+  "formal_development_completed_at_snapshot": 0,
+  "formal_development_expected": 4299,
+  "final_groups_maximum": 134,
+  "prediction_storage": "memory",
+  "memory_prediction_equivalence_cases": 14,
+  "unit_tests_passed": 63,
+  "historical_common_set_comparisons_passed": 16,
+  "frozen_source_files": 95,
+  "preprocessing_rule": "original_exact_zero_unchanged",
+  "full_run_storage_available": false,
+  "full_run_projection_with_allowances_gib": 416.4734925114134,
+  "bounded_launch_admitted": true,
+  "data1_minimum_free_gib": 10,
+  "deleted_existing_data": false,
+  "evidence": [
+    "memory_predictions_01/complete.json",
+    "memory_legacy_01/complete.json",
+    "memory_mode_tests_03.txt",
+    "../scheduling/admission_memory_01.json",
+    "../../predict_plan6_20261212_02/audit/execution_start_01.json"
+  ],
+  "pending_required_work": [
+    "Complete all development fits and evaluation; preserve failures and repair only within registered protocol",
+    "Resolve remaining full-run storage if disk admission becomes unavailable",
+    "Then frozen final selection, final evaluation, historical comparisons, latency/resource audits and report6"
+  ],
+  "plan_sections": [
+    "20",
+    "20.1"
+  ]
+}

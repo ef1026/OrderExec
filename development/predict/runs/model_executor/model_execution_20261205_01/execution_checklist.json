@@ -1,0 +1,34 @@
+{
+  "P0": "passed",
+  "P1": "passed",
+  "P2": "passed",
+  "P3": "passed",
+  "P4": "passed",
+  "P5": "passed",
+  "registered_combinations": 664,
+  "unique_source_models": 96,
+  "registered_model_strategies": 160,
+  "new_training_runs": 0,
+  "strict_pairing": "passed",
+  "independent_alias_replays": "passed",
+  "baseline_reproduction": "passed",
+  "source_artifacts_and_data": "unchanged",
+  "trace_audits": 1328,
+  "unfinished": [],
+  "resources": {
+    "max_active_tasks": 32,
+    "observed_tiers": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "peak_total_host_cpu_percent": 31.95936706387966,
+    "minimum_available_memory_gib": 258.39007568359375,
+    "minimum_free_disk_gib": 30.199657440185547,
+    "peak_worker_rss_mib": 745.0234375,
+    "participating_gpus": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+  "sample_results": [
+    {
+      "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+      "split": "validation",
+      "symbol": "ETF",
+      "day": "2025-07-01",
+      "parents": 92,
+      "rows": 20240,
+      "strategies": 110,
+      "skipped_windows": [],
+      "seconds": 7.85233592800796,
+      "peak_rss_kib": 727772,
+      "reference_rows": {
+        "development/execution/runs/joint_signal_sweep_20261206_01": 20240
+      },
+      "trace_reference_checks": 440,
+      "trace_count": 440,
+      "independent_fill_modes_equal": true,
+      "files": {
+        "parents.parquet": "ae25d3277e149de0ae5aeebc1dfc82aeda4459f1f00dadd5e03088fa5936cba5",
+        "traces.jsonl.gz": "a19d3427f5f950c413e8dd1ab640e7ade637dab9377b448054895a447f54db7d"
+      }
+    },
+    {
+      "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+      "split": "validation",
+      "symbol": "ETF",
+      "day": "2025-12-31",
+      "parents": 92,
+      "rows": 20240,
+      "strategies": 110,
+      "skipped_windows": [],
+      "seconds": 8.101284639909863,
+      "peak_rss_kib": 727768,
+      "reference_rows": {
+        "development/execution/runs/joint_signal_sweep_20261206_01": 20240
+      },
+      "trace_reference_checks": 440,
+      "trace_count": 440,
+      "independent_fill_modes_equal": true,
+      "files": {
+        "parents.parquet": "c5b9478386e985b6139d5db6799186b2f113f38f37f0105ee33b9bf0d1d33a3b",
+        "traces.jsonl.gz": "523da98bebf33dedac0115a2c4b1114faef45c298a0e5a4c07ba60c2295565c1"
+      }
+    }
+  ],
+  "results": [
+    {
+      "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+      "split": "validation",
+      "symbol": "ETF",
+      "day": "2025-07-01",
+      "parents": 92,
+      "rows": 725328,
+      "strategies": 3942,
+      "skipped_windows": [],
+      "seconds": 241.7100319294259,
+      "peak_rss_kib": 727976,
+      "reference_rows": {
+        "development/execution/runs/joint_signal_sweep_20261206_01": 0
+      },
+      "trace_reference_checks": 0,
+      "trace_count": 15768,
+      "independent_fill_modes_equal": true,
+      "files": {
+        "parents.parquet": "6e257184c5eabf0090e8f9afb6bef9c71354357c5493a18e6304ed831c09a22f",
+        "traces.jsonl.gz": "f864b2a523f0d82d60c1a4986989e43eb5791f10825db085707af7a0fb87f4f7"
+      }
+    },
+    {
+      "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+      "split": "validation",
+      "symbol": "ETF",
+      "day": "2025-12-31",
+      "parents": 92,
+      "rows": 725328,
+      "strategies": 3942,
+      "skipped_windows": [],
+      "seconds": 246.13638649880886,
+      "peak_rss_kib": 727976,
+      "reference_rows": {
+        "development/execution/runs/joint_signal_sweep_20261206_01": 0
+      },
+      "trace_reference_checks": 0,
+      "trace_count": 15768,
+      "independent_fill_modes_equal": true,
+      "files": {
+        "parents.parquet": "34133bf80a6ac8f30bf3c74b70544fa7fda2c193dbc2cc3b1b5edb96400b87c3",
+        "traces.jsonl.gz": "b4d9e0de247b1e71d61b8dbb90e74ebec040fe6759821c4148005d1e98443677"
+      }
+    }
+  ],
+  "estimated_bytes": 38009741925.0,
+  "free_bytes": 125969018880,
+  "workers": 32,
+  "batch_size": 32
+}

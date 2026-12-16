@@ -1,0 +1,542 @@
+{
+  "results": [
+    {
+      "task_id": "ce87107eb257fb9f6fd7ff73",
+      "verified": true
+    },
+    {
+      "task_id": "fbaa1890261a2b7a779ac381",
+      "verified": true
+    },
+    {
+      "task_id": "22f5783ccd4b0df507d516fb",
+      "verified": true
+    },
+    {
+      "task_id": "9463be08b7b16032430ba708",
+      "verified": true
+    },
+    {
+      "task_id": "27d2a8851734bc9f47b84e67",
+      "verified": true
+    },
+    {
+      "task_id": "616dbd38a783c9d151e63166",
+      "verified": true
+    },
+    {
+      "task_id": "b89b8b376cdb02d5aa2b4e9d",
+      "verified": true
+    },
+    {
+      "task_id": "9d4b89dea6dffacc191b77f6",
+      "verified": true
+    },
+    {
+      "task_id": "a314d5ecb75b6bb1ac0e3766",
+      "verified": true
+    },
+    {
+      "task_id": "dc8eeff0cda6049ef60a4b2a",
+      "verified": true
+    },
+    {
+      "task_id": "830895bcb0f55b6955818cc9",
+      "verified": true
+    },
+    {
+      "task_id": "e633faece0488bd3e5cbd208",
+      "verified": true
+    },
+    {
+      "task_id": "69c62ab0da45424b4800b240",
+      "verified": true
+    },
+    {
+      "task_id": "e4bb8b8120f188ce038cc8d9",
+      "verified": true
+    },
+    {
+      "task_id": "a3030183d5490b2535aa824b",
+      "verified": true
+    },
+    {
+      "task_id": "91a6c0cfb71c7e1644ef7892",
+      "verified": true
+    },
+    {
+      "task_id": "447be6e3219fe03254814558",
+      "verified": true
+    },
+    {
+      "task_id": "323bb0bed0abbf876a6e12f2",
+      "verified": true
+    },
+    {
+      "task_id": "8258dcebe4c9ba3548f2f27a",
+      "verified": true
+    },
+    {
+      "task_id": "6c599ac9e6b77de143a8a5d7",
+      "verified": true
+    },
+    {
+      "task_id": "14c3d02867bf1354e8038ea5",
+      "verified": true
+    },
+    {
+      "task_id": "26a21509e7b39d2e93a34ff6",
+      "verified": true
+    },
+    {
+      "task_id": "237110d0cf462e4e7a5f0afd",
+      "verified": true
+    },
+    {
+      "task_id": "50a4ec781fd9ebef7d32b392",
+      "verified": true
+    },
+    {
+      "task_id": "1b04c60e79be90aad01b7fb9",
+      "verified": true
+    },
+    {
+      "task_id": "8e69fc4e4ecfab6032076b27",
+      "verified": true
+    },
+    {
+      "task_id": "c570f33cec52282751885afe",
+      "verified": true
+    },
+    {
+      "task_id": "b67067b5da8ec732f1224ca0",
+      "verified": true
+    },
+    {
+      "task_id": "82fd83bc9d082079b9b98cfc",
+      "verified": true
+    },
+    {
+      "task_id": "2e90623bdec92e449b44d6c9",
+      "verified": true
+    },
+    {
+      "task_id": "7b5b3ecd17ff60f0a350fb7e",
+      "verified": true
+    },
+    {
+      "task_id": "64fb776148c0ab0ee6e435d2",
+      "verified": true
+    },
+    {
+      "task_id": "8e7c6ee2959ed1c495501736",
+      "verified": true
+    },
+    {
+      "task_id": "3c47191ccd40012da45ec369",
+      "verified": true
+    },
+    {
+      "task_id": "385a551c25f6c19fd2065392",
+      "verified": true
+    },
+    {
+      "task_id": "21b8609662f26d4e5132c817",
+      "verified": true
+    },
+    {
+      "task_id": "e8c1103d90ff5986517c0a69",
+      "verified": true
+    },
+    {
+      "task_id": "2b7ae9b86563ea770322333f",
+      "verified": true
+    },
+    {
+      "task_id": "a32c41c28bb9c1fc4dac5556",
+      "verified": true
+    },
+    {
+      "task_id": "8ae8f1cce3246c9398e29079",
+      "verified": true
+    },
+    {
+      "task_id": "3c0a4a095339bbeb58f056e6",
+      "verified": true
+    },
+    {
+      "task_id": "5b9717ed717d15eef377b660",
+      "verified": true
+    },
+    {
+      "task_id": "e741d4651d495620c276f665",
+      "verified": true
+    },
+    {
+      "task_id": "75cace6c5d4bb71ee09ecc44",
+      "verified": true
+    },
+    {
+      "task_id": "b61eb365b8772c90c3a3434e",
+      "verified": true
+    },
+    {
+      "task_id": "ef13ccc0f1f7b76b745b9453",
+      "verified": true
+    },
+    {
+      "task_id": "9d3cd8741eb0a6c393ac113a",
+      "verified": true
+    },
+    {
+      "task_id": "f37363775811307ab57cd93d",
+      "verified": true
+    },
+    {
+      "task_id": "a2a5fca4a4873b3fb4752482",
+      "verified": true
+    },
+    {
+      "task_id": "396731e576959cde33c6f50f",
+      "verified": true
+    },
+    {
+      "task_id": "fdf48654e71ac352bea98f81",
+      "verified": true
+    },
+    {
+      "task_id": "50a989b417ff39de0e8ae8f9",
+      "verified": true
+    },
+    {
+      "task_id": "519ae8fc25e6ca38e6612df7",
+      "verified": true
+    },
+    {
+      "task_id": "b41c4a7bbc48caa3302f5450",
+      "verified": true
+    },
+    {
+      "task_id": "d438c8f00ca1f292d98a5236",
+      "verified": true
+    },
+    {
+      "task_id": "d1c5b63d76340654357ff912",
+      "verified": true
+    },
+    {
+      "task_id": "8068d303a18cf4e77cfd231a",
+      "verified": true
+    },
+    {
+      "task_id": "6985fee51787d05c98f99cf2",
+      "verified": true
+    },
+    {
+      "task_id": "722d4a56c1e5b60d3acf6baa",
+      "verified": true
+    },
+    {
+      "task_id": "f2e337aeb916a3bb1bfef3de",
+      "verified": true
+    },
+    {
+      "task_id": "8de6bec477db6914247d25c7",
+      "verified": true
+    },
+    {
+      "task_id": "aa4c8efda2dfe7da8a53bde5",
+      "verified": true
+    },
+    {
+      "task_id": "1e3be0a7b533caf70e8304d5",
+      "verified": true
+    },
+    {
+      "task_id": "14fe54ab341fe05bc0037ebd",
+      "verified": true
+    },
+    {
+      "task_id": "e26857395e688149f48146ca",
+      "verified": true
+    },
+    {
+      "task_id": "fc1ba56ac1509591989d281d",
+      "verified": true
+    },
+    {
+      "task_id": "209396ef62fa0b88461fea06",
+      "verified": true
+    },
+    {
+      "task_id": "8ee4519b1c1a533e287b6db3",
+      "verified": true
+    },
+    {
+      "task_id": "d7241d0b53ed2f2202693693",
+      "verified": true
+    },
+    {
+      "task_id": "650ace84cae363bf4a223c21",
+      "verified": true
+    },
+    {
+      "task_id": "0b56e17fb63a4215acd6f145",
+      "verified": true
+    },
+    {
+      "task_id": "b75584370a7b6b547dfc5d88",
+      "verified": true
+    },
+    {
+      "task_id": "ab1ac9ff3f531703cd347a49",
+      "verified": true
+    },
+    {
+      "task_id": "0da62873fd29a662dc45fb87",
+      "verified": true
+    },
+    {
+      "task_id": "e69f4623eac965b67f59c4ba",
+      "verified": true
+    },
+    {
+      "task_id": "59780d81e742dda23cfcac87",
+      "verified": true
+    },
+    {
+      "task_id": "8fc43ed8bcb7a402f9bebc61",
+      "verified": true
+    },
+    {
+      "task_id": "4ec7503052e2b5ab52549480",
+      "verified": true
+    },
+    {
+      "task_id": "845c7daf91accf6008b6138d",
+      "verified": true
+    },
+    {
+      "task_id": "174f9ba6de1ca97f61f8dd1b",
+      "verified": true
+    },
+    {
+      "task_id": "b9a088ade520b867a03b8ae3",
+      "verified": true
+    },
+    {
+      "task_id": "3ed149e05a9cf6fbe435f74f",
+      "verified": true
+    },
+    {
+      "task_id": "5a872126de21169038fcf414",
+      "verified": true
+    },
+    {
+      "task_id": "1f36f0deecddb931b8ecb738",
+      "verified": true
+    },
+    {
+      "task_id": "c9bf90798a524dec1df5eb97",
+      "verified": true
+    },
+    {
+      "task_id": "ca6550bd6efead93578c2dab",
+      "verified": true
+    },
+    {
+      "task_id": "31f4666feee0c31ea61e19b4",
+      "verified": true
+    },
+    {
+      "task_id": "f63aa3111a63ed56a488742a",
+      "verified": true
+    },
+    {
+      "task_id": "34bda230f777fe548bde13b0",
+      "verified": true
+    },
+    {
+      "task_id": "df91da52323aa8a59f81adf8",
+      "verified": true
+    },
+    {
+      "task_id": "330bc570be5ebcd827928617",
+      "verified": true
+    },
+    {
+      "task_id": "7cc0a528f50adc181a509175",
+      "verified": true
+    },
+    {
+      "task_id": "a9687a31a7ef2d258e75c5ee",
+      "verified": true
+    },
+    {
+      "task_id": "686a55bc48b5b3895e977115",
+      "verified": true
+    },
+    {
+      "task_id": "18b7776e3a4373102697feaf",
+      "verified": true
+    },
+    {
+      "task_id": "65c46ca0b8ef8f82d3158ffa",
+      "verified": true
+    },
+    {
+      "task_id": "a88e9b7e152817e9711e6c6d",
+      "verified": true
+    },
+    {
+      "task_id": "c8e99a3e9bbc657f6a58a996",
+      "verified": true
+    },
+    {
+      "task_id": "1d5a32e957cbfe4cd55eb73d",
+      "verified": true
+    },
+    {
+      "task_id": "e1b8f3a625f72f1569b99b32",
+      "verified": true
+    },
+    {
+      "task_id": "5024dabce866851abde2586b",
+      "verified": true
+    },
+    {
+      "task_id": "81a5a9a59a3c22810d73e743",
+      "verified": true
+    },
+    {
+      "task_id": "d97b615f2e74f08b3ec5d6aa",
+      "verified": true
+    },
+    {
+      "task_id": "75de0e4cb0ee4eb1d4eaf86d",
+      "verified": true
+    },
+    {
+      "task_id": "39ddf3801d0e75f44a252b06",
+      "verified": true
+    },
+    {
+      "task_id": "6cdbad398f00e7beb2feaaa7",
+      "verified": true
+    },
+    {
+      "task_id": "f81da1fb7f256f61f3cf41f3",
+      "verified": true
+    },
+    {
+      "task_id": "925a875fece4074f937b2387",
+      "verified": true
+    },
+    {
+      "task_id": "5c17aa65c19c8a6297dab343",
+      "verified": true
+    },
+    {
+      "task_id": "140d321903b8684d1f7c77ce",
+      "verified": true
+    },
+    {
+      "task_id": "ad6c9d416ad7ba613259b0c6",
+      "verified": true
+    },
+    {
+      "task_id": "bc1199ccc48af2a7a16edb9b",
+      "verified": true
+    },
+    {
+      "task_id": "02690a446ee9e513dc478fee",
+      "verified": true
+    },
+    {
+      "task_id": "779661d04caf871ce956a6dc",
+      "verified": true
+    },
+    {
+      "task_id": "7f2656f6bc610a8c06ee0b6a",
+      "verified": true
+    },
+    {
+      "task_id": "a83cfeaaf928db07aed2d2a2",
+      "verified": true
+    },
+    {
+      "task_id": "db75d5a0a7fa4f18ded8330b",
+      "verified": true
+    },
+    {
+      "task_id": "91a7a7f31131fbd3a6147614",
+      "verified": true
+    },
+    {
+      "task_id": "c7e45f18898e08852de6fc37",
+      "verified": true
+    },
+    {
+      "task_id": "b90bf5f2e9bc24ea2029c0a7",
+      "verified": true
+    },
+    {
+      "task_id": "e93699a43e719ec8ff528ee9",
+      "verified": true
+    },
+    {
+      "task_id": "8871e9f104b802839d7fd8fd",
+      "verified": true
+    },
+    {
+      "task_id": "1cb21c7bdd3fa2e81a3efbf9",
+      "verified": true
+    },
+    {
+      "task_id": "9b81c963f9fd09bf9da798de",
+      "verified": true
+    },
+    {
+      "task_id": "2443ac11874f8f5c4089118e",
+      "verified": true
+    },
+    {
+      "task_id": "b179725e6cc7b23f852da7ef",
+      "verified": true
+    },
+    {
+      "task_id": "ac731b07984ad7855f515ac2",
+      "verified": true
+    },
+    {
+      "task_id": "e37a6a916559d32438b616ae",
+      "verified": true
+    },
+    {
+      "task_id": "367c90dbbb31f4cdc24ffca4",
+      "verified": true
+    },
+    {
+      "task_id": "6949610d1d816da310d719ea",
+      "verified": true
+    },
+    {
+      "task_id": "8ba50de57e167a2b1b77aee4",
+      "verified": true
+    },
+    {
+      "task_id": "a29e570787508518ab7dd8f2",
+      "verified": true
+    },
+    {
+      "task_id": "0b0c85aef9c077cf2797dcef",
+      "verified": true
+    },
+    {
+      "task_id": "400ea5879039299a5ef98b14",
+      "verified": true
+    }
+  ],
+  "registered_development_groups": 4299,
+  "all_experiments_complete": false
+}

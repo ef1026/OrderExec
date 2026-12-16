@@ -1,0 +1,10 @@
+{
+  "identity": "79aefd7c29f5ed8f3a75893499ab0cb006630904a594b793f0048aa02a7d5ff8",
+  "models_verified": 16,
+  "strategies": 40,
+  "data_files": 690,
+  "protected": {
+    "development/report/report1.md": "6c265a30aa4c7e20daf5d1c3abcce2ef6d0cbe692d5fa58d6320250eb769da06",
+    "development/report/report2.md": "d75403d429e79013f1af10d0fa477a2dbb067e462e1a9d6ac126570e07a31ae2"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "capacity_measurement_sha256": "0ee5d537f13d53989bd67bcbcfb212383a6f056efc97c77f0def511587616ac6",
+  "audit_days_sha256": "68006417c3e52a4192de1b939e7a501bcbbe8646a6623892a3d39c233c5c6ebf",
+  "development_groups": 4299,
+  "final_groups_max": 134,
+  "components_bytes": {
+    "development_predictions_uncompressed": {
+      "lightgbm": 36771683328.0,
+      "catboost": 39274674624.0,
+      "xgboost": 36771683328.0,
+      "extra_trees": 38023178976.0,
+      "random_forest": 38023178976.0,
+      "mlp": 38648926800.0,
+      "residual_mlp": 37397431152.0,
+      "tcn": 37397431152.0,
+      "gru": 37397431152.0,
+      "lstm": 37397431152.0,
+      "transformer": 37397431152.0,
+      "ridge": 2165544336.0
+    },
+    "final_predictions_uncompressed_max_route": {
+      "lightgbm": 23270502528.0,
+      "catboost": 23270502528.0,
+      "xgboost": 23270502528.0,
+      "extra_trees": 23270502528.0,
+      "random_forest": 23270502528.0,
+      "mlp": 20361689712.0,
+      "residual_mlp": 20361689712.0,
+      "tcn": 20361689712.0,
+      "gru": 20361689712.0,
+      "lstm": 20361689712.0,
+      "transformer": 20361689712.0,
+      "ridge": 646402848.0
+    },
+    "development_models_projection": {
+      "lightgbm": 31945236480.0,
+      "catboost": 39328432128.0,
+      "xgboost": 36755988480.0,
+      "extra_trees": 76610841537.2494,
+      "random_forest": 76610841537.2494,
+      "mlp": 280716768.0,
+      "residual_mlp": 903671424.0,
+      "tcn": 778614912.0,
+      "gru": 269794944.0,
+      "lstm": 309856896.0,
+      "transformer": 689883264.0,
+      "ridge": 7170912.0
+    },
+    "final_models_projection_max_route": {
+      "lightgbm": 2709700608.0,
+      "catboost": 5032132608.0,
+      "xgboost": 5032132608.0,
+      "extra_trees": 8983597223.773659,
+      "random_forest": 8983597223.773659,
+      "mlp": 5908608.0,
+      "residual_mlp": 37934208.0,
+      "tcn": 25520256.0,
+      "gru": 9415296.0,
+      "lstm": 11654784.0,
+      "transformer": 21912192.0,
+      "ridge": 206688.0
+    }
+  },
+  "totals_gib": {
+    "development_predictions_uncompressed": 388.0504762083292,
+    "final_predictions_uncompressed_max_route": 222.743538916111,
+    "development_models_projection": 246.3264849805262,
+    "final_models_projection_max_route": 28.734758778984954
+  },
+  "additional_allowances_bytes": {
+    "final_shared_cache_and_combination_probes": 34359738368,
+    "metadata_statistics_reports_and_failed_attempts": 25769803776,
+    "concurrent_temporary_write_allowance": 17179869184
+  },
+  "forest_fit_ratios": {
+    "nodes_per_fit_row": 1.521582538347342,
+    "regression_bytes_per_node": 29.917428073297597,
+    "T4_model_bytes_per_fit_row": 215.09268546799785
+  },
+  "nominal_total_gib": 957.8552588839514,
+  "nominal_plus_20pct_gib": 1149.4263106607416,
+  "forest_plus_50pct_total_gib": 1037.5712919636344,
+  "forest_plus_50pct_and_20pct_margin_gib": 1245.0855503563612,
+  "prediction_compression_credit": 0,
+  "usable_archive_capacity_admitted_bytes": 0,
+  "formal_admission_passed": false,
+  "limitations": [
+    "Forest bytes/row extrapolation is measured, not a hard upper bound; RF leaf distributions were not measured directly.",
+    "Boosting allowance assumes 96 compressed bytes/node at 2000 rounds; it is not a measured file-size bound.",
+    "Neural weights use actual architectures plus 16 KiB/member serialization overhead; metadata has a separate allowance.",
+    "Final route uses all T3/C/P4 mean models as a storage scenario, not a selected scientific configuration.",
+    "Final-period labels and performance were not read; only causal ready counts determine output bytes.",
+    "Existing cache/engineering artifacts are already on disk, so compare new demand to current free capacity.",
+    "Shared filesystem free space changes; actual writing and headroom must be monitored throughout execution."
+  ]
+}

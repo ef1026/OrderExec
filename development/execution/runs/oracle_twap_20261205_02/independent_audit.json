@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "counts": {
+    "independent_parent_simulations": 6598592,
+    "unique_parents": 63448,
+    "skipped_windows": 16,
+    "partitions": 690,
+    "decisions_audited": 1506960,
+    "traces_audited": 143520,
+    "integer_optimality_checks": 1129200
+  },
+  "signal_reasons_in_traces": {
+    "twap": 57960,
+    "oracle": 1129200,
+    "invalid_label": 319800
+  },
+  "source_and_data_hashes_verified": true,
+  "selection_precedes_all_evaluation_partitions": true,
+  "completion_comparison": [
+    {
+      "symbol": "ETF",
+      "scheme": "A",
+      "strategy": "ETF_A_g4_x2",
+      "gamma": 4.0,
+      "xi_scale": 2.0,
+      "eligible": true,
+      "validation_saving_bps": 0.45584882629387474,
+      "status": "candidate",
+      "parents": 20148,
+      "oracle_incomplete": 27,
+      "twap_incomplete": 24,
+      "oracle_only_incomplete": [
+        "ETF_2026-01-13_50100_SELL",
+        "ETF_2026-01-13_51300_BUY",
+        "ETF_2026-01-14_51300_BUY",
+        "ETF_2026-05-27_52500_SELL",
+        "ETF_2026-06-26_49200_BUY"
+      ],
+      "twap_only_incomplete": [
+        "ETF_2026-01-13_39600_BUY",
+        "ETF_2026-03-30_38700_SELL"
+      ]
+    },
+    {
+      "symbol": "ETF",
+      "scheme": "B",
+      "strategy": "ETF_B_g4_x1",
+      "gamma": 4.0,
+      "xi_scale": 1.0,
+      "eligible": true,
+      "validation_saving_bps": 0.16304957003890225,
+      "status": "candidate",
+      "parents": 20148,
+      "oracle_incomplete": 30,
+      "twap_incomplete": 29,
+      "oracle_only_incomplete": [
+        "ETF_2026-01-13_50100_SELL",
+        "ETF_2026-06-26_49500_BUY"
+      ],
+      "twap_only_incomplete": [
+        "ETF_2026-01-13_38700_BUY"
+      ]
+    },
+    {
+      "symbol": "IM",
+      "scheme": "A",
+      "strategy": "IM_A_g4_x1",
+      "gamma": 4.0,
+      "xi_scale": 1.0,
+      "eligible": true,
+      "validation_saving_bps": 0.9353029817827352,
+      "status": "candidate",
+      "parents": 20116,
+      "oracle_incomplete": 4,
+      "twap_incomplete": 0,
+      "oracle_only_incomplete": [
+        "IM_2026-02-24_47700_SELL",
+        "IM_2026-08-07_51900_BUY",
+        "IM_2026-09-09_37500_SELL",
+        "IM_2026-10-22_40200_BUY"
+      ],
+      "twap_only_incomplete": []
+    },
+    {
+      "symbol": "IM",
+      "scheme": "B",
+      "strategy": "IM_B_g4_x1",
+      "gamma": 4.0,
+      "xi_scale": 1.0,
+      "eligible": true,
+      "validation_saving_bps": 0.6655775324036002,
+      "status": "candidate",
+      "parents": 20116,
+      "oracle_incomplete": 0,
+      "twap_incomplete": 0,
+      "oracle_only_incomplete": [],
+      "twap_only_incomplete": []
+    }
+  ]
+}

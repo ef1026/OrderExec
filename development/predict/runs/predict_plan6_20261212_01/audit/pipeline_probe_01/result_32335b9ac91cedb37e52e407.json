@@ -1,0 +1,11 @@
+{
+  "task_id": "32335b9ac91cedb37e52e407",
+  "family": "extra_trees",
+  "mode": "T4",
+  "symbol": "IM",
+  "seconds": 2.464455614797771,
+  "worker_peak_rss_bytes": 720224256,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

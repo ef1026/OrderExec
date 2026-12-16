@@ -1,0 +1,39 @@
+{
+  "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+  "status": "complete",
+  "phases": "P0-P5 passed",
+  "strategies": 1768,
+  "combinations": 7072,
+  "partitions": 690,
+  "independent_simulations": 112176064,
+  "frozen_models": 16,
+  "training_runs": 0,
+  "old_results_unchanged": true,
+  "report": "development/report/report4.md",
+  "report_sha256": "f0fc14803bddf9623288280e649b34c71f5a7f50f26a241cda708f4a97986a0e",
+  "figures": 61,
+  "files": {
+    "manifest.json": "a8e361f6bf2fe36522b9b0d55997fdcff755270d5e6c5027472f2583f13d2a1d",
+    "registry.json": "dd8b633ea64e910ec264c7557e305e7d69daa8d510305c77011366b0a9992565",
+    "p0.json": "940d0734032137ab7c4ed4d3c11eba4d713ffc2e09982885ceab047f7c36637c",
+    "p1.json": "a44b4655a3b749cccf6923d5d43bc82661667d11caae906bf0b3a0f8e62703ea",
+    "p2.json": "efe501c2acd0240a0b8e7424d5fa2989b53438da0af27fb9c7cc8458e4bb3427",
+    "selection.json": "8b16420592a04dafe7e5a2c79472bb5b15a085256e77c7577739e54bb545ffd5",
+    "selection.lock.json": "06c1b9ee9dd9ca1970362ba6ab3f4a9a287745ed7418167507d8a3a76a769929",
+    "selection_grid.csv": "6c01a28893bbb05504aa0ce5d20ff9f9c6a101f36cc8a5a139e565d692633db2",
+    "replay_complete.json": "a4246560bf1230ff876a441d54aa2a0ec3d376ae229df3844809cd36480747b6",
+    "statistics_definition.json": "1d202ac05365f7f43101332f66f1506cca0d1c1479bce1d861bcbfda23894626",
+    "analysis/complete.json": "797422817cbf3cbdf6ea6b44537abe4d038ae12bf60642732b49c5be44829b42",
+    "independent_audit.json": "52edc9e818da9027f0315ab3271226b40fbca1b392f7dd785b30f5bf09a2268f",
+    "report_delivery.json": "f9cbbc26783ec6a44ee0344e82c48e073364a2993b2ac929c08ad2b0273d162a",
+    "visual_qa.json": "6c9bbf721b8c4336f22770d0246969e6385f4257d8a793c10b84daabf17ca80f",
+    "tests.log": "9cf33c8cd047b42dadbe26956ea6f740eef4e6989b2f97197a832ee821a4b3d2",
+    "source_prediction_reproduction.json": "5e4f92b54973125c168651fce88b60d4e41720b5864aff393b483974bf038d27"
+  },
+  "postprocessing_source": {
+    "analyze_report4.py": "3e59cd91803c8dafa59588d793b5c95e87e64e2e6abea7fab9ad18fc271fb7e5",
+    "audit_report4.py": "bc0d34f5fe0cf3d36198e72a6acbdc9540508f04f656fd5d1e97b405502bbf80",
+    "render_report4.py": "c808688a379ce25cb74f0981f6625903b4b573abc4248cf0ae332dfce936cc28",
+    "finalize_report4.py": "cce4747e20dbb17cce91dd756e46df185ad14971caf13483aa0e0dc3dd3f5470"
+  }
+}

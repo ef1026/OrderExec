@@ -1,0 +1,117 @@
+"""Read-only checks of fitted artifacts and source-data replay; only writes audit evidence."""
+from pathlib import Path
+from datetime import date
+import json
+import sys
+import numpy as np
+import pyarrow.parquet as pq
+import joblib
+import torch
+
+root = Path.cwd()
+sys.path.insert(0, str(root / "development/predict"))
+from common.artifacts import read_json, write_json, sha, shared
+from common.training import unique_models, registrations, model_dir
+from common.preprocessing import transform_dir
+from common.market import HORIZONS, NS, read_day
+from method.oracle_executor.experiment import E, A, SignalExecutorV1, OracleProvider, output_dir
+
+run_id = "decoupled_20261205_03"
+out = shared(root, run_id)
+evidence = {}
+for symbol in HORIZONS:
+    train_y = np.load(out / "datasets" / symbol / "train/y.npy", mmap_mode="r")
+    stats = read_json(out / "preprocessing" / symbol / "target_scaling.json")
+    np.testing.assert_array_equal(train_y.mean(axis=0), stats["mean"])
+    np.testing.assert_array_equal(train_y.std(axis=0, ddof=0), stats["std"])
+    for split in ("train", "model_validation", "final_evaluation"):
+        ts = np.load(out / "datasets" / symbol / split / "timestamp_ns.npy", mmap_mode="r")
+        assert np.all(np.diff(ts) > 0), (symbol, split, "duplicate or unordered sample timestamps")
+evidence["train_only_target_scaling_and_unique_sample_keys"] = True
+
+policy = read_json(out / "alignment_policy.json")["tolerance_ns"]
+index_rows = 0
+for batch in pq.ParquetFile(out / "sample_index.parquet").iter_batches(batch_size=65536):
+    names = batch.schema.names
+    symbols = batch.column(names.index("symbol")).to_numpy()
+    ts = batch.column(names.index("timestamp_ns")).to_numpy()
+    hs = batch.column(names.index("horizons_seconds")).values.to_numpy().reshape(-1, 6)
+    tau = batch.column(names.index("matched_time_ns")).values.to_numpy().reshape(-1, 6)
+    for symbol in set(symbols):
+        mask = symbols == symbol
+        assert np.all(hs[mask] == HORIZONS[symbol])
+        delay = tau[mask] - ts[mask, None] - hs[mask] * NS
+        eps = np.array([policy[symbol][str(h)] for h in HORIZONS[symbol]])
+        assert np.all((delay >= 0) & (delay <= eps))
+    index_rows += len(batch)
+assert index_rows == sum(r["rows"] for r in read_json(out / "datasets_complete.json")["counts"])
+evidence["all_shared_index_rows_checked"] = index_rows
+
+candidate_fits, mlp_runs = 0, 0
+validation_differences = []
+for r in unique_models():
+    folder = model_dir(root, run_id, r["symbol"], r["method"], r["group"], r["decay"], r["seed"])
+    m = read_json(folder / "complete.json")
+    source = transform_dir(root, run_id, r["symbol"], r["group"], r["decay"])
+    assert sha(folder / "quantile.joblib") == sha(source / "quantile.joblib")
+    assert sha(folder / "target_scaling.json") == sha(out / "preprocessing" / r["symbol"] / "target_scaling.json")
+    qt = joblib.load(folder / "quantile.joblib")
+    assert (qt.n_quantiles, qt.output_distribution, qt.random_state, qt.subsample) == (256, "normal", 0, 10000)
+    if r["method"] == "ridge":
+        candidates = read_json(folder / "candidates.json")
+        expected = set([m["train_rows"] * rho for rho in (1e-6, 1e-5, 1e-4, 1e-3, 1e-2)] + [20.])
+        assert {c["alpha"] for c in candidates} == expected
+        best = min(candidates, key=lambda c: (c["validation_mse"], -c["alpha"]))
+        assert m["alpha"] == best["alpha"]
+        model = joblib.load(folder / "model.joblib")
+        assert model.coef_.shape == (6, m["input_dim"]) and model.fit_intercept
+        candidate_fits += len(candidates)
+    else:
+        epochs = read_json(folder / "epochs.json")
+        best = min(epochs, key=lambda e: e["validation_mse"])
+        assert m["best_epoch"] == best["epoch"]
+        assert len(epochs) <= 50 and (len(epochs) == 50 or len(epochs) - best["epoch"] == 5)
+        checkpoint = torch.load(folder / "model.pt", map_location="cpu", weights_only=True)
+        assert checkpoint["epoch"] == best["epoch"] and checkpoint["seed"] == r["seed"]
+        for name, shape in {"0.weight": (64, m["input_dim"]), "2.weight": (32, 64), "4.weight": (6, 32)}.items():
+            assert tuple(checkpoint["state_dict"][name].shape) == shape
+        assert all(t.dtype == torch.float32 for t in checkpoint["state_dict"].values())
+        mlp_runs += 1
+    val = read_json(folder / "predictions/model_validation/metrics.json")
+    score = np.mean([q["standardized_mse"] for q in val])
+    np.testing.assert_allclose(score, m["best_validation_mse"], rtol=1e-5, atol=1e-8)
+    validation_differences.append(abs(score - m["best_validation_mse"]))
+assert mlp_runs == 72 and len(registrations()) == 160
+evidence["ridge_candidate_fits"] = candidate_fits
+evidence["mlp_checkpoints_and_early_stopping_verified"] = mlp_runs
+evidence["maximum_reloaded_validation_mse_difference"] = max(validation_differences)
+
+replayed = 0
+for split in ("execution_validation", "final_evaluation"):
+    for symbol in HORIZONS:
+        for fill in ("queue", "cross"):
+            folder = output_dir(root, run_id, symbol, split, fill)
+            first = next(p for p in sorted((folder / "daily").glob("*.json")) if read_json(p)["trajectories"])
+            traces = read_json(first)["trajectories"]
+            assert {(t["side"], t["algo"]) for t in traces} == {(s, a) for s in ("BUY", "SELL") for a in ("twap", "signal_off_v1", "oracle_v1")}
+            day = date.fromisoformat(first.stem)
+            _, sessions = E.load_day(symbol, day)
+            raw = read_day(root / "data" / symbol / (first.stem + ".parquet"), symbol)[0]
+            provider = OracleProvider(raw, policy[symbol])
+            windows = {(o.start, o.side): (o, window, after) for _, o, window, after in E.build(symbol, sessions, day, 2., 5., 5., E.INSTRUMENTS[symbol].quantity) if o is not None}
+            for t in traces:
+                o, window, after = windows[t["actual_start_ns"], t["side"]]
+                algo = A.Twap() if t["algo"] == "twap" else A.BestLimit() if t["algo"] == "signal_off_v1" else SignalExecutorV1(symbol, "oracle", provider)
+                fills, children = E.simulate(o, window, algo, E.Sim(fill=fill))
+                assert json.loads(json.dumps(fills)) == t["fills"]
+                assert [{k: getattr(c, k) for k in c.__slots__} for c in children] == t["children"]
+                assert E.measure(o, E.INSTRUMENTS[symbol], window, after, fills, children) == t["metrics"]
+                replayed += 1
+evidence["original_source_full_trajectory_replays"] = replayed
+
+for name, expected in read_json(out / "protected_existing_artifacts.json").items():
+    assert sha(root / name) == expected, name
+evidence["preexisting_model_and_data_helpers_unchanged"] = True
+evidence["source_sha256"] = sha(Path(__file__))
+write_json(out / "independent_audit.json", {"passed": True, "run_id": run_id, "evidence": evidence})
+print(json.dumps(evidence, ensure_ascii=False))

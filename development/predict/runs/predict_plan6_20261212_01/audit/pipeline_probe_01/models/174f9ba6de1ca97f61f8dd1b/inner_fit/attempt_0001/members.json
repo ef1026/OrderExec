@@ -1,0 +1,156 @@
+{
+  "task": {
+    "symbol": "IM",
+    "family": "xgboost",
+    "pack": "P2",
+    "mode": "T3",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "174f9ba6de1ca97f61f8dd1b",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  "members": {
+    "h0": {
+      "manifest_sha256": "fc72a0ef042ea6dc75b406ccd1970afecdc8d483fa891c3256c2660b6adefc2f",
+      "selection": {
+        "classifier": {
+          "rounds": 20,
+          "actual_fits": 1
+        },
+        "up": {
+          "rounds": 15,
+          "actual_fits": 1
+        },
+        "down": {
+          "rounds": 9,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 860
+      }
+    },
+    "h1": {
+      "manifest_sha256": "3d45f859151df7b07d7a7faf839c9cfe0e71332f608939aec5a2862053a92f0d",
+      "selection": {
+        "classifier": {
+          "rounds": 20,
+          "actual_fits": 1
+        },
+        "up": {
+          "rounds": 10,
+          "actual_fits": 1
+        },
+        "down": {
+          "rounds": 3,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 776
+      }
+    },
+    "h2": {
+      "manifest_sha256": "961248b09afa871b3387e46620c14272a2d8cb564377a824f1957102f3d73f05",
+      "selection": {
+        "classifier": {
+          "rounds": 20,
+          "actual_fits": 1
+        },
+        "up": {
+          "rounds": 20,
+          "actual_fits": 1
+        },
+        "down": {
+          "rounds": 20,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 654
+      }
+    },
+    "h3": {
+      "manifest_sha256": "6c31f850cd0b86bcd99844a81426aca1bb1545cb42a88500b273ee5b248e9bc4",
+      "selection": {
+        "classifier": {
+          "rounds": 20,
+          "actual_fits": 1
+        },
+        "up": {
+          "rounds": 14,
+          "actual_fits": 1
+        },
+        "down": {
+          "rounds": 8,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 652
+      }
+    },
+    "h4": {
+      "manifest_sha256": "10494934c203ead38d527e85470c84a6bb1213f9ebdfcb7f577504063f44d6ad",
+      "selection": {
+        "classifier": {
+          "rounds": 20,
+          "actual_fits": 1
+        },
+        "up": {
+          "rounds": 1,
+          "actual_fits": 1
+        },
+        "down": {
+          "rounds": 17,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 672
+      }
+    },
+    "h5": {
+      "manifest_sha256": "e5dc39eeddbbfd394576c7c9a5ca025b76e48a1dddac8c6b3a8163770ab12d66",
+      "selection": {
+        "classifier": {
+          "rounds": 20,
+          "actual_fits": 1
+        },
+        "up": {
+          "rounds": 20,
+          "actual_fits": 1
+        },
+        "down": {
+          "rounds": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 602
+      }
+    }
+  },
+  "evaluation_std": [
+    5.2535698589204225,
+    6.592356326217303,
+    9.128279605274697,
+    12.813051693669594,
+    18.698564022534665,
+    28.764607950039615
+  ]
+}

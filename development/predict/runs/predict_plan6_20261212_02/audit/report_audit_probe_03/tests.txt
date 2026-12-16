@@ -1,0 +1,8 @@
+test_all_historical_models_and_raw_bytes_are_protected (development.predict.tests.test_plan6_report_audit.ReportAuditTests.test_all_historical_models_and_raw_bytes_are_protected) ... ok
+test_csv_requires_all_original_rows_and_undefined_cells (development.predict.tests.test_plan6_report_audit.ReportAuditTests.test_csv_requires_all_original_rows_and_undefined_cells) ... ok
+test_latency_child_artifact_is_rechecked_not_just_parent_receipt (development.predict.tests.test_plan6_report_audit.ReportAuditTests.test_latency_child_artifact_is_rechecked_not_just_parent_receipt) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.035s
+
+OK

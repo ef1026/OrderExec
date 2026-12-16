@@ -1,0 +1,164 @@
+verified calendar, archived sources and prediction snapshots
+11:59:51 running 48 48 finished 0 orders 0 pss GiB 4.5 write ms 0.58
+12:00:12 running 64 64 finished 0 orders 0 pss GiB 40.4 write ms 0.53
+12:00:33 running 64 64 finished 0 orders 0 pss GiB 37.8 write ms 0.44
+12:00:54 running 64 64 finished 0 orders 0 pss GiB 40.9 write ms 0.45
+12:01:15 running 64 64 finished 0 orders 0 pss GiB 40.8 write ms 0.43
+12:01:36 running 64 64 finished 0 orders 0 pss GiB 39.5 write ms 0.39
+12:01:57 running 64 64 finished 0 orders 0 pss GiB 40.3 write ms 0.4
+12:02:18 running 64 64 finished 0 orders 0 pss GiB 41.0 write ms 0.41
+12:02:39 running 64 64 finished 0 orders 0 pss GiB 41.5 write ms 0.37
+12:03:00 running 64 64 finished 1 orders 164496 pss GiB 41.9 write ms 3.16
+12:03:20 running 64 64 finished 7 orders 1151472 pss GiB 42.5 write ms 2.64
+12:03:43 running 64 64 finished 32 orders 5263872 pss GiB 48.8 write ms 0.35
+12:04:05 running 64 64 finished 32 orders 5263872 pss GiB 47.3 write ms 0.37
+12:04:28 running 64 64 finished 33 orders 5414384 pss GiB 46.7 write ms 0.69
+12:04:52 running 64 64 finished 35 orders 5715408 pss GiB 47.4 write ms 0.39
+12:05:15 running 64 64 finished 36 orders 5865920 pss GiB 47.7 write ms 0.36
+12:05:38 running 64 64 finished 43 orders 6919504 pss GiB 47.3 write ms 1.75
+12:06:02 running 64 64 finished 46 orders 7371040 pss GiB 47.6 write ms 0.32
+12:06:25 running 64 64 finished 51 orders 8151568 pss GiB 49.0 write ms 0.3
+12:06:46 running 64 64 finished 64 orders 10248064 pss GiB 50.5 write ms 1.99
+12:07:07 running 64 64 finished 75 orders 11959632 pss GiB 51.5 write ms 0.3
+12:07:27 running 64 64 finished 80 orders 12712192 pss GiB 52.0 write ms 1.75
+12:07:51 running 64 64 finished 81 orders 12876688 pss GiB 52.7 write ms 0.34
+12:08:13 running 64 64 finished 82 orders 13041184 pss GiB 54.0 write ms 1.98
+12:08:35 running 64 64 finished 82 orders 13041184 pss GiB 52.2 write ms 0.39
+12:09:00 running 64 64 finished 86 orders 13699168 pss GiB 52.7 write ms 0.35
+12:09:23 running 64 64 finished 88 orders 14014176 pss GiB 51.9 write ms 2.05
+12:09:45 running 64 64 finished 94 orders 14973184 pss GiB 52.8 write ms 2.14
+reconciled analysis/execution_validation/ETF {'max_abs_error': {'parents': 0.0, 'mean_is_bps': 0.0, 'p50_bps': 0.0, 'p95_bps': 0.0, 'cvar95_bps': 0.0, 'tail_n': 0.0, 'incomplete': 0.0, 'completion_rate': 0.0, 'unfilled': 0.0, 'day_mean_bps': 0.0}, 'identities': 894, 'matched': 1788, 'orders': 9869760}
+12:10:05 running 64 64 finished 101 orders 16096688 pss GiB 54.4 write ms 0.35
+12:10:26 running 64 64 finished 112 orders 17822240 pss GiB 53.3 write ms 0.66
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+committed and released analysis/execution_validation/ETF {'arrays': 2, 'bytes': 118437120, 'daily_fingerprint': '8b8073270060bb63918e5aeb8fa1571dff70fb5bc773a4a0aed8ffe5d9010a01', 'days': 60, 'identities': 894, 'matched': 1788, 'max_abs_error': {'completion_rate': 0.0, 'cvar95_bps': 0.0, 'day_mean_bps': 0.0, 'incomplete': 0.0, 'mean_is_bps': 0.0, 'p50_bps': 0.0, 'p95_bps': 0.0, 'parents': 0.0, 'tail_n': 0.0, 'unfilled': 0.0}, 'orders': 9869760, 'prediction_cpu_s': 1727.1050516674295, 'replay_cpu_s': 10372.834912619554, 'worker_max_kib': 1395492}
+12:10:47 running 64 64 finished 122 orders 19355328 pss GiB 55.8 write ms 0.53
+12:11:11 running 64 64 finished 127 orders 20135856 pss GiB 55.6 write ms 0.42
+12:11:33 running 64 64 finished 129 orders 20436880 pss GiB 55.0 write ms 0.5
+12:11:54 running 64 64 finished 132 orders 20888416 pss GiB 55.8 write ms 2.44
+reconciled analysis/execution_validation/IM {'max_abs_error': {'parents': 0.0, 'mean_is_bps': 0.0, 'p50_bps': 0.0, 'p95_bps': 0.0, 'cvar95_bps': 0.0, 'tail_n': 0.0, 'incomplete': 0.0, 'completion_rate': 0.0, 'unfilled': 0.0, 'day_mean_bps': 0.0}, 'identities': 818, 'matched': 1636, 'orders': 9030720}
+12:12:15 running 64 64 finished 139 orders 21983952 pss GiB 55.9 write ms 1.49
+12:12:36 running 64 64 finished 141 orders 22284976 pss GiB 55.8 write ms 0.48
+12:12:56 running 64 64 finished 146 orders 23065504 pss GiB 56.8 write ms 0.97
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+committed and released analysis/execution_validation/IM {'arrays': 2, 'bytes': 108368640, 'daily_fingerprint': '4fda085a48d7610d8f7074409e41c1efb6a50ea00450ad89ee9b4c4c2b27c5c8', 'days': 60, 'identities': 818, 'matched': 1636, 'max_abs_error': {'completion_rate': 0.0, 'cvar95_bps': 0.0, 'day_mean_bps': 0.0, 'incomplete': 0.0, 'mean_is_bps': 0.0, 'p50_bps': 0.0, 'p95_bps': 0.0, 'parents': 0.0, 'tail_n': 0.0, 'unfilled': 0.0}, 'orders': 9030720, 'prediction_cpu_s': 17188.783952970058, 'replay_cpu_s': 5111.917372271419, 'worker_max_kib': 1643564}
+12:13:22 running 64 64 finished 150 orders 23681536 pss GiB 55.9 write ms 1.64
+12:13:45 running 64 64 finished 154 orders 24283584 pss GiB 57.1 write ms 2.8
+12:14:06 running 64 64 finished 167 orders 26422032 pss GiB 57.8 write ms 1.75
+12:14:27 running 64 64 finished 172 orders 27216544 pss GiB 58.3 write ms 2.37
+12:14:52 running 64 64 finished 173 orders 27381040 pss GiB 57.9 write ms 0.46
+12:15:13 running 64 64 finished 176 orders 27860544 pss GiB 59.0 write ms 2.3
+12:15:36 running 64 64 finished 179 orders 28340048 pss GiB 59.0 write ms 0.32
+12:15:56 running 64 64 finished 181 orders 28655056 pss GiB 58.2 write ms 0.34
+12:16:19 running 64 64 finished 181 orders 28655056 pss GiB 58.4 write ms 0.33
+12:16:40 running 64 64 finished 184 orders 29134560 pss GiB 58.2 write ms 1.89
+12:17:05 running 64 64 finished 193 orders 30573072 pss GiB 59.1 write ms 0.48
+12:17:26 running 64 64 finished 202 orders 31997600 pss GiB 59.7 write ms 2.35
+12:17:49 running 64 64 finished 210 orders 33257632 pss GiB 60.7 write ms 2.29
+12:18:11 running 64 64 finished 214 orders 33873664 pss GiB 61.0 write ms 0.62
+12:18:33 running 64 64 finished 216 orders 34188672 pss GiB 60.1 write ms 0.38
+12:18:55 running 64 64 finished 219 orders 34668176 pss GiB 60.2 write ms 0.49
+12:19:16 running 64 64 finished 222 orders 35133696 pss GiB 59.5 write ms 0.45
+12:19:37 running 64 64 finished 225 orders 35599216 pss GiB 60.0 write ms 3.04
+12:19:57 running 64 64 finished 232 orders 36652800 pss GiB 60.3 write ms 2.58
+12:20:17 running 64 64 finished 243 orders 38350384 pss GiB 60.1 write ms 4.23
+12:20:41 running 64 64 finished 250 orders 39445920 pss GiB 60.4 write ms 2.3
+12:21:02 running 64 64 finished 262 orders 41349952 pss GiB 61.2 write ms 2.75
+12:21:23 running 64 64 finished 268 orders 42280992 pss GiB 62.0 write ms 2.74
+12:21:45 running 64 64 finished 273 orders 43033552 pss GiB 61.7 write ms 0.53
+12:22:09 running 64 64 finished 276 orders 43527040 pss GiB 61.5 write ms 0.73
+12:22:32 running 64 64 finished 278 orders 43842048 pss GiB 62.6 write ms 0.42
+12:22:53 running 64 64 finished 281 orders 44307568 pss GiB 63.1 write ms 0.43
+12:23:16 running 64 64 finished 284 orders 44801056 pss GiB 62.9 write ms 3.62
+12:23:41 running 64 64 finished 289 orders 45623536 pss GiB 63.6 write ms 0.43
+12:24:06 running 64 64 finished 294 orders 46446016 pss GiB 63.4 write ms 0.35
+12:24:29 running 64 64 finished 301 orders 47597488 pss GiB 63.3 write ms 2.46
+12:24:49 running 64 64 finished 306 orders 48392000 pss GiB 63.7 write ms 2.16
+12:25:10 running 64 64 finished 308 orders 48707008 pss GiB 63.6 write ms 0.43
+12:25:30 running 64 64 finished 311 orders 49186512 pss GiB 65.0 write ms 3.2
+12:25:54 running 64 64 finished 313 orders 49501520 pss GiB 63.7 write ms 0.39
+12:26:14 running 64 64 finished 316 orders 49981024 pss GiB 65.0 write ms 0.44
+12:26:36 running 64 64 finished 318 orders 50282048 pss GiB 64.0 write ms 0.38
+12:26:57 running 64 64 finished 321 orders 50761552 pss GiB 64.0 write ms 0.36
+12:27:19 running 64 64 finished 329 orders 52007600 pss GiB 64.5 write ms 2.38
+12:27:41 running 64 64 finished 333 orders 52651600 pss GiB 64.9 write ms 2.04
+12:28:02 running 64 64 finished 340 orders 53733152 pss GiB 65.7 write ms 2.24
+12:28:23 running 64 64 finished 349 orders 55129712 pss GiB 65.9 write ms 2.5
+12:28:45 running 64 64 finished 355 orders 56046768 pss GiB 64.8 write ms 0.36
+12:29:06 running 64 64 finished 359 orders 56662800 pss GiB 65.5 write ms 0.36
+12:29:29 running 64 64 finished 361 orders 56977808 pss GiB 64.7 write ms 0.39
+12:29:50 running 64 64 finished 364 orders 57457312 pss GiB 64.4 write ms 1.78
+12:30:14 running 64 64 finished 366 orders 57772320 pss GiB 63.8 write ms 0.41
+12:30:35 running 64 64 finished 372 orders 58717344 pss GiB 64.0 write ms 3.72
+12:30:57 running 64 64 finished 378 orders 59662368 pss GiB 66.0 write ms 2.11
+12:31:22 running 64 64 finished 382 orders 60306368 pss GiB 66.5 write ms 0.4
+12:31:42 running 64 64 finished 388 orders 61251392 pss GiB 65.3 write ms 0.33
+12:32:04 running 64 64 finished 393 orders 62059888 pss GiB 65.9 write ms 1.9
+12:32:25 running 64 64 finished 398 orders 62868384 pss GiB 66.4 write ms 1.83
+12:32:46 running 64 64 finished 399 orders 63018896 pss GiB 65.6 write ms 0.37
+12:33:06 running 64 64 finished 402 orders 63484416 pss GiB 65.9 write ms 2.97
+12:33:30 running 64 64 finished 405 orders 63963920 pss GiB 66.0 write ms 0.38
+12:33:54 running 64 64 finished 408 orders 64429440 pss GiB 66.6 write ms 0.36
+12:34:19 running 64 64 finished 417 orders 65839984 pss GiB 65.4 write ms 0.36
+12:34:39 running 64 64 finished 422 orders 66634496 pss GiB 66.3 write ms 2.77
+12:35:00 running 64 64 finished 427 orders 67429008 pss GiB 66.1 write ms 2.33
+12:35:20 running 64 64 finished 432 orders 68209536 pss GiB 66.1 write ms 1.77
+12:35:41 running 64 64 finished 437 orders 68990064 pss GiB 66.6 write ms 2.31
+12:36:06 running 64 64 finished 443 orders 69921104 pss GiB 67.1 write ms 0.36
+12:36:30 running 64 64 finished 445 orders 70236112 pss GiB 66.7 write ms 0.39
+12:36:52 running 64 64 finished 448 orders 70715616 pss GiB 67.0 write ms 0.39
+12:37:14 running 64 64 finished 452 orders 71345632 pss GiB 66.8 write ms 0.4
+12:37:34 running 64 64 finished 457 orders 72140144 pss GiB 67.2 write ms 2.53
+12:37:55 running 64 64 finished 462 orders 72920672 pss GiB 66.6 write ms 1.98
+12:38:17 running 64 64 finished 467 orders 73729168 pss GiB 67.5 write ms 1.76
+12:38:39 running 64 64 finished 474 orders 74810720 pss GiB 67.6 write ms 2.97
+12:39:01 running 64 64 finished 478 orders 75440736 pss GiB 67.9 write ms 0.34
+12:39:21 running 64 64 finished 484 orders 76399744 pss GiB 67.2 write ms 2.51
+12:39:44 running 64 64 finished 487 orders 76851280 pss GiB 67.3 write ms 0.42
+12:40:09 running 64 64 finished 493 orders 77782320 pss GiB 67.8 write ms 0.36
+12:40:31 running 62 64 finished 496 orders 78261824 pss GiB 67.9 write ms 0.39
+12:40:52 running 56 64 finished 502 orders 79206848 pss GiB 67.8 write ms 0.37
+12:41:13 running 53 64 finished 505 orders 79686352 pss GiB 67.0 write ms 0.34
+12:41:37 running 49 64 finished 509 orders 80330352 pss GiB 67.4 write ms 0.28
+12:41:57 running 43 64 finished 515 orders 81275376 pss GiB 67.2 write ms 0.4
+12:42:21 running 40 64 finished 518 orders 81754880 pss GiB 67.8 write ms 0.46
+12:42:44 running 31 64 finished 527 orders 83165424 pss GiB 67.1 write ms 0.3
+12:43:05 running 28 64 finished 530 orders 83630944 pss GiB 67.4 write ms 0.27
+reconciled analysis/historical_test/ETF {'max_abs_error': {'parents': 0.0, 'mean_is_bps': 0.0, 'p50_bps': 0.0, 'p95_bps': 0.0, 'cvar95_bps': 0.0, 'tail_n': 0.0, 'incomplete': 0.0, 'completion_rate': 0.0, 'unfilled': 0.0, 'day_mean_bps': 0.0}, 'identities': 894, 'matched': 1788, 'orders': 36024624}
+12:43:26 running 64 64 finished 534 orders 84274944 pss GiB 66.9 write ms 0.44
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+committed and released analysis/historical_test/ETF {'arrays': 2, 'bytes': 432295488, 'daily_fingerprint': '7854c4f2a8b83dc30fe8ee5c66506aaab75b026b32bf3be95a757b9f6727ba64', 'days': 219, 'identities': 894, 'matched': 1788, 'max_abs_error': {'completion_rate': 0.0, 'cvar95_bps': 0.0, 'day_mean_bps': 0.0, 'incomplete': 0.0, 'mean_is_bps': 0.0, 'p50_bps': 0.0, 'p95_bps': 0.0, 'parents': 0.0, 'tail_n': 0.0, 'unfilled': 0.0}, 'orders': 36024624, 'prediction_cpu_s': 5811.877612354234, 'replay_cpu_s': 38304.30374422949, 'worker_max_kib': 1884128}
+12:43:48 running 21 64 finished 537 orders 84726480 pss GiB 66.5 write ms 0.27
+12:44:11 running 21 64 finished 537 orders 84726480 pss GiB 66.6 write ms 0.32
+12:44:34 running 21 64 finished 537 orders 84726480 pss GiB 66.3 write ms 0.29
+12:44:55 running 15 64 finished 543 orders 85577200 pss GiB 66.3 write ms 0.44
+12:45:18 running 12 64 finished 546 orders 86028736 pss GiB 66.2 write ms 0.27
+12:45:40 running 10 64 finished 548 orders 86329760 pss GiB 66.2 write ms 0.28
+12:46:05 running 5 64 finished 553 orders 87082320 pss GiB 66.1 write ms 0.27
+12:46:25 running 4 64 finished 554 orders 87232832 pss GiB 66.1 write ms 0.26
+12:46:49 running 1 64 finished 557 orders 87684368 pss GiB 66.1 write ms 0.29
+12:47:10 running 1 64 finished 557 orders 87684368 pss GiB 66.1 write ms 0.29
+reconciled analysis/historical_test/IM {'max_abs_error': {'parents': 0.0, 'mean_is_bps': 0.0, 'p50_bps': 0.0, 'p95_bps': 0.0, 'cvar95_bps': 0.0, 'tail_n': 0.0, 'incomplete': 0.0, 'completion_rate': 0.0, 'unfilled': 0.0, 'day_mean_bps': 0.0}, 'identities': 818, 'matched': 1636, 'orders': 32909776}
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+development/execution/experiments/plan10/selection.py:86: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(results,ignore_index=True),pd.DataFrame(rows)
+committed and released analysis/historical_test/IM {'arrays': 2, 'bytes': 394917312, 'daily_fingerprint': 'dfeeaeeaf47f7465ef84f37e5a435a0c8e9fbddd2a29845d68d8c62eaff72330', 'days': 219, 'identities': 818, 'matched': 1636, 'max_abs_error': {'completion_rate': 0.0, 'cvar95_bps': 0.0, 'day_mean_bps': 0.0, 'incomplete': 0.0, 'mean_is_bps': 0.0, 'p50_bps': 0.0, 'p95_bps': 0.0, 'parents': 0.0, 'tail_n': 0.0, 'unfilled': 0.0}, 'orders': 32909776, 'prediction_cpu_s': 66355.28629438579, 'replay_cpu_s': 19111.07763796579, 'worker_max_kib': 1907608}
+DONE {'execution_validation': 18900480, 'historical_test': 68934400}

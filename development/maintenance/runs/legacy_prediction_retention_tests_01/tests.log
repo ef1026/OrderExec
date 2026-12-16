@@ -1,0 +1,14 @@
+test_changed_target_rejected (test_retire_legacy_predictions.ArchiveTests.test_changed_target_rejected) ... ok
+test_intent_change_rejected (test_retire_legacy_predictions.ArchiveTests.test_intent_change_rejected) ... ok
+test_interrupted_unlink_preserves_intent_and_can_resume (test_retire_legacy_predictions.ArchiveTests.test_interrupted_unlink_preserves_intent_and_can_resume) ... ok
+test_open_reader_is_detected (test_retire_legacy_predictions.ArchiveTests.test_open_reader_is_detected) ... ok
+test_protected_change_rejected_before_delete (test_retire_legacy_predictions.ArchiveTests.test_protected_change_rejected_before_delete) ... ok
+test_resume_after_unlink_keeps_uncertain_space_accounting_explicit (test_retire_legacy_predictions.ArchiveTests.test_resume_after_unlink_keeps_uncertain_space_accounting_explicit) ... ok
+test_retire_and_repeat_preserve_manifest_sample_and_journal (test_retire_legacy_predictions.ArchiveTests.test_retire_and_repeat_preserve_manifest_sample_and_journal) ... ok
+test_symlink_target_rejected (test_retire_legacy_predictions.ArchiveTests.test_symlink_target_rejected) ... ok
+test_unknown_missing_target_rejected (test_retire_legacy_predictions.ArchiveTests.test_unknown_missing_target_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.157s
+
+OK

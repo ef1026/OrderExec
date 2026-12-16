@@ -1,0 +1,14 @@
+test_active_and_incomplete_tasks_deferred (development.maintenance.test_plan6_retention.RetentionTests.test_active_and_incomplete_tasks_deferred) ... ok
+test_atomic_json_does_not_overwrite_and_has_no_temporary_leftovers (development.maintenance.test_plan6_retention.RetentionTests.test_atomic_json_does_not_overwrite_and_has_no_temporary_leftovers) ... ok
+test_final_task_and_member_writer_protected (development.maintenance.test_plan6_retention.RetentionTests.test_final_task_and_member_writer_protected) ... ok
+test_missing_unauthorized_weight_rejected (development.maintenance.test_plan6_retention.RetentionTests.test_missing_unauthorized_weight_rejected) ... ok
+test_partial_deletion_resumes_and_preserves_failure_evidence (development.maintenance.test_plan6_retention.RetentionTests.test_partial_deletion_resumes_and_preserves_failure_evidence) ... ok
+test_receipt_authorization_and_policy_changes_rejected (development.maintenance.test_plan6_retention.RetentionTests.test_receipt_authorization_and_policy_changes_rejected) ... ok
+test_release_keeps_manifests_evidence_and_rejects_strict_loading (development.maintenance.test_plan6_retention.RetentionTests.test_release_keeps_manifests_evidence_and_rejects_strict_loading) ... ok
+test_retained_file_and_manifest_tampering_rejected (development.maintenance.test_plan6_retention.RetentionTests.test_retained_file_and_manifest_tampering_rejected) ... ok
+test_retirement_completion_tampering_rejected (development.maintenance.test_plan6_retention.RetentionTests.test_retirement_completion_tampering_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.186s
+
+OK

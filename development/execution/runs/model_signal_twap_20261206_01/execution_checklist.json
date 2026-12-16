@@ -1,0 +1,73 @@
+{
+  "identity": "79aefd7c29f5ed8f3a75893499ab0cb006630904a594b793f0048aa02a7d5ff8",
+  "all_passed": true,
+  "checks": {
+    "P0_fixed_parameters_matrix_and_frozen_models": {
+      "passed": true,
+      "evidence": {
+        "manifest.json": "8dc0b7db99ca2ba0d38853a0815fc1182f55311f098cd83556a4a3bd4a93fe30",
+        "registry.json": "62dfd07d4d023e4644db9bc87aeb76bc66d3976e635335beaa393f2f6bad7cae",
+        "p0.json": "aada11960fe805b482f3c0d40bf0eeef02f04066883dc7ec74eafad624048035"
+      }
+    },
+    "P1_causal_level_one_mapping_and_source_reproduction": {
+      "passed": true,
+      "evidence": {
+        "tests.log": "6533878a2294f346e1f7379ee4a6be2777674a503c0733b38073876bcd0d0b0f",
+        "source_prediction_reproduction.json": "5e4f92b54973125c168651fce88b60d4e41720b5864aff393b483974bf038d27",
+        "feature_coverage.csv": "6669020605f4247f126034ae80b4e2b813ced003601343b5f5f9bbb1b01388a9"
+      }
+    },
+    "P2_real_day_smoke_and_reference_reproduction": {
+      "passed": true,
+      "evidence": {
+        "p2.json": "77c53321d7c1552181ace908139864d1f6055a4ab1d15ad79c50dc73b31111d5",
+        "independent_audit.json": "fce731c12a67fa6181dc2add8898afd56aee913da55576d550f5e911a8e5ec81"
+      }
+    },
+    "P3_full_independent_replay_and_pairing": {
+      "passed": true,
+      "evidence": {
+        "replay_complete.json": "7fa3763c54967efa7fe76d8c1a2bdd1613ce5c6e257c2b6ee3f09449a6026a16",
+        "independent_audit.json": "fce731c12a67fa6181dc2add8898afd56aee913da55576d550f5e911a8e5ec81"
+      }
+    },
+    "P4_statistics_tail_completion_and_seed_reporting": {
+      "passed": true,
+      "evidence": {
+        "analysis/complete.json": "c10c838de55d0bd77d548914a5ac15580a95b44920471429912c5e7adc846a43",
+        "statistics_definition.json": "1416b59ad9354de7e28aeebb3f9693c20aea4dd6f0d72a8d473235953de8deae",
+        "independent_audit.json": "fce731c12a67fa6181dc2add8898afd56aee913da55576d550f5e911a8e5ec81"
+      }
+    },
+    "model_signal_enters_optimizer_and_integer_targets": {
+      "passed": true,
+      "evidence": {
+        "independent_audit.json": "fce731c12a67fa6181dc2add8898afd56aee913da55576d550f5e911a8e5ec81"
+      }
+    },
+    "incomplete_parents_and_skip_records_retained": {
+      "passed": true,
+      "evidence": {
+        "incomplete_parents.csv": "c335cd7383475d19da6d5a9c1e930ee6a8c17ff553bde7d77aab6d920c2c9d1d",
+        "independent_audit.json": "fce731c12a67fa6181dc2add8898afd56aee913da55576d550f5e911a8e5ec81"
+      }
+    },
+    "report3_separate_and_prior_reports_unchanged": {
+      "passed": true,
+      "evidence": {
+        "report_delivery.json": "651e3dd7e25f2b6db7172138b3c50874dab7baa8ce29c83b09ce0109f8404b62",
+        "independent_audit.json": "fce731c12a67fa6181dc2add8898afd56aee913da55576d550f5e911a8e5ec81"
+      }
+    }
+  },
+  "plan_sha256": "46ccc8728188cf8e62bc78d61509756d14ef7f68b9125fa3afb4283a2991e1c9",
+  "figures_visually_reviewed": [
+    "report3_mean_model_signal_twap_20261206_01.png",
+    "report3_tail_model_signal_twap_20261206_01.png",
+    "report3_completion_model_signal_twap_20261206_01.png",
+    "report3_oracle_model_signal_twap_20261206_01.png",
+    "report3_ab_model_signal_twap_20261206_01.png",
+    "report3_monthly_model_signal_twap_20261206_01.png"
+  ]
+}

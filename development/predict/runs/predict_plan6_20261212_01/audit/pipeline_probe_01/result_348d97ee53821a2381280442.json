@@ -1,0 +1,11 @@
+{
+  "task_id": "348d97ee53821a2381280442",
+  "family": "ridge",
+  "mode": "T1",
+  "symbol": "IM",
+  "seconds": 2.4121721293777227,
+  "worker_peak_rss_bytes": 721031168,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

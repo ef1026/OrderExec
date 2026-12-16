@@ -1,0 +1,108 @@
+{
+  "task": {
+    "symbol": "ETF",
+    "family": "mlp",
+    "pack": "P2",
+    "mode": "T3",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "bc1199ccc48af2a7a16edb9b",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 124
+  },
+  "members": {
+    "h0": {
+      "manifest_sha256": "8a63bbb8a890a505ae1c51daad88c7b6cf7f25ea92a1b9052a19691f7110d55e",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 10245,
+        "tree_nodes": 0
+      }
+    },
+    "h1": {
+      "manifest_sha256": "57c21341aa96fba8d460adc183651d5d73973f95983920826456a3577fba3b67",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 10245,
+        "tree_nodes": 0
+      }
+    },
+    "h2": {
+      "manifest_sha256": "37db30b7bf5b48aaaef1f9f11db956a92ffeb6af375e0d3d5d80135cf9868790",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 10245,
+        "tree_nodes": 0
+      }
+    },
+    "h3": {
+      "manifest_sha256": "695ef050d07ea2701331f13097ad67de9ca5010d7b3fae6028e1da7ebed83d49",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 10245,
+        "tree_nodes": 0
+      }
+    },
+    "h4": {
+      "manifest_sha256": "d3f9f2dc8097793dd090e6f794a0a749d6bbc68d4c677c997bd1d5d52a1c742e",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 10245,
+        "tree_nodes": 0
+      }
+    },
+    "h5": {
+      "manifest_sha256": "898ec0929fd9f97447d4736095faf732e79c6c135d3c8fe4f47b2653923ddf14",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 10245,
+        "tree_nodes": 0
+      }
+    }
+  },
+  "evaluation_std": [
+    0.24224821047723885,
+    0.31537022170140944,
+    0.4500791040796126,
+    0.5984102154456055,
+    0.8054000026743781,
+    1.1064466708344054
+  ]
+}

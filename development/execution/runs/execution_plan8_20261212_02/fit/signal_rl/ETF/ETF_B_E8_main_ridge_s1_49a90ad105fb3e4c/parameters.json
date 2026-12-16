@@ -1,0 +1,21 @@
+{
+  "config_sha256": "5a3698993ed9805d11f5bc923da3eb16bdd3bd9719f4bfeee9f5618b9f749343",
+  "decay": 0.0,
+  "epochs": 10,
+  "fit_id": "ETF_B_E8_main_ridge_s1_49a90ad105fb3e4c",
+  "folder": "fit/signal_rl/ETF/ETF_B_E8_main_ridge_s1_49a90ad105fb3e4c",
+  "historical": false,
+  "input_group": "E6",
+  "method": "signal_rl",
+  "method_id": "E8",
+  "parameters": {},
+  "policy_seed": 1,
+  "predictor_id": "84d03034aa105066c79041c46731e95b5535b8c3f9f41f68c8e2c2233e771a7c",
+  "predictor_seed": null,
+  "registered_decay": 0.0,
+  "scheme": "B",
+  "source": "ridge",
+  "source_kind": "ridge",
+  "symbol": "ETF",
+  "variant": "main"
+}

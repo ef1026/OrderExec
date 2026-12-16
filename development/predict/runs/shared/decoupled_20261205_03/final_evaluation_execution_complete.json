@@ -1,0 +1,138 @@
+[
+  {
+    "config": {
+      "interval": 15.0,
+      "ttl": 15.0,
+      "urgent": 0.2,
+      "cooldown_seconds": 3.0,
+      "spread_cap_ticks": {
+        "IM": 5.0,
+        "ETF": 3.0
+      },
+      "take": 1,
+      "signal_reduction": "mean_signed_available_horizons",
+      "threshold": "half_current_spread",
+      "twap": {
+        "interval": 5.0,
+        "ttl": 5.0,
+        "urgent": 0.2
+      },
+      "minutes": 2.0,
+      "stride": 5.0,
+      "skip_open": 5.0,
+      "latency_ms": 500,
+      "cancel_ms": 500
+    },
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "parent_count": 20116,
+    "days": 219,
+    "paired_keys_verified": true,
+    "skipped_windows": 16,
+    "parents_sha256": "f2ed0eb44d9f88a9298181e8bc92a8fa5d9d922e87378f314795df29b6834f40",
+    "paired_sha256": "35b91cfd2228e57775f50ba45e68a6b7378caff365474b466378e66b3339b5d1"
+  },
+  {
+    "config": {
+      "interval": 15.0,
+      "ttl": 15.0,
+      "urgent": 0.2,
+      "cooldown_seconds": 3.0,
+      "spread_cap_ticks": {
+        "IM": 5.0,
+        "ETF": 3.0
+      },
+      "take": 1,
+      "signal_reduction": "mean_signed_available_horizons",
+      "threshold": "half_current_spread",
+      "twap": {
+        "interval": 5.0,
+        "ttl": 5.0,
+        "urgent": 0.2
+      },
+      "minutes": 2.0,
+      "stride": 5.0,
+      "skip_open": 5.0,
+      "latency_ms": 500,
+      "cancel_ms": 500
+    },
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "parent_count": 20116,
+    "days": 219,
+    "paired_keys_verified": true,
+    "skipped_windows": 16,
+    "parents_sha256": "34ef0ef3e069cc5c90434ff5b0b5b72a4f6fa05070768d51189edc2785041e38",
+    "paired_sha256": "8247c7be74d4d948d2353e97a644f424077f32560e8791289072a1fbb01a1514"
+  },
+  {
+    "config": {
+      "interval": 15.0,
+      "ttl": 15.0,
+      "urgent": 0.2,
+      "cooldown_seconds": 3.0,
+      "spread_cap_ticks": {
+        "IM": 5.0,
+        "ETF": 3.0
+      },
+      "take": 1,
+      "signal_reduction": "mean_signed_available_horizons",
+      "threshold": "half_current_spread",
+      "twap": {
+        "interval": 5.0,
+        "ttl": 5.0,
+        "urgent": 0.2
+      },
+      "minutes": 2.0,
+      "stride": 5.0,
+      "skip_open": 5.0,
+      "latency_ms": 500,
+      "cancel_ms": 500
+    },
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "parent_count": 20148,
+    "days": 219,
+    "paired_keys_verified": true,
+    "skipped_windows": 0,
+    "parents_sha256": "e69a348d299ec392e503255f03c987d3210e544ba42e9c8678aa35516911bfb7",
+    "paired_sha256": "f32789dd0a38581244ad83bcc53455ea50abaacfc2bf0bbcd1b3037c2ea6b97e"
+  },
+  {
+    "config": {
+      "interval": 15.0,
+      "ttl": 15.0,
+      "urgent": 0.2,
+      "cooldown_seconds": 3.0,
+      "spread_cap_ticks": {
+        "IM": 5.0,
+        "ETF": 3.0
+      },
+      "take": 1,
+      "signal_reduction": "mean_signed_available_horizons",
+      "threshold": "half_current_spread",
+      "twap": {
+        "interval": 5.0,
+        "ttl": 5.0,
+        "urgent": 0.2
+      },
+      "minutes": 2.0,
+      "stride": 5.0,
+      "skip_open": 5.0,
+      "latency_ms": 500,
+      "cancel_ms": 500
+    },
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "parent_count": 20148,
+    "days": 219,
+    "paired_keys_verified": true,
+    "skipped_windows": 0,
+    "parents_sha256": "aa30294b37f2d028e81b139cdfcc0577d41fd5f60489868e35556b0734085573",
+    "paired_sha256": "352381bda59fa511fda4034aeea5fda8e9897ac05a364deecd787079832a1827"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "split": "execution_validation",
+    "symbol": "IM",
+    "fill": "queue",
+    "strategy": "twap",
+    "parents": 11592,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "execution_validation",
+    "symbol": "IM",
+    "fill": "queue",
+    "strategy": "off",
+    "parents": 11592,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "execution_validation",
+    "symbol": "IM",
+    "fill": "cross",
+    "strategy": "twap",
+    "parents": 11592,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "execution_validation",
+    "symbol": "IM",
+    "fill": "cross",
+    "strategy": "off",
+    "parents": 11592,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "execution_validation",
+    "symbol": "ETF",
+    "fill": "queue",
+    "strategy": "twap",
+    "parents": 11592,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "execution_validation",
+    "symbol": "ETF",
+    "fill": "queue",
+    "strategy": "off",
+    "parents": 11592,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "execution_validation",
+    "symbol": "ETF",
+    "fill": "cross",
+    "strategy": "twap",
+    "parents": 11592,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "execution_validation",
+    "symbol": "ETF",
+    "fill": "cross",
+    "strategy": "off",
+    "parents": 11592,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "final_evaluation",
+    "symbol": "IM",
+    "fill": "queue",
+    "strategy": "twap",
+    "parents": 20116,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "final_evaluation",
+    "symbol": "IM",
+    "fill": "queue",
+    "strategy": "off",
+    "parents": 20116,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "final_evaluation",
+    "symbol": "IM",
+    "fill": "cross",
+    "strategy": "twap",
+    "parents": 20116,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "final_evaluation",
+    "symbol": "IM",
+    "fill": "cross",
+    "strategy": "off",
+    "parents": 20116,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "final_evaluation",
+    "symbol": "ETF",
+    "fill": "queue",
+    "strategy": "twap",
+    "parents": 20148,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "final_evaluation",
+    "symbol": "ETF",
+    "fill": "queue",
+    "strategy": "off",
+    "parents": 20148,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "final_evaluation",
+    "symbol": "ETF",
+    "fill": "cross",
+    "strategy": "twap",
+    "parents": 20148,
+    "identical_to_first_round": true
+  },
+  {
+    "split": "final_evaluation",
+    "symbol": "ETF",
+    "fill": "cross",
+    "strategy": "off",
+    "parents": 20148,
+    "identical_to_first_round": true
+  }
+]

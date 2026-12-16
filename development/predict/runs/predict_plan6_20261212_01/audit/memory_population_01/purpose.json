@@ -1,0 +1,30 @@
+{
+  "tasks": [
+    {
+      "symbol": "IM",
+      "family": "transformer",
+      "pack": "P2",
+      "mode": "T2",
+      "horizon": null
+    },
+    {
+      "symbol": "ETF",
+      "family": "transformer",
+      "pack": "P2",
+      "mode": "T2",
+      "horizon": null
+    },
+    {
+      "symbol": "ETF",
+      "family": "ridge",
+      "pack": "flat_P2",
+      "mode": "T1",
+      "horizon": 5
+    }
+  ],
+  "source_manifest_sha256": "e28dfa774139f4aad87f2da1ddac1472d835da7cd8f8ca7fcaf695c3cf77d9e8",
+  "scope": "RAM, shape and finite-gradient measurement only; zero optimizer updates",
+  "formal_registry_coverage_credit": false,
+  "workers": 2,
+  "reserved_ram_bytes": 68719476736
+}

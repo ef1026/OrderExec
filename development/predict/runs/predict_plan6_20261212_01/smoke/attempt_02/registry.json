@@ -1,0 +1,1802 @@
+[
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lightgbm",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lightgbm",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lightgbm",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lightgbm",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T0-J",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T2",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "xgboost",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "xgboost",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "xgboost",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "xgboost",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T0-J",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T0-J",
+    "symbol": "IM",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T0-J",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T2",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T0-J",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T2",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T0-J",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T2",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T0-J",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T2",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T0-J",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T2",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T0-I",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T1",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T3",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T4",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T0-J",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T2",
+    "symbol": "IM",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lightgbm",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lightgbm",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lightgbm",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lightgbm",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "catboost",
+    "mode": "T2",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "xgboost",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "xgboost",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "xgboost",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "xgboost",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "extra_trees",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "random_forest",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "device": "cpu"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "mlp",
+    "mode": "T2",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "residual_mlp",
+    "mode": "T2",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "tcn",
+    "mode": "T2",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "gru",
+    "mode": "T2",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "lstm",
+    "mode": "T2",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T0-I",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T1",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T3",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T4",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  },
+  {
+    "root": ".",
+    "run": "development/predict/runs/predict_plan6_20261212_01",
+    "output": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "family": "transformer",
+    "mode": "T2",
+    "symbol": "ETF",
+    "device": "cuda:0"
+  }
+]

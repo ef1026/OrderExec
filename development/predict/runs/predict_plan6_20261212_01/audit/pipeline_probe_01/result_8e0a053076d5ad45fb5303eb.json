@@ -1,0 +1,11 @@
+{
+  "task_id": "8e0a053076d5ad45fb5303eb",
+  "family": "gru",
+  "mode": "T4",
+  "symbol": "IM",
+  "seconds": 4.591814395040274,
+  "worker_peak_rss_bytes": 2304290816,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "ce87107eb257fb9f6fd7ff73",
+  "family": "lightgbm",
+  "mode": "T1",
+  "symbol": "IM",
+  "seconds": 1.0559993712231517,
+  "worker_peak_rss_bytes": 704516096,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

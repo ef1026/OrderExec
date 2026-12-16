@@ -1,0 +1,24 @@
+{
+  "previous_runs": [
+    {
+      "run_id": "decoupled_20261205_01",
+      "prediction_status": "stopped before training: cross-symbol shared-index schema mismatch",
+      "oracle_status": "validation and final replay completed; preserved with source_snapshot"
+    },
+    {
+      "run_id": "decoupled_20261205_02",
+      "status": "preflight passed; stopped before alignment reuse because interrupted sync left previous CLI installed"
+    }
+  ],
+  "repair": "shared index uses fixed-size six-element horizons_seconds and matched_time_ns arrays; labels, inputs, model settings and date splits unchanged",
+  "new_tests": "26 tests passed, including cross-symbol index regression",
+  "authorization": "user updated AGENTS.md to allow autonomous diagnosis and repairs within the approved plan",
+  "alignment": "original training-only frozen policy reused after manifest and source-code verification",
+  "additional_audit_recovery": {
+    "issue": "Arrow string Array.to_numpy initially required a copy",
+    "repair": "explicit zero_copy_only=False; slice fixed-size list arrays by their offset",
+    "formal_experiment_affected": false,
+    "status": "independent audit passed",
+    "first_script": "independent_audit_source_attempt1.txt"
+  }
+}

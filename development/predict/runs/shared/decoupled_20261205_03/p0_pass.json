@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "run_id": "decoupled_20261205_03",
+  "source_run_id": "decoupled_20261205_01",
+  "training_days_inspected": 1188,
+  "formal_training": false,
+  "backtest": false,
+  "artifacts_sha256": {
+    "data_manifest.json": "16c93f938c98f04ce564c8ec9fdad8f4f0e3e2fb0d3f929866891964469c473d",
+    "interval_report.csv": "f7b0e6d77ef9886c4c812cce7faa642eeba78453b64fc619f94085c2eddafc8a",
+    "p0_reuse.json": "cc03dd8b00b0eb58660cbe7ce00f1153f31e2cf477f046345f5c698e819b5c0c",
+    "preflight_pass.json": "8822c918fb2db7f431c8924243c2a35b06ddb4f6a271b09dc180d1b30ecf5b47",
+    "frozen_code_manifest.json": "25a40c4367a51f6f1796d862e999dac4d5aa37ac2876c4fc3147cbee801864c1",
+    "environment.json": "48b49bb9daff6425c0b24106f2c813719001d0522f6689011090974d7c7d0e93",
+    "p0_tests.txt": "b12f78fe7147ac54ddc4bb32be29a9c176a0f6a28968e9d958a1e4a1a26b0284",
+    "config_snapshot.json": "dc0ef9c9890607751030ee41e41be119ac4a5fa4a02812970eb0c9541ffc0fa7",
+    "pip-freeze.txt": "a4a116b2e315fe6b35a08a8b6026498c2d69b85e8ac9d1ecc885a166386b9e4c",
+    "alignment_report.csv": "5d494a00781d45896849afe777f4ce99cb898b4f73b496fbafe5b7b610510dce",
+    "sample_counts.csv": "78f80e82815e0241a1d4732eccd109f31d8e453b081cc1a7a6cc2a7743a21344",
+    "alignment_policy.json": "99686f6512eb7e9312329d517d116391963285fe7e99eb729b3986c9108df8ea",
+    "code_manifest.json": "25a40c4367a51f6f1796d862e999dac4d5aa37ac2876c4fc3147cbee801864c1",
+    "frozen_config_snapshot.json": "aacf48dafc7496218a30f49f78ed15370ef7cd8265533af06f3a1d216668bbd0"
+  }
+}

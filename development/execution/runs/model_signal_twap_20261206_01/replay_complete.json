@@ -1,0 +1,10 @@
+{
+  "identity": "79aefd7c29f5ed8f3a75893499ab0cb006630904a594b793f0048aa02a7d5ff8",
+  "partitions": 690,
+  "independent_simulations": 2537920,
+  "combinations": 160,
+  "source_control_rows_verified": 507584,
+  "training_runs": 0,
+  "frozen_models": 16,
+  "source_and_data_unchanged": true
+}

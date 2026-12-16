@@ -1,0 +1,37 @@
+{
+  "bytes_by_category": {
+    "analysis_and_delivery": 3221225472,
+    "audit": 146165061,
+    "cache": 453060380,
+    "fit": 68079165,
+    "metadata": 1073741824,
+    "parents": 19483528,
+    "ppo": 246529140,
+    "retries": 2147483648,
+    "samples": 16416774,
+    "smoke": 1474738614,
+    "temporary": 2147483648,
+    "traces": 360597036,
+    "weights_and_checkpoints": 4343256
+  },
+  "e7_mean_replays": {
+    "fit/shared/maker_taker/ETF": 28.97826086956522,
+    "fit/shared/maker_taker/IM": 11.228260869565217
+  },
+  "etf_qp_solves": 51048,
+  "parallel_ideal_hours": 0.5902172152005045,
+  "peak_process_bytes": 1073274880,
+  "ppo_seconds_per_epoch": 5.476939674544458,
+  "projected_bytes": 14224184432,
+  "safety_factor": 1.25,
+  "serial_hours": 2.360868860802018,
+  "worker_seconds_by_category": {
+    "audit": 24.43357838690281,
+    "cache": 391.6663786279969,
+    "fit": 41.09828769508749,
+    "parents": 54.08393880352378,
+    "ppo": 1971.698282836005,
+    "samples": 68.44979479070753,
+    "smoke": 5947.697637747042
+  }
+}

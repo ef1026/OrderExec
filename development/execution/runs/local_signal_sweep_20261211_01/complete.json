@@ -1,0 +1,41 @@
+{
+  "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+  "status": "complete",
+  "phases": "P0-P5 passed",
+  "strategies": 4052,
+  "combinations": 16208,
+  "partitions": 345,
+  "independent_simulations": 250238160,
+  "referenced_parent_rows": 6982800,
+  "sample_replays": 40480,
+  "frozen_models": 8,
+  "training_runs": 0,
+  "old_results_unchanged": true,
+  "report": "development/report/report5.md",
+  "report_sha256": "ce9c67ee205d7c4956ff9da5aa0f09757e89ff0f34847147b599f1e0436739bf",
+  "figures": 131,
+  "files": {
+    "manifest.json": "c4c573e3b6d4a181ac239db2f837e8908ac0ddf085353ea29e09dbac01fc0594",
+    "registry.json": "2a6400d77bae130d7b14ce66c2a93d1df8158deb22faf1d1eb81aa5a2c88820d",
+    "p0.json": "65dbeea9c982d9febaf2e90d7c1006885e79f825e522655eb8d864f7cdfda13c",
+    "p1.json": "7d38113f1239bab9fc0e7d36174f1a9c562fc9bc61f06bd52de01670ee9cee07",
+    "p2.json": "d8ab0eae56b544213c050e83dfcd2383f02e540efd849994188322196311eea7",
+    "selection.json": "0afef9330b8ef3e5594550a861f30db64ca6159341e26e455178c5d476eb0942",
+    "selection.lock.json": "69f99df07326f8d5ab68ae7df3eef2cb2e5cb32983313967104e3a7e5253fff0",
+    "selection_grid.csv": "a36806cf99f6fc2b70c799253f033476e8f6dc2dcff1b412ed7bf81d171cf4e9",
+    "replay_complete.json": "9d2414e8e6b04a174657667acf76bce4c3a910e027738f1df0c794e6ae644432",
+    "statistics_definition.json": "2a319f3eebf09e212b329f14e7d6d7e14c36caa2484f3091debce34565d6a724",
+    "analysis/complete.json": "2c2a693b43a92076e789868e2186b9c8c0a025add526f1885f193371756775ea",
+    "independent_audit.json": "0eb33177228ebea993079fa9f81e629b389ae1e68f1a44c02a9395a837e34373",
+    "report_delivery.json": "da3c4e2cbde981f76134888360a48050eb56a61c7dc80b2c69dd50a8ef814e3e",
+    "visual_qa.json": "a052151bc7fff883ec90c35da2487009529050e23388fd55e8b4ef45e6e0ed13",
+    "tests.log": "7b629a4de28487e6c9e5634e13759b80777bc5b2a17ceb6c5b52397ae9ebde3d",
+    "source_prediction_reproduction.json": "d7bdbf621f1b9d2639b61f17e849a89adc81278936562a3b4629032cc911dff0"
+  },
+  "postprocessing_source": {
+    "analyze_report5.py": "2594ce2f2b3411f314809a08a154f5808ac67988aa900a60a34c1845fd5f202b",
+    "audit_report5.py": "76c45a1e90c246768b2d6c73c7bcdc099765c590fd46df2e023fcea9c986be1c",
+    "render_report5.py": "560fda447d74b93f0d8262aa00c107787e7d3bc4698c45591eaa8c24a86ffd33",
+    "finalize_report5.py": "92c7d66f2dc7802dbf0b91b10423ec52b23ea96307b5d516df2a3e80e2f88f3c"
+  }
+}

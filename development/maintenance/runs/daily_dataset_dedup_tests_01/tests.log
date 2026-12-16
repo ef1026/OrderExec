@@ -1,0 +1,14 @@
+test_modified_current_bytes_rejected (test_deduplicate_daily_datasets.DailyDedup.test_modified_current_bytes_rejected) ... ok
+test_paths_and_manifests_preserved (test_deduplicate_daily_datasets.DailyDedup.test_paths_and_manifests_preserved) ... ok
+test_symlink_rejected (test_deduplicate_daily_datasets.DailyDedup.test_symlink_rejected) ... ok
+test_corrupt_array_is_rejected_before_mutation (test_deduplicate_datasets.DeduplicateTests.test_corrupt_array_is_rejected_before_mutation) ... ok
+test_preserves_paths_bytes_manifests_and_deduplicates (test_deduplicate_datasets.DeduplicateTests.test_preserves_paths_bytes_manifests_and_deduplicates) ... ok
+test_read_only_file_passes_full_process_scan (test_deduplicate_datasets.DeduplicateTests.test_read_only_file_passes_full_process_scan) ... ok
+test_real_open_writer_is_rejected (test_deduplicate_datasets.DeduplicateTests.test_real_open_writer_is_rejected) ... ok
+test_symlink_is_rejected (test_deduplicate_datasets.DeduplicateTests.test_symlink_is_rejected) ... ok
+test_writer_veto_preserves_arrays_and_failure_evidence (test_deduplicate_datasets.DeduplicateTests.test_writer_veto_preserves_arrays_and_failure_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.114s
+
+OK

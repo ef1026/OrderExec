@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "combinations": 390,
+    "overlap": 6256,
+    "rows": 71760,
+    "strategy_days": 780
+  },
+  "freeze": "61c03e3a4c0400d12f65ba5dd6686277ce3895111a3ec863c155ac1a2875f0ba",
+  "partitions": {
+    "smoke/execution_fit/ETF/2025-07-01/batch_0001": "ccdbd1af6b7a2112d03c26ddf4b2c392effb9e6e142dd7a5358ec0a905aec9f5",
+    "smoke/execution_fit/ETF/2025-07-01/batch_0002": "f43f2539c1e5a4b8905691a07e67088fe5af4c933ac4f29cc866c54425167066",
+    "smoke/execution_fit/ETF/2025-07-02/batch_0001": "c77ef15d2060528426cd88dd2c1b457a2285d2b33df32915f0b424d6c40b55f1",
+    "smoke/execution_fit/ETF/2025-07-02/batch_0002": "48872b24bc627f5878dba05f44d70bab3b258928482d43b443889fe976602444",
+    "smoke/execution_fit/IM/2025-07-01/batch_0001": "f45e20bcf33a70da3e59dadc6760d53b769d30dbd0092e3fa25be87bb67c8c8e",
+    "smoke/execution_fit/IM/2025-07-01/batch_0002": "bbb40804d723dec9692e9b5df83ad879202c4e35a6c98153df65ba91a44e552a",
+    "smoke/execution_fit/IM/2025-07-02/batch_0001": "3ac14e1ca7c9f8e9218ea310f95d31ed2bffd7026d1fdccdeffc0361dfbc5fb2",
+    "smoke/execution_fit/IM/2025-07-02/batch_0002": "d4a57b5231e1137e343dac5f1fde89c9c93d38bd91861395aa7daf9b5889c6d6"
+  },
+  "projection_sha256": "202e1e1493bc4b57c376ab1b80b1ca54b4e0b50381f0b89ef66ef7ca02965ae8",
+  "smoke": true
+}

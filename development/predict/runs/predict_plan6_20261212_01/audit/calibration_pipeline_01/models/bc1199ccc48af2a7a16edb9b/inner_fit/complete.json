@@ -1,0 +1,47 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "ETF",
+      "family": "mlp",
+      "pack": "P2",
+      "mode": "T3",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "inner_fit",
+    "code_hash": "438b45735e91a9a27503eff534aca71a10bb56ec3023f272fb7d13f7c223e95e",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "members": {
+      "h0": "3f11c7749aabe80051c744b9297c49874a114ffd844a11fcae8b3ef61bd377d1",
+      "h1": "e7cce66c7a7ce0a0e71eee67e4c84a12010306458f8823dd4dba7bb2f5c4f382",
+      "h2": "1ce84915d57a96dc0cccaed3e3fd4a659569e339f4f81360da2a6e186c11a89d",
+      "h3": "0964dc13e8bdf1b4a81f00b716655d8f33f851b6d299f88d8b169f71b5d20d72",
+      "h4": "d296df2763566eb702c2da0336b730cdbec1ac01e31a7f3bc9bbcc715eebdca5",
+      "h5": "849157c3b8d90300923ea2ae6bfd33e0c177589d551f2f6efd10f49c9d5a3db8"
+    },
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "members.json": {
+      "bytes": 2388,
+      "sha256": "75b808f065469a875ce58c6622b5a304730b959211539a41fe58a17aff4e1224"
+    }
+  },
+  "model_members": 6,
+  "actual_fit_count": 6
+}

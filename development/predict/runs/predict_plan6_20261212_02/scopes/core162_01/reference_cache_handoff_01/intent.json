@@ -1,0 +1,42 @@
+{
+  "reason": "Validated bounded model reuse for unchanged historical replay",
+  "old_owners": [
+    {
+      "pid": 3810355,
+      "start_ticks": 448949954,
+      "command": [
+        "python",
+        "-u",
+        "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/report_continuation_03/source/continue_plan6_report.py",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--scope",
+        "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+        "--attempt",
+        "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/report_continuation_03"
+      ]
+    },
+    {
+      "pid": 3448348,
+      "start_ticks": 448804686,
+      "command": [
+        "python",
+        "-u",
+        "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/source/continue_plan6_final.py",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--core-scope",
+        "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+        "--final-scope",
+        "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01"
+      ]
+    }
+  ],
+  "old_identity_hashes": {
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/report_continuation_03/identity.json": "8acba27fed4915d8073828f60a36ca7dce8e852e5025126ccc79d8fb946f5622",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/controller.identity.json": "8f88296439bc49aae026e106fc0416eed25ca46c0226e8e462cc056ea048dd1e"
+  },
+  "probe_sha256": "a564ed663b09019b7f9914f2a741268f3dbdfec1aea189040f0f9e319400451d",
+  "new_controller_manifest_sha256": "2ef62532841b15b2b9fd661825a0ce69fe4d2fd0d2ec8eb21ccbaac0180ab570",
+  "formal_training_not_stopped": true
+}

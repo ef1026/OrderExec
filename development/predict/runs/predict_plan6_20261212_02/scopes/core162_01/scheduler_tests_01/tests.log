@@ -1,0 +1,17 @@
+test_active_write_reservations_force_overflow_without_crossing_floor (development.predict.tests.test_plan6_runner.ResourceScheduling.test_active_write_reservations_force_overflow_without_crossing_floor) ... ok
+test_core_scope_reports_162_without_claiming_original_coverage (development.predict.tests.test_plan6_runner.ResourceScheduling.test_core_scope_reports_162_without_claiming_original_coverage) ... ok
+test_cpu_xgboost_multiclass_reserves_cuda_context_slot (development.predict.tests.test_plan6_runner.ResourceScheduling.test_cpu_xgboost_multiclass_reserves_cuda_context_slot) ... ok
+test_failure_cannot_be_reported_as_completed_coverage (development.predict.tests.test_plan6_runner.ResourceScheduling.test_failure_cannot_be_reported_as_completed_coverage) ... ok
+test_two_gpu_workers_receive_distinct_physical_devices (development.predict.tests.test_plan6_runner.ResourceScheduling.test_two_gpu_workers_receive_distinct_physical_devices) ... ok
+test_unused_overflow_disk_does_not_stop_primary_tasks (development.predict.tests.test_plan6_runner.ResourceScheduling.test_unused_overflow_disk_does_not_stop_primary_tasks) ... ok
+test_verified_policy_allows_two_workers_on_one_gpu (development.predict.tests.test_plan6_runner.ResourceScheduling.test_verified_policy_allows_two_workers_on_one_gpu) ... ok
+test_completed_receipt_cannot_hide_modified_model_or_prediction (development.predict.tests.test_plan6_runner.ResumeIntegrity.test_completed_receipt_cannot_hide_modified_model_or_prediction) ... ok
+test_frozen_calendar_or_scale_edit_is_rejected (development.predict.tests.test_plan6_runner.ResumeIntegrity.test_frozen_calendar_or_scale_edit_is_rejected) ... ok
+test_gpu_mebibytes_and_unsupported_utilization_are_explicit (development.predict.tests.test_plan6_resources.ResourceCounters.test_gpu_mebibytes_and_unsupported_utilization_are_explicit) ... ok
+test_live_process_and_disappeared_process_are_distinguished (development.predict.tests.test_plan6_resources.ResourceCounters.test_live_process_and_disappeared_process_are_distinguished) ... ok
+test_unavailable_io_preserves_rss_and_does_not_abort_observation (development.predict.tests.test_plan6_resources.ResourceCounters.test_unavailable_io_preserves_rss_and_does_not_abort_observation) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.457s
+
+OK

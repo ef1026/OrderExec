@@ -1,0 +1,6 @@
+{
+  "reason": "Old smoke manifest differs only in plan6_metrics.py after prior fixes; source verification rejected before any probe training. Next attempt creates fresh sequential references with formal frozen source.",
+  "time_ns": 1797060853876647514,
+  "formal_workers_interrupted": false,
+  "probe_fits_started": 0
+}

@@ -1,0 +1,12 @@
+{
+  "audit": "d414632287fddcd33d54d050ba0076d44d65568daf051e42cd2aa95832356b37",
+  "delivery": "a8e1eb0359ed70d0950c303494175a37f4ec82dc7f7423f69559ea5c85a8cae0",
+  "freeze": "2bf3895f5cebbe1e69f19ce7a72a6d77788d6228e112185d3ce2a3d982dc7515",
+  "review_lock": "b29c040bd8a6df84af34d6efb11abf03dbc8488675d6d32e52560624c49d3f3d",
+  "totals": {
+    "combinations": 780,
+    "overlap": 872328,
+    "rows": 10004312,
+    "strategy_days": 108810
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "816eb1b665752cf9bab74a84",
+  "family": "lstm",
+  "mode": "T0-I",
+  "symbol": "IM",
+  "seconds": 3.5144396480172873,
+  "worker_peak_rss_bytes": 2304290816,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

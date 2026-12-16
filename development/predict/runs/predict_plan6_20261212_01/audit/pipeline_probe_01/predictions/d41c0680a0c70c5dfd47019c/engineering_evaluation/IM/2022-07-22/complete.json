@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "task_id": "d41c0680a0c70c5dfd47019c",
+    "model_manifest_sha256": "2dcb2d3c960e84c85a9a2f2ea22efcb942eafb2d175b2db3a5f85763aecc2279",
+    "feature_manifest_sha256": "e8b535a337394c09c28c191b939894c86b914785bbdaf932521ee1e9e63c60ef",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "symbol": "IM",
+    "day": "2022-07-22",
+    "stage": "outer_refit",
+    "split": "engineering_evaluation",
+    "code_hash": "91a0f228aa274715d95b8eb689420b69663180f7ed6b7477bc5d32d02cb3e532",
+    "calibration_edges": null,
+    "device": "cuda:0",
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "outputs.npz": {
+      "bytes": 239190,
+      "sha256": "f8893117b47bfb6b2982251114dc037b525293e20dc8808498db3b8eaddce5a6"
+    },
+    "statistics.json": {
+      "bytes": 5927,
+      "sha256": "4da93fa35cd38488a522cd67b4bd88c9c9d87b3dfff40312d05f668b3056dcdf"
+    }
+  },
+  "key_hash": "fd0a8be621f8e5727110c3aa34788c3224319c8294cf7e63fe3897ed18a02fad",
+  "label_manifest_sha256": "90a98757dd4348b113d402adaa8b03a625992911c0b61fa0f0ea66ebb0a7ebaf",
+  "ready_count": 5144,
+  "prediction_seconds": 0.04039369989186525,
+  "raw_output_bytes": 246912,
+  "dtypes": {
+    "mean_ticks": "float64"
+  }
+}

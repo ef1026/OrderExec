@@ -1,0 +1,202 @@
+{
+  "complete": "6f235443a1c511599f386d13f9c896a1f8588226042bfd1d0568ad0c8f2b90ab",
+  "devices": {
+    "cpu": 126,
+    "cuda": 26
+  },
+  "execution": "execution_plan11_20261214_02_summary_AG",
+  "folds": [
+    {
+      "fingerprint": "18052fcb8dfd95adcb48e3918324b4f7045b199f5dd559764f2ad1a943bc57a9",
+      "fold": "F1",
+      "output": 64,
+      "p5": [
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4"
+      ],
+      "p6": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "train": 218,
+      "valid": 60
+    },
+    {
+      "fingerprint": "603b0365e87e7a9004066b0222aa50febeca499b7a4021cbc98050726e4765e9",
+      "fold": "F2",
+      "output": 61,
+      "p5": [
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4"
+      ],
+      "p6": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "train": 278,
+      "valid": 64
+    },
+    {
+      "fingerprint": "d45ecdb0066df72f7b5a7c269eb550ae30f0a8e616aaae4cba01f89521538768",
+      "fold": "F3",
+      "output": 58,
+      "p5": [
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "LSTM",
+        "P4"
+      ],
+      "p6": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "train": 342,
+      "valid": 61
+    },
+    {
+      "fingerprint": "57c26ef723d3dfb0aab7d207ce861c0aaefe28bf8f1491ad46afa46f1bb9aedb",
+      "fold": "F4",
+      "output": 59,
+      "p5": [
+        "P4",
+        "P4",
+        "P4",
+        "P2",
+        "LSTM",
+        "P4"
+      ],
+      "p6": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "train": 403,
+      "valid": 58
+    },
+    {
+      "fingerprint": "d806008272059b68a785cff85b9be8a550c168eb43707852653b80b2adaec54c",
+      "fold": "F5",
+      "output": 65,
+      "p5": [
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4"
+      ],
+      "p6": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "train": 461,
+      "valid": 59
+    },
+    {
+      "fingerprint": "76d9e172f7ea0c56cac446cb51d457b462e9e8603c6c074b54b090423ebbe83c",
+      "fold": "F6",
+      "output": 60,
+      "p5": [
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "LSTM",
+        "P3"
+      ],
+      "p6": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "train": 520,
+      "valid": 65
+    },
+    {
+      "fingerprint": "22db8c5473e90974382de98a3777d05c508c767f9281239234c8fc4b74b50e24",
+      "fold": "F7",
+      "output": 59,
+      "p5": [
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4"
+      ],
+      "p6": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "train": 585,
+      "valid": 60
+    },
+    {
+      "fingerprint": "63152ee1012727540b0d000967aff537279db3c8dd5e35d70d7f8acb26372f40",
+      "fold": "EVAL",
+      "output": 261,
+      "p5": [
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4",
+        "P4"
+      ],
+      "p6": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "train": 645,
+      "valid": 59
+    }
+  ],
+  "lock": "befe8028ff50816602ffc6096da97a22da021f6f096383ec7c86f4d21d9be576",
+  "prediction": "predict_plan11_20261214_02_AG",
+  "product": "AG",
+  "splits": {
+    "execution_fit": {
+      "days": 426,
+      "parents": 30666,
+      "skipped": 3
+    },
+    "execution_validation": {
+      "checked": [
+        324,
+        178028
+      ],
+      "days": 59,
+      "parents": 4246,
+      "rows": 82202560,
+      "skipped": 1,
+      "strategies": 9680
+    },
+    "historical_test": {
+      "checked": [
+        324,
+        160494
+      ],
+      "days": 202,
+      "parents": 14500,
+      "rows": 106546000,
+      "skipped": 22,
+      "strategies": 3674
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "goal_status": "active",
+  "formal_training_started": false,
+  "completed_this_stage": [
+    "Eight historical baseline predictions match exactly between original and isolated environments",
+    "Shared causal feature caches, separate keyed label partitions, failed-attempt preservation and SHA256 verified reuse implemented",
+    "All 1188 development date partitions built and verified against data audit counts and anchors",
+    "Development cache contains 11944749 ready rows and 1834719 training anchors; features/sequences 6177196522 bytes, labels 570124302 bytes",
+    "Task-specific training populations, training-only preprocessing, history policies and full-day streaming validation implemented",
+    "Neural early stopping, best checkpoint restoration, fixed-epoch refit and effective microbatch accumulation implemented",
+    "Thirty-five core unit tests passed and two additional Ridge regularization/identity tests passed",
+    "120 real-data engineering smoke tasks passed, covering all 11 model families and supported target modes on the two fixed earliest dates",
+    "22 changed-concurrency comparisons passed: all neural state tensors exact and all tree validation predictions exact",
+    "Daily prediction statistics, paired day/block bootstrap, baseline error improvements, probability/quantile statistics and 44-family Holm implemented and tested",
+    "Ridge alpha selection, duplicate alpha identity and rho-preserving outer refit implemented and tested",
+    "Input-only inference remains unchanged when label directories are absent",
+    "Fifteen protected local files, including plan6.md, remain unchanged"
+  ],
+  "resolved_smoke_issues": [
+    "XGBoost NaN library defaults are represented explicitly in parameter records while metrics still reject nonfinite JSON values",
+    "Finite large float32 gradients now use float64 L2 norm accumulation; model/optimizer remain float32, clipping remains 1.0",
+    "First failed smoke batch retained in smoke/attempt_01; passing batch is smoke/attempt_02 with separate source snapshot"
+  ],
+  "measured_smoke_resources": {
+    "maximum_worker_lifetime_peak_rss_bytes": 2338557952,
+    "maximum_cuda_allocated_bytes": 194617856,
+    "maximum_cuda_reserved_bytes": 285212672,
+    "total_task_artifact_bytes": 11577710,
+    "scope": "two early dates; not full-training peak memory or total formal artifact capacity"
+  },
+  "pending_user_decision": "audit/preprocessing_decision_pending.json: very small positive IQR numerical-zero policy; no change made pending response",
+  "pending_required_work": [
+    "Production multi-horizon/class branch orchestration and immutable load/predict artifacts",
+    "Complete development task expansion, early-fit to outer-refit dependency scheduling and persistent resource-aware recovery",
+    "Prediction writer over every ready row, metric aggregation, calibration boundaries and uniform evaluation-scale integration",
+    "One-standard-error development selection, final identity/round mapping, historical review and all report deliverables",
+    "Measured full-data model/storage capacity and verified archive placement beyond /data1 if needed",
+    "Execute and verify all 4299 development groups and final selected models; produce report6"
+  ]
+}

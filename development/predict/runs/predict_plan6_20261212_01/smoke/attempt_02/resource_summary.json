@@ -1,0 +1,1210 @@
+{
+  "tasks": 120,
+  "max_worker_rss_bytes": 2338557952,
+  "max_cuda_allocated_bytes": 194617856,
+  "max_cuda_reserved_bytes": 285212672,
+  "total_artifact_bytes": 11577710,
+  "scope": "two early dates; does not measure full-data training RAM or final artifact capacity",
+  "tasks_detail": [
+    {
+      "symbol": "IM",
+      "family": "residual_mlp",
+      "mode": "T0-I",
+      "seconds": 0.23043646104633808,
+      "worker_rss_bytes": 1963352064,
+      "cuda_peak_allocated_bytes": 70596096,
+      "cuda_peak_reserved_bytes": 73400320,
+      "artifact_bytes": 176754
+    },
+    {
+      "symbol": "IM",
+      "family": "residual_mlp",
+      "mode": "T3",
+      "seconds": 0.2197134168818593,
+      "worker_rss_bytes": 1963352064,
+      "cuda_peak_allocated_bytes": 71918080,
+      "cuda_peak_reserved_bytes": 73400320,
+      "artifact_bytes": 181477
+    },
+    {
+      "symbol": "IM",
+      "family": "residual_mlp",
+      "mode": "T2",
+      "seconds": 0.2248544180765748,
+      "worker_rss_bytes": 1963352064,
+      "cuda_peak_allocated_bytes": 72568320,
+      "cuda_peak_reserved_bytes": 73400320,
+      "artifact_bytes": 183354
+    },
+    {
+      "symbol": "IM",
+      "family": "residual_mlp",
+      "mode": "T4",
+      "seconds": 0.20379904098808765,
+      "worker_rss_bytes": 1963352064,
+      "cuda_peak_allocated_bytes": 71909888,
+      "cuda_peak_reserved_bytes": 73400320,
+      "artifact_bytes": 182402
+    },
+    {
+      "symbol": "IM",
+      "family": "residual_mlp",
+      "mode": "T1",
+      "seconds": 0.21817472577095032,
+      "worker_rss_bytes": 1963352064,
+      "cuda_peak_allocated_bytes": 71902208,
+      "cuda_peak_reserved_bytes": 73400320,
+      "artifact_bytes": 176663
+    },
+    {
+      "symbol": "IM",
+      "family": "residual_mlp",
+      "mode": "T0-J",
+      "seconds": 0.2007007086649537,
+      "worker_rss_bytes": 1963352064,
+      "cuda_peak_allocated_bytes": 70684160,
+      "cuda_peak_reserved_bytes": 73400320,
+      "artifact_bytes": 183365
+    },
+    {
+      "symbol": "IM",
+      "family": "gru",
+      "mode": "T0-I",
+      "seconds": 0.4429315645247698,
+      "worker_rss_bytes": 2241597440,
+      "cuda_peak_allocated_bytes": 134842368,
+      "cuda_peak_reserved_bytes": 232783872,
+      "artifact_bytes": 51802
+    },
+    {
+      "symbol": "IM",
+      "family": "gru",
+      "mode": "T3",
+      "seconds": 0.6152696711942554,
+      "worker_rss_bytes": 2243563520,
+      "cuda_peak_allocated_bytes": 134849024,
+      "cuda_peak_reserved_bytes": 232783872,
+      "artifact_bytes": 55935
+    },
+    {
+      "symbol": "IM",
+      "family": "gru",
+      "mode": "T2",
+      "seconds": 0.627463536337018,
+      "worker_rss_bytes": 2248765440,
+      "cuda_peak_allocated_bytes": 134855680,
+      "cuda_peak_reserved_bytes": 232783872,
+      "artifact_bytes": 57737
+    },
+    {
+      "symbol": "IM",
+      "family": "gru",
+      "mode": "T4",
+      "seconds": 0.5820300886407495,
+      "worker_rss_bytes": 2243575808,
+      "cuda_peak_allocated_bytes": 134844416,
+      "cuda_peak_reserved_bytes": 232783872,
+      "artifact_bytes": 57189
+    },
+    {
+      "symbol": "IM",
+      "family": "gru",
+      "mode": "T1",
+      "seconds": 0.580494879744947,
+      "worker_rss_bytes": 2243555328,
+      "cuda_peak_allocated_bytes": 134842368,
+      "cuda_peak_reserved_bytes": 232783872,
+      "artifact_bytes": 51697
+    },
+    {
+      "symbol": "IM",
+      "family": "gru",
+      "mode": "T0-J",
+      "seconds": 0.42297765612602234,
+      "worker_rss_bytes": 2243575808,
+      "cuda_peak_allocated_bytes": 134855680,
+      "cuda_peak_reserved_bytes": 232783872,
+      "artifact_bytes": 57774
+    },
+    {
+      "symbol": "IM",
+      "family": "xgboost",
+      "mode": "T0-I",
+      "seconds": 0.4740270273759961,
+      "worker_rss_bytes": 977534976,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 12634
+    },
+    {
+      "symbol": "IM",
+      "family": "xgboost",
+      "mode": "T3",
+      "seconds": 0.8735338840633631,
+      "worker_rss_bytes": 936681472,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 43101
+    },
+    {
+      "symbol": "IM",
+      "family": "xgboost",
+      "mode": "T4",
+      "seconds": 0.7442631330341101,
+      "worker_rss_bytes": 987787264,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 22131
+    },
+    {
+      "symbol": "IM",
+      "family": "xgboost",
+      "mode": "T1",
+      "seconds": 0.7556588770821691,
+      "worker_rss_bytes": 924041216,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 12645
+    },
+    {
+      "symbol": "IM",
+      "family": "lightgbm",
+      "mode": "T0-I",
+      "seconds": 0.6437819628044963,
+      "worker_rss_bytes": 697237504,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 8443
+    },
+    {
+      "symbol": "IM",
+      "family": "lightgbm",
+      "mode": "T3",
+      "seconds": 0.6902061114087701,
+      "worker_rss_bytes": 699424768,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 14270
+    },
+    {
+      "symbol": "IM",
+      "family": "lightgbm",
+      "mode": "T4",
+      "seconds": 0.7058135671541095,
+      "worker_rss_bytes": 702660608,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 13784
+    },
+    {
+      "symbol": "IM",
+      "family": "lightgbm",
+      "mode": "T1",
+      "seconds": 0.6854322906583548,
+      "worker_rss_bytes": 701792256,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 8444
+    },
+    {
+      "symbol": "IM",
+      "family": "transformer",
+      "mode": "T0-I",
+      "seconds": 0.5178709337487817,
+      "worker_rss_bytes": 2292903936,
+      "cuda_peak_allocated_bytes": 194604544,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 152215
+    },
+    {
+      "symbol": "IM",
+      "family": "transformer",
+      "mode": "T3",
+      "seconds": 0.7386827608570457,
+      "worker_rss_bytes": 2295140352,
+      "cuda_peak_allocated_bytes": 194611200,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 156364
+    },
+    {
+      "symbol": "IM",
+      "family": "transformer",
+      "mode": "T2",
+      "seconds": 0.784813279286027,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 194617856,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 158174
+    },
+    {
+      "symbol": "IM",
+      "family": "transformer",
+      "mode": "T4",
+      "seconds": 0.7101932689547539,
+      "worker_rss_bytes": 2295861248,
+      "cuda_peak_allocated_bytes": 194607104,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 157593
+    },
+    {
+      "symbol": "IM",
+      "family": "transformer",
+      "mode": "T1",
+      "seconds": 0.700110275298357,
+      "worker_rss_bytes": 2294923264,
+      "cuda_peak_allocated_bytes": 194605056,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 152115
+    },
+    {
+      "symbol": "IM",
+      "family": "transformer",
+      "mode": "T0-J",
+      "seconds": 0.5070338603109121,
+      "worker_rss_bytes": 2295861248,
+      "cuda_peak_allocated_bytes": 194614784,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 158190
+    },
+    {
+      "symbol": "IM",
+      "family": "lstm",
+      "mode": "T0-I",
+      "seconds": 0.4199060956016183,
+      "worker_rss_bytes": 2248765440,
+      "cuda_peak_allocated_bytes": 139250176,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 57692
+    },
+    {
+      "symbol": "IM",
+      "family": "lstm",
+      "mode": "T3",
+      "seconds": 0.6157397218048573,
+      "worker_rss_bytes": 2248765440,
+      "cuda_peak_allocated_bytes": 139256832,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 61821
+    },
+    {
+      "symbol": "IM",
+      "family": "lstm",
+      "mode": "T2",
+      "seconds": 0.6328434590250254,
+      "worker_rss_bytes": 2251755520,
+      "cuda_peak_allocated_bytes": 139263488,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 63647
+    },
+    {
+      "symbol": "IM",
+      "family": "lstm",
+      "mode": "T4",
+      "seconds": 0.5797867784276605,
+      "worker_rss_bytes": 2248765440,
+      "cuda_peak_allocated_bytes": 139252224,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 63059
+    },
+    {
+      "symbol": "IM",
+      "family": "lstm",
+      "mode": "T1",
+      "seconds": 0.5667757233604789,
+      "worker_rss_bytes": 2248765440,
+      "cuda_peak_allocated_bytes": 139250176,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 57590
+    },
+    {
+      "symbol": "IM",
+      "family": "lstm",
+      "mode": "T0-J",
+      "seconds": 0.4200499253347516,
+      "worker_rss_bytes": 2248765440,
+      "cuda_peak_allocated_bytes": 139263488,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 63673
+    },
+    {
+      "symbol": "IM",
+      "family": "mlp",
+      "mode": "T0-I",
+      "seconds": 1.5935615273192525,
+      "worker_rss_bytes": 1479462912,
+      "cuda_peak_allocated_bytes": 69299712,
+      "cuda_peak_reserved_bytes": 71303168,
+      "artifact_bytes": 47265
+    },
+    {
+      "symbol": "IM",
+      "family": "mlp",
+      "mode": "T3",
+      "seconds": 0.32918484043329954,
+      "worker_rss_bytes": 1866985472,
+      "cuda_peak_allocated_bytes": 69452800,
+      "cuda_peak_reserved_bytes": 71303168,
+      "artifact_bytes": 51366
+    },
+    {
+      "symbol": "IM",
+      "family": "mlp",
+      "mode": "T2",
+      "seconds": 0.2050047405064106,
+      "worker_rss_bytes": 1911017472,
+      "cuda_peak_allocated_bytes": 69576704,
+      "cuda_peak_reserved_bytes": 71303168,
+      "artifact_bytes": 53213
+    },
+    {
+      "symbol": "IM",
+      "family": "mlp",
+      "mode": "T4",
+      "seconds": 0.20737635251134634,
+      "worker_rss_bytes": 1908944896,
+      "cuda_peak_allocated_bytes": 69435904,
+      "cuda_peak_reserved_bytes": 71303168,
+      "artifact_bytes": 52621
+    },
+    {
+      "symbol": "IM",
+      "family": "mlp",
+      "mode": "T1",
+      "seconds": 0.19456079602241516,
+      "worker_rss_bytes": 1479733248,
+      "cuda_peak_allocated_bytes": 69422080,
+      "cuda_peak_reserved_bytes": 71303168,
+      "artifact_bytes": 47176
+    },
+    {
+      "symbol": "IM",
+      "family": "mlp",
+      "mode": "T0-J",
+      "seconds": 0.18201259151101112,
+      "worker_rss_bytes": 1908944896,
+      "cuda_peak_allocated_bytes": 69385728,
+      "cuda_peak_reserved_bytes": 71303168,
+      "artifact_bytes": 53215
+    },
+    {
+      "symbol": "IM",
+      "family": "random_forest",
+      "mode": "T0-I",
+      "seconds": 0.18105430249124765,
+      "worker_rss_bytes": 944885760,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 6414
+    },
+    {
+      "symbol": "IM",
+      "family": "random_forest",
+      "mode": "T3",
+      "seconds": 0.25696381088346243,
+      "worker_rss_bytes": 1008713728,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 10806
+    },
+    {
+      "symbol": "IM",
+      "family": "random_forest",
+      "mode": "T4",
+      "seconds": 0.13149684201925993,
+      "worker_rss_bytes": 1007382528,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 12202
+    },
+    {
+      "symbol": "IM",
+      "family": "random_forest",
+      "mode": "T1",
+      "seconds": 0.15029997937381268,
+      "worker_rss_bytes": 944885760,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 6465
+    },
+    {
+      "symbol": "IM",
+      "family": "random_forest",
+      "mode": "T0-J",
+      "seconds": 0.1413713051006198,
+      "worker_rss_bytes": 944885760,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 7741
+    },
+    {
+      "symbol": "IM",
+      "family": "catboost",
+      "mode": "T0-I",
+      "seconds": 0.29131697583943605,
+      "worker_rss_bytes": 778760192,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 54640
+    },
+    {
+      "symbol": "IM",
+      "family": "catboost",
+      "mode": "T3",
+      "seconds": 0.5633525922894478,
+      "worker_rss_bytes": 809574400,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 313054
+    },
+    {
+      "symbol": "IM",
+      "family": "catboost",
+      "mode": "T2",
+      "seconds": 0.3173093944787979,
+      "worker_rss_bytes": 881405952,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 500993
+    },
+    {
+      "symbol": "IM",
+      "family": "catboost",
+      "mode": "T4",
+      "seconds": 0.49680381547659636,
+      "worker_rss_bytes": 801636352,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 247573
+    },
+    {
+      "symbol": "IM",
+      "family": "catboost",
+      "mode": "T1",
+      "seconds": 0.32102545630186796,
+      "worker_rss_bytes": 787038208,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 83272
+    },
+    {
+      "symbol": "IM",
+      "family": "catboost",
+      "mode": "T0-J",
+      "seconds": 0.2360040321946144,
+      "worker_rss_bytes": 866967552,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 262983
+    },
+    {
+      "symbol": "IM",
+      "family": "extra_trees",
+      "mode": "T0-I",
+      "seconds": 0.18173095118254423,
+      "worker_rss_bytes": 991961088,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 6016
+    },
+    {
+      "symbol": "IM",
+      "family": "extra_trees",
+      "mode": "T3",
+      "seconds": 0.24617355689406395,
+      "worker_rss_bytes": 1008566272,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 16109
+    },
+    {
+      "symbol": "IM",
+      "family": "extra_trees",
+      "mode": "T4",
+      "seconds": 0.18801529426127672,
+      "worker_rss_bytes": 941240320,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 20348
+    },
+    {
+      "symbol": "IM",
+      "family": "extra_trees",
+      "mode": "T1",
+      "seconds": 0.14389129728078842,
+      "worker_rss_bytes": 1005998080,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 9130
+    },
+    {
+      "symbol": "IM",
+      "family": "extra_trees",
+      "mode": "T0-J",
+      "seconds": 0.18218220118433237,
+      "worker_rss_bytes": 1003630592,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 6555
+    },
+    {
+      "symbol": "IM",
+      "family": "tcn",
+      "mode": "T0-I",
+      "seconds": 0.75616470631212,
+      "worker_rss_bytes": 2194984960,
+      "cuda_peak_allocated_bytes": 151669760,
+      "cuda_peak_reserved_bytes": 186646528,
+      "artifact_bytes": 175139
+    },
+    {
+      "symbol": "IM",
+      "family": "tcn",
+      "mode": "T3",
+      "seconds": 0.7479477655142546,
+      "worker_rss_bytes": 2197254144,
+      "cuda_peak_allocated_bytes": 151676416,
+      "cuda_peak_reserved_bytes": 186646528,
+      "artifact_bytes": 179297
+    },
+    {
+      "symbol": "IM",
+      "family": "tcn",
+      "mode": "T2",
+      "seconds": 0.7686530826613307,
+      "worker_rss_bytes": 2201595904,
+      "cuda_peak_allocated_bytes": 151683072,
+      "cuda_peak_reserved_bytes": 186646528,
+      "artifact_bytes": 181093
+    },
+    {
+      "symbol": "IM",
+      "family": "tcn",
+      "mode": "T4",
+      "seconds": 0.8503975756466389,
+      "worker_rss_bytes": 2197254144,
+      "cuda_peak_allocated_bytes": 151672320,
+      "cuda_peak_reserved_bytes": 186646528,
+      "artifact_bytes": 180489
+    },
+    {
+      "symbol": "IM",
+      "family": "tcn",
+      "mode": "T1",
+      "seconds": 0.6970681948587298,
+      "worker_rss_bytes": 2197254144,
+      "cuda_peak_allocated_bytes": 151670272,
+      "cuda_peak_reserved_bytes": 186646528,
+      "artifact_bytes": 175034
+    },
+    {
+      "symbol": "IM",
+      "family": "tcn",
+      "mode": "T0-J",
+      "seconds": 0.4886900121346116,
+      "worker_rss_bytes": 2197254144,
+      "cuda_peak_allocated_bytes": 151680000,
+      "cuda_peak_reserved_bytes": 186646528,
+      "artifact_bytes": 181124
+    },
+    {
+      "symbol": "ETF",
+      "family": "residual_mlp",
+      "mode": "T0-I",
+      "seconds": 0.20899901259690523,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 71534592,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 191463
+    },
+    {
+      "symbol": "ETF",
+      "family": "residual_mlp",
+      "mode": "T3",
+      "seconds": 0.2394279045984149,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 73554944,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 195864
+    },
+    {
+      "symbol": "ETF",
+      "family": "residual_mlp",
+      "mode": "T2",
+      "seconds": 0.2587672723457217,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 73584128,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 197216
+    },
+    {
+      "symbol": "ETF",
+      "family": "residual_mlp",
+      "mode": "T4",
+      "seconds": 0.23582313302904367,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 73544192,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 196639
+    },
+    {
+      "symbol": "ETF",
+      "family": "residual_mlp",
+      "mode": "T1",
+      "seconds": 0.22896443028002977,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 73533952,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 191595
+    },
+    {
+      "symbol": "ETF",
+      "family": "residual_mlp",
+      "mode": "T0-J",
+      "seconds": 0.2098808428272605,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 71566336,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 197754
+    },
+    {
+      "symbol": "ETF",
+      "family": "gru",
+      "mode": "T0-I",
+      "seconds": 0.3251961776986718,
+      "worker_rss_bytes": 2338418688,
+      "cuda_peak_allocated_bytes": 98747392,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 69586
+    },
+    {
+      "symbol": "ETF",
+      "family": "gru",
+      "mode": "T3",
+      "seconds": 0.4430501349270344,
+      "worker_rss_bytes": 2338418688,
+      "cuda_peak_allocated_bytes": 98754048,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 72393
+    },
+    {
+      "symbol": "ETF",
+      "family": "gru",
+      "mode": "T2",
+      "seconds": 0.5496738068759441,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 98760704,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 75230
+    },
+    {
+      "symbol": "ETF",
+      "family": "gru",
+      "mode": "T4",
+      "seconds": 0.4206962548196316,
+      "worker_rss_bytes": 2338418688,
+      "cuda_peak_allocated_bytes": 98749440,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 75017
+    },
+    {
+      "symbol": "ETF",
+      "family": "gru",
+      "mode": "T1",
+      "seconds": 0.4081007605418563,
+      "worker_rss_bytes": 2338418688,
+      "cuda_peak_allocated_bytes": 98747392,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 69740
+    },
+    {
+      "symbol": "ETF",
+      "family": "gru",
+      "mode": "T0-J",
+      "seconds": 0.3197557954117656,
+      "worker_rss_bytes": 2338418688,
+      "cuda_peak_allocated_bytes": 98760704,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 75410
+    },
+    {
+      "symbol": "ETF",
+      "family": "xgboost",
+      "mode": "T0-I",
+      "seconds": 0.13370272237807512,
+      "worker_rss_bytes": 1166696448,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 13430
+    },
+    {
+      "symbol": "ETF",
+      "family": "xgboost",
+      "mode": "T3",
+      "seconds": 0.27103805635124445,
+      "worker_rss_bytes": 1169494016,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 36943
+    },
+    {
+      "symbol": "ETF",
+      "family": "xgboost",
+      "mode": "T4",
+      "seconds": 0.27554631885141134,
+      "worker_rss_bytes": 989011968,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 45194
+    },
+    {
+      "symbol": "ETF",
+      "family": "xgboost",
+      "mode": "T1",
+      "seconds": 0.15923716314136982,
+      "worker_rss_bytes": 1055436800,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 14413
+    },
+    {
+      "symbol": "ETF",
+      "family": "lightgbm",
+      "mode": "T0-I",
+      "seconds": 0.12061686720699072,
+      "worker_rss_bytes": 945655808,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 9355
+    },
+    {
+      "symbol": "ETF",
+      "family": "lightgbm",
+      "mode": "T3",
+      "seconds": 0.14851152803748846,
+      "worker_rss_bytes": 1008713728,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 26788
+    },
+    {
+      "symbol": "ETF",
+      "family": "lightgbm",
+      "mode": "T4",
+      "seconds": 0.19029518496245146,
+      "worker_rss_bytes": 952475648,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 16688
+    },
+    {
+      "symbol": "ETF",
+      "family": "lightgbm",
+      "mode": "T1",
+      "seconds": 0.12746990006417036,
+      "worker_rss_bytes": 1011531776,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 13300
+    },
+    {
+      "symbol": "ETF",
+      "family": "transformer",
+      "mode": "T0-I",
+      "seconds": 0.37989784963428974,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 112442368,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 165902
+    },
+    {
+      "symbol": "ETF",
+      "family": "transformer",
+      "mode": "T3",
+      "seconds": 0.5829604901373386,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 112449024,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 168471
+    },
+    {
+      "symbol": "ETF",
+      "family": "transformer",
+      "mode": "T2",
+      "seconds": 0.7825810993090272,
+      "worker_rss_bytes": 2338557952,
+      "cuda_peak_allocated_bytes": 112455680,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 171569
+    },
+    {
+      "symbol": "ETF",
+      "family": "transformer",
+      "mode": "T4",
+      "seconds": 0.5578763298690319,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 112444416,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 170763
+    },
+    {
+      "symbol": "ETF",
+      "family": "transformer",
+      "mode": "T1",
+      "seconds": 0.5375956920906901,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 112442368,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 166062
+    },
+    {
+      "symbol": "ETF",
+      "family": "transformer",
+      "mode": "T0-J",
+      "seconds": 0.3873743424192071,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 112455680,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 171740
+    },
+    {
+      "symbol": "ETF",
+      "family": "lstm",
+      "mode": "T0-I",
+      "seconds": 0.3198505649343133,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 99716096,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 77528
+    },
+    {
+      "symbol": "ETF",
+      "family": "lstm",
+      "mode": "T3",
+      "seconds": 0.44385932572185993,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 99722752,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 79706
+    },
+    {
+      "symbol": "ETF",
+      "family": "lstm",
+      "mode": "T2",
+      "seconds": 0.550746058113873,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 99729408,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 83157
+    },
+    {
+      "symbol": "ETF",
+      "family": "lstm",
+      "mode": "T4",
+      "seconds": 0.42028675600886345,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 99718144,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 82192
+    },
+    {
+      "symbol": "ETF",
+      "family": "lstm",
+      "mode": "T1",
+      "seconds": 0.41102942172437906,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 99716096,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 77675
+    },
+    {
+      "symbol": "ETF",
+      "family": "lstm",
+      "mode": "T0-J",
+      "seconds": 0.3190953442826867,
+      "worker_rss_bytes": 2338553856,
+      "cuda_peak_allocated_bytes": 99729408,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 83383
+    },
+    {
+      "symbol": "ETF",
+      "family": "mlp",
+      "mode": "T0-I",
+      "seconds": 0.20195292867720127,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 69459456,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 62032
+    },
+    {
+      "symbol": "ETF",
+      "family": "mlp",
+      "mode": "T3",
+      "seconds": 0.2242040392011404,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 69798912,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 64797
+    },
+    {
+      "symbol": "ETF",
+      "family": "mlp",
+      "mode": "T2",
+      "seconds": 0.23506411351263523,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 69650432,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 67710
+    },
+    {
+      "symbol": "ETF",
+      "family": "mlp",
+      "mode": "T4",
+      "seconds": 0.21647667419165373,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 69781504,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 66205
+    },
+    {
+      "symbol": "ETF",
+      "family": "mlp",
+      "mode": "T1",
+      "seconds": 0.21324694529175758,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 69767168,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 62183
+    },
+    {
+      "symbol": "ETF",
+      "family": "mlp",
+      "mode": "T0-J",
+      "seconds": 0.1994299190118909,
+      "worker_rss_bytes": 2297733120,
+      "cuda_peak_allocated_bytes": 69525504,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 67914
+    },
+    {
+      "symbol": "ETF",
+      "family": "random_forest",
+      "mode": "T0-I",
+      "seconds": 0.16404680442065,
+      "worker_rss_bytes": 989011968,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 7230
+    },
+    {
+      "symbol": "ETF",
+      "family": "random_forest",
+      "mode": "T3",
+      "seconds": 0.30375212989747524,
+      "worker_rss_bytes": 1173524480,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 19339
+    },
+    {
+      "symbol": "ETF",
+      "family": "random_forest",
+      "mode": "T4",
+      "seconds": 0.18876380380243063,
+      "worker_rss_bytes": 989011968,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 14358
+    },
+    {
+      "symbol": "ETF",
+      "family": "random_forest",
+      "mode": "T1",
+      "seconds": 0.18902994506061077,
+      "worker_rss_bytes": 1056813056,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 11266
+    },
+    {
+      "symbol": "ETF",
+      "family": "random_forest",
+      "mode": "T0-J",
+      "seconds": 0.15831650234758854,
+      "worker_rss_bytes": 1196793856,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 8513
+    },
+    {
+      "symbol": "ETF",
+      "family": "catboost",
+      "mode": "T0-I",
+      "seconds": 0.1873167436569929,
+      "worker_rss_bytes": 944885760,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 30341
+    },
+    {
+      "symbol": "ETF",
+      "family": "catboost",
+      "mode": "T3",
+      "seconds": 0.43175686057657003,
+      "worker_rss_bytes": 1054507008,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 146431
+    },
+    {
+      "symbol": "ETF",
+      "family": "catboost",
+      "mode": "T2",
+      "seconds": 0.40332546830177307,
+      "worker_rss_bytes": 1196793856,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 411480
+    },
+    {
+      "symbol": "ETF",
+      "family": "catboost",
+      "mode": "T4",
+      "seconds": 0.46695889346301556,
+      "worker_rss_bytes": 989011968,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 66517
+    },
+    {
+      "symbol": "ETF",
+      "family": "catboost",
+      "mode": "T1",
+      "seconds": 0.22012092638760805,
+      "worker_rss_bytes": 1013465088,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 52509
+    },
+    {
+      "symbol": "ETF",
+      "family": "catboost",
+      "mode": "T0-J",
+      "seconds": 0.2920250538736582,
+      "worker_rss_bytes": 1157255168,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 106142
+    },
+    {
+      "symbol": "ETF",
+      "family": "extra_trees",
+      "mode": "T0-I",
+      "seconds": 0.16244432423263788,
+      "worker_rss_bytes": 1196793856,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 9167
+    },
+    {
+      "symbol": "ETF",
+      "family": "extra_trees",
+      "mode": "T3",
+      "seconds": 0.2958846567198634,
+      "worker_rss_bytes": 1196793856,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 23684
+    },
+    {
+      "symbol": "ETF",
+      "family": "extra_trees",
+      "mode": "T4",
+      "seconds": 0.1619324330240488,
+      "worker_rss_bytes": 1055911936,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 20061
+    },
+    {
+      "symbol": "ETF",
+      "family": "extra_trees",
+      "mode": "T1",
+      "seconds": 0.17062786780297756,
+      "worker_rss_bytes": 1055875072,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 14916
+    },
+    {
+      "symbol": "ETF",
+      "family": "extra_trees",
+      "mode": "T0-J",
+      "seconds": 0.16285458393394947,
+      "worker_rss_bytes": 1169494016,
+      "cuda_peak_allocated_bytes": 0,
+      "cuda_peak_reserved_bytes": 0,
+      "artifact_bytes": 15414
+    },
+    {
+      "symbol": "ETF",
+      "family": "tcn",
+      "mode": "T0-I",
+      "seconds": 0.3889246741309762,
+      "worker_rss_bytes": 2318684160,
+      "cuda_peak_allocated_bytes": 99680768,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 188821
+    },
+    {
+      "symbol": "ETF",
+      "family": "tcn",
+      "mode": "T3",
+      "seconds": 0.5596619797870517,
+      "worker_rss_bytes": 2318684160,
+      "cuda_peak_allocated_bytes": 99686912,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 191370
+    },
+    {
+      "symbol": "ETF",
+      "family": "tcn",
+      "mode": "T2",
+      "seconds": 0.7595084793865681,
+      "worker_rss_bytes": 2338418688,
+      "cuda_peak_allocated_bytes": 99693568,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 194479
+    },
+    {
+      "symbol": "ETF",
+      "family": "tcn",
+      "mode": "T4",
+      "seconds": 0.5370445819571614,
+      "worker_rss_bytes": 2318684160,
+      "cuda_peak_allocated_bytes": 99682816,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 193954
+    },
+    {
+      "symbol": "ETF",
+      "family": "tcn",
+      "mode": "T1",
+      "seconds": 0.5355998910963535,
+      "worker_rss_bytes": 2318684160,
+      "cuda_peak_allocated_bytes": 99680768,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 188975
+    },
+    {
+      "symbol": "ETF",
+      "family": "tcn",
+      "mode": "T0-J",
+      "seconds": 0.37816374842077494,
+      "worker_rss_bytes": 2318684160,
+      "cuda_peak_allocated_bytes": 99693568,
+      "cuda_peak_reserved_bytes": 285212672,
+      "artifact_bytes": 194669
+    }
+  ]
+}

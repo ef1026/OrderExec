@@ -1,0 +1,145 @@
+development/execution/runs/execution_plan9_20261213_02/scheduling/dispatch96.py: OK
+pinned source and formal contract verified 405306926f2aa3059b0f7285dde45ac7f26959149755b2a5529e7aaed1afb8a7
+phase execution_fit reserved GiB 17.68
+preparing OOF IM F7 66
+handover OOF_IM_F7 verified 66 remaining 0
+OOF accepted IM F7 66 staged True
+preparing OOF ETF F7 66
+training ready IM D1 ['F7']
+handover OOF_ETF_F7 verified 66 remaining 0
+OOF accepted ETF F7 66 staged True
+preparing OOF IM F6 60
+handover OOF_IM_F6 verified 60 remaining 0
+OOF accepted IM F6 60 staged True
+preparing OOF ETF F6 60
+handover OOF_ETF_F6 verified 60 remaining 0
+OOF accepted ETF F6 60 staged True
+preparing OOF IM F5 57
+handover OOF_IM_F5 verified 16 remaining 41
+fit queue fit_D1 IM reused 780 pending 0
+fit queue fit_D1 IM reused 39 pending 0
+fitted IM D1 819
+training ready ETF D1 ['F7']
+fit queue fit_D1 ETF reused 800 pending 0
+fit queue fit_D1 ETF reused 40 pending 0
+fitted ETF D1 840
+training ready IM D2 ['F6', 'F7']
+fit queue fit_D2 IM reused 0 pending 780
+admission fit_D2 48 48 160.0
+admission fit_D2 64 64 196.0
+admission fit_D2 80 80 210.7
+admission fit_D2 96 96 226.2
+fit queue fit_D2 IM reused 0 pending 39
+admission fit_D2 39 39 155.5
+OOF accepted IM F5 57 staged True
+preparing OOF ETF F5 57
+handover OOF_ETF_F5 verified 57 remaining 0
+OOF accepted ETF F5 57 staged True
+preparing OOF IM F4 61
+handover OOF_IM_F4 verified 61 remaining 0
+OOF accepted IM F4 61 staged True
+preparing OOF ETF F4 61
+handover OOF_ETF_F4 verified 61 remaining 0
+OOF accepted ETF F4 61 staged True
+preparing OOF IM F3 64
+handover OOF_IM_F3 verified 0 remaining 64
+fitted IM D2 819
+training ready ETF D2 ['F6', 'F7']
+fit queue fit_D2 ETF reused 0 pending 800
+admission fit_D2 48 48 152.2
+admission fit_D2 64 64 206.2
+admission fit_D2 80 80 224.3
+admission fit_D2 96 96 226.5
+OOF accepted IM F3 64 staged True
+preparing OOF ETF F3 64
+handover OOF_ETF_F3 verified 64 remaining 0
+OOF accepted ETF F3 64 staged True
+preparing OOF IM F2 59
+handover OOF_IM_F2 verified 0 remaining 0
+OOF accepted IM F2 59 staged True
+preparing OOF ETF F2 59
+handover OOF_ETF_F2 verified 0 remaining 0
+OOF accepted ETF F2 59 staged True
+preparing OOF IM F1 58
+handover OOF_IM_F1 verified 0 remaining 0
+OOF accepted IM F1 58 staged True
+preparing OOF ETF F1 58
+handover OOF_ETF_F1 verified 0 remaining 0
+OOF accepted ETF F1 58 staged True
+fit queue fit_D2 ETF reused 0 pending 40
+admission fit_D2 40 40 24.4
+fitted ETF D2 840
+training ready IM D6 ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7']
+fit queue fit_D6 IM reused 0 pending 780
+admission fit_D6 48 48 24.5
+admission fit_D6 64 64 119.0
+admission fit_D6 80 80 152.4
+admission fit_D6 96 96 185.6
+fit queue fit_D6 IM reused 0 pending 39
+admission fit_D6 39 39 24.5
+fitted IM D6 819
+training ready ETF D6 ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7']
+fit queue fit_D6 ETF reused 0 pending 800
+admission fit_D6 48 48 24.7
+admission fit_D6 64 64 157.9
+admission fit_D6 80 80 203.3
+admission fit_D6 96 96 248.9
+fit queue fit_D6 ETF reused 0 pending 40
+admission fit_D6 40 40 24.7
+fitted ETF D6 840
+training ready IM D3 ['F5', 'F6', 'F7']
+fit queue fit_D3 IM reused 0 pending 780
+admission fit_D3 48 48 24.4
+admission fit_D3 64 64 77.0
+admission fit_D3 80 80 95.6
+admission fit_D3 96 96 114.1
+fit queue fit_D3 IM reused 0 pending 39
+admission fit_D3 39 39 24.4
+fitted IM D3 819
+training ready ETF D3 ['F5', 'F6', 'F7']
+fit queue fit_D3 ETF reused 0 pending 800
+admission fit_D3 48 48 24.5
+admission fit_D3 64 64 93.5
+admission fit_D3 80 80 116.9
+admission fit_D3 96 96 140.5
+fit queue fit_D3 ETF reused 0 pending 40
+admission fit_D3 40 40 24.5
+fitted ETF D3 840
+training ready IM D4 ['F4', 'F5', 'F6', 'F7']
+fit queue fit_D4 IM reused 0 pending 780
+admission fit_D4 48 48 24.5
+admission fit_D4 64 64 87.8
+admission fit_D4 80 80 110.5
+admission fit_D4 96 96 132.7
+fit queue fit_D4 IM reused 0 pending 39
+admission fit_D4 39 39 24.5
+fitted IM D4 819
+training ready ETF D4 ['F4', 'F5', 'F6', 'F7']
+fit queue fit_D4 ETF reused 0 pending 800
+admission fit_D4 48 48 24.5
+admission fit_D4 64 64 109.9
+admission fit_D4 80 80 139.2
+admission fit_D4 96 96 168.6
+fit queue fit_D4 ETF reused 0 pending 40
+admission fit_D4 40 40 24.6
+fitted ETF D4 840
+training ready IM D5 ['F3', 'F4', 'F5', 'F6', 'F7']
+fit queue fit_D5 IM reused 0 pending 780
+admission fit_D5 48 48 24.5
+admission fit_D5 64 64 99.4
+admission fit_D5 80 80 126.1
+admission fit_D5 96 96 152.2
+fit queue fit_D5 IM reused 0 pending 39
+admission fit_D5 39 39 24.5
+fitted IM D5 819
+training ready ETF D5 ['F3', 'F4', 'F5', 'F6', 'F7']
+fit queue fit_D5 ETF reused 0 pending 800
+admission fit_D5 48 48 24.6
+admission fit_D5 64 64 127.0
+admission fit_D5 80 80 162.1
+admission fit_D5 96 96 197.1
+fit queue fit_D5 ETF reused 0 pending 40
+admission fit_D5 40 40 24.6
+fitted ETF D5 840
+phase execution_validation reserved GiB 11.03
+phase historical_test reserved GiB 8.37

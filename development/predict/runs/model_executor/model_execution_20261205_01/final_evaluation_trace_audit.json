@@ -1,0 +1,5978 @@
+[
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "twap",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "twap",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "off",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "off",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "oracle_feature_ready",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "oracle_feature_ready",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "twap",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "twap",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "off",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "off",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "oracle_feature_ready",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "IM",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "oracle_feature_ready",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "twap",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "twap",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "off",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "off",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "oracle_feature_ready",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "queue",
+    "day": "2026-01-05",
+    "strategy": "oracle_feature_ready",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E1_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E2_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E3_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E4_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E5_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "ridge_E6_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E1_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E2_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E3_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E4_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E5_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.0_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.2_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.4_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.6_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s0",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s0",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s1",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s1",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s2",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "mlp_E6_l0.8_s2",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "twap",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "twap",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "off",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "off",
+    "side": "SELL",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "oracle_feature_ready",
+    "side": "BUY",
+    "passed": true
+  },
+  {
+    "symbol": "ETF",
+    "split": "final_evaluation",
+    "fill": "cross",
+    "day": "2026-01-05",
+    "strategy": "oracle_feature_ready",
+    "side": "SELL",
+    "passed": true
+  }
+]

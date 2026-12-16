@@ -1,0 +1,53 @@
+{
+  "record": {
+    "protocol": "plan6_evaluated_weights_v1",
+    "task_id": "f63aa3111a63ed56a488742a",
+    "task": {
+      "symbol": "IM",
+      "family": "mlp",
+      "pack": "P2",
+      "mode": "T2",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false,
+      "task_id": "f63aa3111a63ed56a488742a",
+      "owner_queue": "C",
+      "queues": [
+        "C"
+      ],
+      "input_dim": 84
+    },
+    "created_ns": 1797059211200966894,
+    "strict_validation_passed": true,
+    "policy_sha256": "0ed00c012e396b4db8ab517263f588c43ce1d07851636c4c1c1f2d5ae07e3541",
+    "task_receipt_sha256": "02686fc2d27a9cea821f1e40e30c7f6aaa924b1aa645ef087732fd56d2382fd9",
+    "members": {
+      "models/f63aa3111a63ed56a488742a/inner_fit/joint": {
+        "manifest_sha256": "405f609dd423104c01de9e9fe9b2ac13810eddefa9b956480ef09fe9fbba4dad",
+        "attempt": "attempt_0001",
+        "removed": {
+          "model.pt": {
+            "bytes": 33533,
+            "sha256": "04c5b9562f2a0e70072e67de5728fa52bddb2edb9b871f185058c247c756efbe"
+          }
+        }
+      },
+      "models/f63aa3111a63ed56a488742a/outer_refit/joint": {
+        "manifest_sha256": "898bb3eb78a5d18a55f9f182bc64c01940fd1f90c56074c9ba9383df75739389",
+        "attempt": "attempt_0001",
+        "removed": {
+          "model.pt": {
+            "bytes": 33533,
+            "sha256": "a4c9337f48e072adfb0d8d34450f635d712235fd00c6f873202f7504a70a275f"
+          }
+        }
+      }
+    },
+    "scientific_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+    "reproduction": "Use frozen source, task identity, per-member preprocessing/selection/history, environment and data manifests; retrain into a new run and compare saved reload probes and daily statistics. A seed alone does not guarantee cross-device bitwise identity."
+  },
+  "record_sha256": "d35fa459e66a7f00cf81b143240e5d5e20d0735207652c0fecd598ae2ccc4f3e"
+}

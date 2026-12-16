@@ -1,0 +1,103 @@
+{
+  "sample_time_ns": 1797016984071301911,
+  "workers": {
+    "engineering_observer_self": {
+      "pid": 2127858,
+      "start_ticks": 444254842,
+      "cpu_user_ticks": 215,
+      "cpu_system_ticks": 2,
+      "clock_ticks_per_second": 100,
+      "rss_bytes": 33026048,
+      "threads": 64,
+      "read_bytes": 0,
+      "write_bytes": 8192,
+      "read_chars": 3868136,
+      "write_chars": 4943
+    }
+  },
+  "worker_rss_sum_bytes": 33026048,
+  "host_load_average": [
+    20.72607421875,
+    21.90966796875,
+    22.55712890625
+  ],
+  "host_logical_cpus": 256,
+  "gpu_values_describe_shared_devices_not_only_our_workers": true,
+  "gpus": [
+    {
+      "index": 0,
+      "uuid": "GPU-8b0a2b55-56d6-bbef-99c6-38dc77458fc9",
+      "name": "NVIDIA GPU",
+      "used_bytes": 56661901312,
+      "total_bytes": 76981207040,
+      "compute_utilization_percent": 16,
+      "memory_utilization_percent": 3
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-e11dff07-2f28-5e83-ec16-2ac5ecafc4cb",
+      "name": "NVIDIA GPU",
+      "used_bytes": 67981279232,
+      "total_bytes": 76981207040,
+      "compute_utilization_percent": 100,
+      "memory_utilization_percent": 7
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-6e894427-e2c5-c4cf-2f51-43dde1a51885",
+      "name": "NVIDIA GPU",
+      "used_bytes": 9091153920,
+      "total_bytes": 76981207040,
+      "compute_utilization_percent": 0,
+      "memory_utilization_percent": 0
+    },
+    {
+      "index": 3,
+      "uuid": "GPU-20bcc614-5fa3-e59c-e958-7fc2d690a096",
+      "name": "NVIDIA GPU",
+      "used_bytes": 9067036672,
+      "total_bytes": 76981207040,
+      "compute_utilization_percent": 0,
+      "memory_utilization_percent": 0
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-919f97bf-9254-4b81-300a-7263479b5157",
+      "name": "NVIDIA GPU",
+      "used_bytes": 67983376384,
+      "total_bytes": 76981207040,
+      "compute_utilization_percent": 100,
+      "memory_utilization_percent": 7
+    },
+    {
+      "index": 5,
+      "uuid": "GPU-82d9aa0b-49f7-c5ac-33c0-322b7fb8e2f6",
+      "name": "NVIDIA GPU",
+      "used_bytes": 67985473536,
+      "total_bytes": 76981207040,
+      "compute_utilization_percent": 100,
+      "memory_utilization_percent": 7
+    },
+    {
+      "index": 6,
+      "uuid": "GPU-6029b115-a860-4663-e01c-a3d3a06ebf7f",
+      "name": "NVIDIA GPU",
+      "used_bytes": 136314880,
+      "total_bytes": 76981207040,
+      "compute_utilization_percent": 0,
+      "memory_utilization_percent": 0
+    },
+    {
+      "index": 7,
+      "uuid": "GPU-72f3adf2-9ef9-660f-25ea-78474f5a0809",
+      "name": "NVIDIA GPU",
+      "used_bytes": 68116545536,
+      "total_bytes": 76981207040,
+      "compute_utilization_percent": 100,
+      "memory_utilization_percent": 7
+    }
+  ],
+  "passed": true,
+  "formal_worker_measurement": false,
+  "code_manifest_sha256": "1e3ba41dcdc123f7e13ebce56992896554b787fe7aa9d99a13e621b517919b3f"
+}

@@ -1,0 +1,13 @@
+{
+  "family": "extra_trees",
+  "mode": "T4",
+  "present_classes": null,
+  "output_units": "ticks",
+  "prediction_dtype": "float64",
+  "horizon_index": 3,
+  "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 86
+  }
+}

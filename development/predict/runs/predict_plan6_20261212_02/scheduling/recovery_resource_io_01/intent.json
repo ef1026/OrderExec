@@ -1,0 +1,10 @@
+{
+  "completed_groups_before": 28,
+  "committed_manifests_captured": 3983,
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "old_scheduler_log_sha256": "d02b649a395117720b019b837b836aa7e649678ee2854f7923e1a4629c412c08",
+  "old_continuation_log_sha256": "9727db4ac27e3c75c5ebde0f62291ab55c2b9e53ba10b97d886a991c81648572",
+  "proof_sha256": "ce90ece79580c012da1438798507b78df29791a1dcac94647601f63dc8dd6968",
+  "scientific_settings_changed": false,
+  "resource_budgets_changed": false
+}

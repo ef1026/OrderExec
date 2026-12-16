@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "ETF",
+      "family": "mlp",
+      "pack": "P2",
+      "mode": "T3",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "outer_refit",
+    "code_hash": "438b45735e91a9a27503eff534aca71a10bb56ec3023f272fb7d13f7c223e95e",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "members": {
+      "h0": "8a63bbb8a890a505ae1c51daad88c7b6cf7f25ea92a1b9052a19691f7110d55e",
+      "h1": "57c21341aa96fba8d460adc183651d5d73973f95983920826456a3577fba3b67",
+      "h2": "37db30b7bf5b48aaaef1f9f11db956a92ffeb6af375e0d3d5d80135cf9868790",
+      "h3": "695ef050d07ea2701331f13097ad67de9ca5010d7b3fae6028e1da7ebed83d49",
+      "h4": "d3f9f2dc8097793dd090e6f794a0a749d6bbc68d4c677c997bd1d5d52a1c742e",
+      "h5": "898ec0929fd9f97447d4736095faf732e79c6c135d3c8fe4f47b2653923ddf14"
+    },
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [],
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "members.json": {
+      "bytes": 2388,
+      "sha256": "2f946faca0fc7ce5128b31642c9957eea00eaa9a93a440c3dc0155fe4c0a234e"
+    }
+  },
+  "model_members": 6,
+  "actual_fit_count": 6
+}

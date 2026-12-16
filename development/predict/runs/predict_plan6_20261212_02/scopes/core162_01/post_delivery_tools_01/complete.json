@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "test_count": 12,
+  "source_manifest_sha256": "310b281c8fa1db75ddacadf4bf8fe531fc74c48907d0b32e1addedaa6c748696",
+  "log_sha256": "d37b3bbd0ea80ce76505a87e88b1a168fae0a48c4eaf408eadee9cfab3fd686b",
+  "production_final_retirement_enabled": false,
+  "requires_real_delivery_and_small_completed_model_probe": true
+}

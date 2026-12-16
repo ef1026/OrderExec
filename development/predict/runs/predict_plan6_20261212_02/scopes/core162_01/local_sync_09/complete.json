@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "files": 10,
+  "server_files_sha256": {
+    "plan6.md": "98d767d413c62bc6d68cb7c26c7282ecb992e24c612c91460356f218c9fdb579",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/plan6_before_large_forest_probe_01.md": "d5c2a2e335b0bf3c47526f9142aefaeb4a75407c37e8e66530a1b3438d0e766b",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/plan6_header_update_01.json": "dac7db9e73a3b57f4f06c9671a73927d2144ab20da9416a3e639f1b69a55a348",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/reference_cache_large_forest_probe_01/complete.json": "788a44224f935bbfbb22664e41850a9359a98e336964afa8487fbda7922cf0ab",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/reference_cache_large_forest_probe_launch_01/stdout.log": "e8a004105462c3bde019d8167b93e765b1cebd57a0de53443bec91810ec3e2e3",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/reference_cache_large_forest_probe_launch_01/pid": "ab7ee5076fd9dffe744e064ee881edbb42a57c884d2be6b3d1be9eae56273703",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/reference_cache_large_forest_probe_launch_01/probe.py": "fdeed5cc75e9634733265467ff923302368ef8714eae44e8648b6118f9236bf9",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/inventory_09/core_progress.csv": "c65118465141ee8b69bcd6c1a1dbe33fd576a6891325f3d52661c4cf10c0887f",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/inventory_09/complete.json": "12d755375b23217274d1291790884bed2451f1aa015724a8d6523491030e4b22",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/inventory_09/core_ledger.jsonl": "247de93262481034c788203cc52baa19b9ac9b9b5da4607adc473ea766ce9959"
+  },
+  "current_training_completion_not_claimed": true
+}

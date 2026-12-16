@@ -1,0 +1,13 @@
+test_changed_manifest_is_rejected_even_on_hit (test_plan6_reference_cache.CacheTests.test_changed_manifest_is_rejected_even_on_hit) ... ok
+test_clear_releases_all_cached_references (test_plan6_reference_cache.CacheTests.test_clear_releases_all_cached_references) ... ok
+test_device_is_part_of_cache_identity (test_plan6_reference_cache.CacheTests.test_device_is_part_of_cache_identity) ... ok
+test_eviction_follows_use_order_and_reloads (test_plan6_reference_cache.CacheTests.test_eviction_follows_use_order_and_reloads) ... ok
+test_host_headroom_is_checked_on_cache_hits (test_plan6_reference_cache.CacheTests.test_host_headroom_is_checked_on_cache_hits) ... ok
+test_same_group_reused_without_reconstructing (test_plan6_reference_cache.CacheTests.test_same_group_reused_without_reconstructing) ... ok
+test_single_group_over_rss_limit_is_rejected (test_plan6_reference_cache.CacheTests.test_single_group_over_rss_limit_is_rejected) ... ok
+test_unknown_path_and_wrong_identity_rejected (test_plan6_reference_cache.CacheTests.test_unknown_path_and_wrong_identity_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.040s
+
+OK

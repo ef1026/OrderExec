@@ -1,0 +1,21 @@
+{
+  "config_sha256": "5a3698993ed9805d11f5bc923da3eb16bdd3bd9719f4bfeee9f5618b9f749343",
+  "decay": 0.0,
+  "epochs": null,
+  "fit_id": "IM_B_E7_main_mlp_s0_6b025b37a88b0cfd",
+  "folder": "fit/maker_taker/IM/IM_B_E7_main_mlp_s0_6b025b37a88b0cfd",
+  "historical": false,
+  "input_group": "E5",
+  "method": "maker_taker",
+  "method_id": "E7",
+  "parameters": {},
+  "policy_seed": null,
+  "predictor_id": "5b3074dc06f1859e224c7cc5a673694efd8c68f2957f898a18ff74ce4c61257f",
+  "predictor_seed": 0,
+  "registered_decay": 0.0,
+  "scheme": "B",
+  "source": "mlp_s0",
+  "source_kind": "mlp",
+  "symbol": "IM",
+  "variant": "main"
+}

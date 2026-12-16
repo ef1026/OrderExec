@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "task_id": "27d2a8851734bc9f47b84e67",
+  "rows": 1024,
+  "model_manifest_sha256": "752432deabe3ace70cd76054d3c5cbbeee39af3453bcabf67ce4a7bc8061a40f",
+  "prediction_hash_before": {
+    "mean_ticks": {
+      "shape": [
+        1024,
+        6
+      ],
+      "dtype": "float64",
+      "sha256": "16ba9ec21a2e115b7791bf3372513d020caac5c4a0e903d1019e9476c9bd6fd1"
+    }
+  },
+  "prediction_hash_after": {
+    "mean_ticks": {
+      "shape": [
+        1024,
+        6
+      ],
+      "dtype": "float64",
+      "sha256": "16ba9ec21a2e115b7791bf3372513d020caac5c4a0e903d1019e9476c9bd6fd1"
+    }
+  },
+  "initial_cpu_count": 256,
+  "limited_cpu_count": 4,
+  "new_fits": 0,
+  "labels_read": false,
+  "all_worker_threads_affinity_only": true
+}

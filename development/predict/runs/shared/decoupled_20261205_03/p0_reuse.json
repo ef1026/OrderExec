@@ -1,0 +1,7 @@
+{
+  "source_run_id": "decoupled_20261205_01",
+  "source_p0_sha256": "8522ff6f2aab9d678cb8e30cce67df6486ab121b6a2078fcf871bd29039dc4fe",
+  "data_manifest_sha256": "16c93f938c98f04ce564c8ec9fdad8f4f0e3e2fb0d3f929866891964469c473d",
+  "unchanged_time_rules_verified": true,
+  "reason": "recover shared-index implementation in a fresh run without re-estimating frozen label tolerances"
+}

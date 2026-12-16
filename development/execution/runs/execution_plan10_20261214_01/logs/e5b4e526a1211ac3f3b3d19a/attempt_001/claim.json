@@ -1,0 +1,11 @@
+{
+  "attempt": "attempt_001",
+  "host": "compute-host",
+  "input_sha256": "047696a3959ce53bfe3575eb452880643022744ca8f9119043f6826bc8197675",
+  "pid": 4100360,
+  "process_started": "Mon Dec 14 11:59:44 2026",
+  "relative": "analysis/execution_validation/ETF",
+  "run_id": "execution_plan10_20261214_01",
+  "started_at": "2026-12-14T04:10:32.119014+00:00",
+  "task_id": "e5b4e526a1211ac3f3b3d19a"
+}

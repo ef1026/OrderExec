@@ -1,0 +1,13 @@
+{
+  "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+  "partitions": 345,
+  "combinations": 16208,
+  "independent_simulations": 250238160,
+  "referenced_parent_rows": 6982800,
+  "logical_parent_rows": 257220960,
+  "sample_replays": 40480,
+  "training_runs": 0,
+  "models": 8,
+  "selection_lock_sha256": "69f99df07326f8d5ab68ae7df3eef2cb2e5cb32983313967104e3a7e5253fff0",
+  "old_results_unchanged": true
+}

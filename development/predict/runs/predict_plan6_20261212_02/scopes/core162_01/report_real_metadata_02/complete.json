@@ -1,0 +1,2656 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "task": {
+        "symbol": "IM",
+        "family": "mlp",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": false,
+        "task_id": "8258dcebe4c9ba3548f2f27a",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "input_dim": 84
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 9,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 1,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 1,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        }
+      ],
+      "metric_sha256": "600bebd6efa407b8e497336cfbb87672bf5e313d941fc744e90856493dc9e998",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "ETF",
+        "family": "mlp",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": false,
+        "task_id": "8068d303a18cf4e77cfd231a",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C"
+        ],
+        "input_dim": 124
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 17,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 2,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 1,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 2,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 7,
+          "dropout_settings": {},
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 33,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/mlp/plan6_model.py": "ca46f947ba6d3467908ecb1f18ba0fb3c32c8ce3f3e75d131046d65f41f57c88"
+          }
+        }
+      ],
+      "metric_sha256": "ab7bd5f8d00376675cef4a14d9ec339d90f12cd1cd9de41a48269c2f263bc704",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "IM",
+        "family": "residual_mlp",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": false,
+        "task_id": "237110d0cf462e4e7a5f0afd",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "input_dim": 84
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 10,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 9,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 9,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 6,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 6,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        }
+      ],
+      "metric_sha256": "6fe2cf007ac0fd52c94b624970bac4c4be44999fbc635fe1e2a12a9e697bfb4f",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "ETF",
+        "family": "residual_mlp",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": false,
+        "task_id": "8de6bec477db6914247d25c7",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C"
+        ],
+        "input_dim": 124
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 7,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 4,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 19,
+          "dropout_settings": {
+            "network.1.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "network.2.branch.4": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/residual_mlp/plan6_model.py": "c8616611ee33efa7cd0c69c1992720aa580983ca6cfb8753c8b0827d03b660e6"
+          }
+        }
+      ],
+      "metric_sha256": "d76e5c380ddd28be5014f8379f0cc1564e1bf5af3a183a230e059117e6c11893",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "IM",
+        "family": "tcn",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": true,
+        "task_id": "c570f33cec52282751885afe",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "input_dim": 84
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 8,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 4,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 2,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 1,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        }
+      ],
+      "metric_sha256": "efc0bd5f2bd6ad0a860de85db417e52db40c8d792488d2b27d289104508cb73d",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "ETF",
+        "family": "tcn",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": true,
+        "task_id": "e26857395e688149f48146ca",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C"
+        ],
+        "input_dim": 124
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 4,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 4,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 7,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 8,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 58,
+          "dropout_settings": {
+            "blocks.0.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.2.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.3.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.0.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.4.branch.1.dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/tcn/plan6_model.py": "860dcc07ab52c3e2b1f89ab6718b8becb404ce8370b598f493ab7dcce6a795e1"
+          }
+        }
+      ],
+      "metric_sha256": "dae37beb608e55de2b03421a7550ae03b7d5e5ee569a13edbd86b23b8d0a10bc",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "IM",
+        "family": "gru",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": true,
+        "task_id": "2e90623bdec92e449b44d6c9",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "input_dim": 84
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 10,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 9,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 4,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 1,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        }
+      ],
+      "metric_sha256": "dbe5ea01a4c5f34c448092940a560d1837731f47cd46bfb192a6c710c209eb9f",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "ETF",
+        "family": "gru",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": true,
+        "task_id": "d7241d0b53ed2f2202693693",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C"
+        ],
+        "input_dim": 124
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 6,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 2,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 2,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 1,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4"
+          }
+        }
+      ],
+      "metric_sha256": "09dc460f08918a1208de469377baeb4a1f0b3bb782f2451c625a618d9226a150",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "IM",
+        "family": "lstm",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": true,
+        "task_id": "3c47191ccd40012da45ec369",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "input_dim": 84
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 10,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 4,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        }
+      ],
+      "metric_sha256": "46ffce6a06f2d4fd272446a000bcf6a800bd3b27663ae6119545960a902ce6ee",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "ETF",
+        "family": "lstm",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": true,
+        "task_id": "ab1ac9ff3f531703cd347a49",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C"
+        ],
+        "input_dim": 124
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 6,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 2,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 2,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 2,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 7,
+          "dropout_settings": {
+            "recurrent": {
+              "p": 0.0,
+              "kind": "internal_dropout"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 1,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/gru/plan6_model.py": "9cc37e83a7446963ea73c67e3dc71e030c84b7c93849e00490cebdd97f1906d4",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/lstm/plan6_model.py": "588c8440a6f6545d2044b26b28650ca62f0369a5fd2dddd8e8c820a46697d550"
+          }
+        }
+      ],
+      "metric_sha256": "a30b68ad2c138b5218a1fe47f275a46f3205f716059ab61b3dd34623f23db5f0",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "IM",
+        "family": "transformer",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": true,
+        "task_id": "e8c1103d90ff5986517c0a69",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "input_dim": 84
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 10,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 10,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 3,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 1,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        }
+      ],
+      "metric_sha256": "7904af6f2e49c9787777e6192f87816af0a59ae81acfe0e9fa01f568bdb50336",
+      "summary_exact": true
+    },
+    {
+      "task": {
+        "symbol": "ETF",
+        "family": "transformer",
+        "pack": "P2",
+        "mode": "T1",
+        "window": "W0",
+        "config": "A",
+        "lag_ms": null,
+        "fold": 1,
+        "seed": 0,
+        "sequence": true,
+        "task_id": "8fc43ed8bcb7a402f9bebc61",
+        "owner_queue": "A",
+        "queues": [
+          "A",
+          "B",
+          "C"
+        ],
+        "input_dim": 124
+      },
+      "members": [
+        {
+          "member": "h0",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 7,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h1",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 5,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h2",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 10,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h3",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 2,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h4",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 4,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        },
+        {
+          "member": "h5",
+          "layers": 29,
+          "dropout_settings": {
+            "blocks.0.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.0.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.0.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.attention": {
+              "p": 0.1,
+              "kind": "internal_dropout"
+            },
+            "blocks.1.attention_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_activation_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "blocks.1.ff_output_dropout": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            },
+            "head.2": {
+              "p": 0.1,
+              "kind": "dropout_module"
+            }
+          },
+          "effective_weight_decay": [
+            0.0001,
+            0.0
+          ],
+          "full_history_epochs": 1,
+          "definition_source_hashes": {
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/plan6_neural.py": "e87b524707a35579a147db50b52559c5a1c56a39092986f404f6f6f94367ce2c",
+            "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/transformer/plan6_model.py": "ded7babed9b5e26649eda68d1c0a41b1a49462ce4d45a8a0c75bad29db892ef0"
+          }
+        }
+      ],
+      "metric_sha256": "00fb9dc84aca99f9759ce3477e2208763ab11571fc6b688c061d55c0fa03141c",
+      "summary_exact": true
+    }
+  ],
+  "models": 12,
+  "members": 72,
+  "new_training": false,
+  "historical_review_labels_read": false,
+  "source_sha256": "08e15726edc511636464ed88a4aea5f313c7f356e15061563ef8db9b85638a94"
+}

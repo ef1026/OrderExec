@@ -1,0 +1,16 @@
+{
+  "python": "python",
+  "version": "3.13.18 | packaged by conda-forge | (main, Nov 27 2026, 04:06:01) [GCC 15.3.0]",
+  "platform": "Linux-5.15.0-181-generic-x86_64-with-glibc2.35",
+  "cpu_count": 256,
+  "disk_free_bytes": 51476652032,
+  "device": "cpu",
+  "versions": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "torch": "2.10.0+cu128",
+    "pyarrow": "26.0.1",
+    "polars": "2.2.0"
+  },
+  "worker_threads": 1
+}

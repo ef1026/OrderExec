@@ -1,0 +1,11 @@
+{
+  "task_id": "e1b8f3a625f72f1569b99b32",
+  "family": "residual_mlp",
+  "mode": "T0-J",
+  "symbol": "IM",
+  "seconds": 0.35321522131562233,
+  "worker_peak_rss_bytes": 1655984128,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

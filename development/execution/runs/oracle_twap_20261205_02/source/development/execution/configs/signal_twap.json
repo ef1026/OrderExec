@@ -1,0 +1,26 @@
+{
+  "gamma": [0.25, 0.5, 1, 2, 4],
+  "xi_scale": [0.25, 0.5, 1, 2, 4],
+  "symbols": {
+    "IM": {"duration": 32, "tail": 4, "A": 4, "B": 2},
+    "ETF": {"duration": 96, "tail": 12, "A": 12, "B": 6}
+  },
+  "stride_minutes": 5,
+  "skip_open_minutes": 5,
+  "latency_ms": 500,
+  "cancel_ms": 500,
+  "fills": ["queue", "cross"],
+  "splits": {
+    "validation": ["2025-07-01", "2025-12-31"],
+    "evaluation": ["2026-01-01", "2026-11-30"]
+  },
+  "expected_days": {"validation": 126, "evaluation": 219},
+  "alignment_policy": "development/predict/runs/shared/decoupled_20261205_03/alignment_policy.json",
+  "maximum_workers": 32,
+  "bootstrap_repeats": 2000,
+  "bootstrap_seed": 0,
+  "objective": "c*x + gamma*(f+x-s)^2 + xi_scale*(c+signed_change_ticks)*(1-f-x)",
+  "selection": "per_symbol_scheme: require positive mean saving, no lower completion, no higher CVaR95 than matching TWAP; minimize mean IS; ties prefer gamma=xi=1 by log2 distance then lexicographic. If none eligible, report diagnostic best only, do not recommend migration.",
+  "model_inference": false,
+  "training": false
+}

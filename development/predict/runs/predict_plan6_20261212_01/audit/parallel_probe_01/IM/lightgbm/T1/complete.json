@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "family": "lightgbm",
+    "mode": "T1",
+    "symbol": "IM",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "device": "cpu",
+    "config": "A",
+    "seed": 0,
+    "stage": "smoke",
+    "maximum_epochs": 2,
+    "maximum_trees_or_rounds": 20
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "models.joblib": {
+      "bytes": 2625,
+      "sha256": "73313635a98bc6c68cc72d3f06b00ac07de73d7ac3260b3d523a540f65ac77df"
+    },
+    "parameters_history.json": {
+      "bytes": 2169,
+      "sha256": "71bcb1767f85b7a400bd5f768ab1608d6322b0706cb9ffa1cd35c3102e3286a7"
+    },
+    "preprocessing.json": {
+      "bytes": 3416,
+      "sha256": "c2fbdda930fe6a215c2e243aed36b501cf8e558cf49d7e4462b5db990d1162d2"
+    },
+    "probe_predictions.npz": {
+      "bytes": 234,
+      "sha256": "402b1f969f98272b04ace64fbe780c5be9970899ef57bb4054007421a691544a"
+    }
+  },
+  "passed": true,
+  "symbol": "IM",
+  "family": "lightgbm",
+  "mode": "T1",
+  "training_rows": 713,
+  "seconds": 0.6643803277984262,
+  "worker_lifetime_peak_rss_bytes": 702115840,
+  "validation_reuses_training_dates": true,
+  "used_for_selection": false,
+  "physical_cuda_visible_devices": "6"
+}

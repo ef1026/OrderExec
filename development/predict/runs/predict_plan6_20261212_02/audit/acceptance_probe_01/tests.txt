@@ -1,0 +1,9 @@
+test_each_historical_rule_must_hold (development.predict.tests.test_plan6_acceptance.AcceptanceTests.test_each_historical_rule_must_hold) ... ok
+test_key_horizon_boundary_and_seed_variation_are_separate (development.predict.tests.test_plan6_acceptance.AcceptanceTests.test_key_horizon_boundary_and_seed_variation_are_separate) ... ok
+test_missing_period_or_fold_is_rejected (development.predict.tests.test_plan6_acceptance.AcceptanceTests.test_missing_period_or_fold_is_rejected) ... ok
+test_ridge_improvement_is_not_claimed_against_zero_or_as_upgrade (development.predict.tests.test_plan6_acceptance.AcceptanceTests.test_ridge_improvement_is_not_claimed_against_zero_or_as_upgrade) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

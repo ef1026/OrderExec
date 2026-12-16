@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "real_development_source": "development/predict/runs/predict_plan6_20261212_02/metrics/27d2a8851734bc9f47b84e67/outer_eval",
+  "source_sha256": "713e253bbeff7fdebac3a367e87aa4658641d9c3a9c7c02096fe9a458b5441cd",
+  "days": 124,
+  "months": 6,
+  "overall_metrics_exact": true,
+  "counts_conserved": true,
+  "monthly_reaggregation_rtol": 1e-12,
+  "self_pair_delta_exact_zero": true,
+  "self_pair_is_synthetic_baseline_check_not_a_ridge_comparison": true,
+  "final_period_labels_read": false,
+  "new_training": 0,
+  "formal_comparison_credit": false,
+  "exporter_sha256": "d3d6b81913aeb9d86763d6a821de8fc66feb15829da09afbc76cc5f6ce16e214"
+}

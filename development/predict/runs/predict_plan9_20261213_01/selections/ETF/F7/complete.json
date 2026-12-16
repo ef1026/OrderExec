@@ -1,0 +1,67 @@
+{
+  "attempt": "attempt_001",
+  "files": {
+    "selection.json": {
+      "bytes": 18297,
+      "sha256": "4d7c42a7cdb5c244bc28c41295cc7f1754306f176d81b8bdb257079de5e03367"
+    }
+  },
+  "finished_at": "2026-12-13T05:58:51.003989+00:00",
+  "host": "compute-host",
+  "input_sha256": "983060f5dc06c9c841bfa8404f442c60b79c029d4d654f508c9420a895d594c0",
+  "inputs": {
+    "upstream": {
+      "models/ETF/F7/P0": "4513bf3df83f847e27e83f85097ef39b3dc9a3916f86c191f026f54081d47d96",
+      "models/ETF/F7/P1_s0": "e5ac2c4e952a3c82dbab6a78b496e3cb0199e74aafc3b5b98fe9f5c1f623e1d4",
+      "models/ETF/F7/P1_s1": "0681685e2f747dc020c4cb0026662adf6ae3ed6b05a0b08760f38710e7a9ee1c",
+      "models/ETF/F7/P1_s2": "dac6f7716fb7308b89222eb44c60f5a46848c8038703b0157bfdd40d2cadac97",
+      "models/ETF/F7/P2_s0": "115b941bde1b9c3e47030b976802bd8c38e9b504fa278e04c972781024b5bcfc",
+      "models/ETF/F7/P2_s1": "a4dbad1c8f4605694c3f112b590f5d20d96f78e943f397552b020d0120982505",
+      "models/ETF/F7/P2_s2": "c5fa4872880f33bda301240fe3e235c8ebc4264563dc6d09ca94bfaeacae0240",
+      "models/ETF/F7/P3_s0": "a18e58b832ee098cababf302be6662b1d6a8afa99c0f1dc5983e6d34735b136b",
+      "models/ETF/F7/P3_s1": "98a5df332304e4792020f0403d4d19fefff70ad5cdaa61e95b07d88ed5b8837b",
+      "models/ETF/F7/P3_s2": "0fc0ff684d07d03b55d0425438e58e22b4ceda5279f5c73d7e9be96e9039ea66",
+      "models/ETF/F7/P4_s0": "5be24388b9f99ced5f3138a525ffcb176e786f62c6f615203233eba8506a6947",
+      "models/ETF/F7/P4_s1": "0e99af8792bdd5231ae5927ac4fdd9e7ace828d030883cdb1a635d8ce30e198f",
+      "models/ETF/F7/P4_s2": "ff2023f1a81264f18c2a4f752b26837ae9132678712a560988042509fe6bb3a8"
+    }
+  },
+  "pid": 3939000,
+  "process_started": "Sun Dec 13 12:32:27 2026",
+  "relative": "selections/ETF/F7",
+  "result": {
+    "information_cutoff_ns": 1751295417297000000,
+    "p5": [
+      "P1",
+      "P1",
+      "P1",
+      "P1",
+      "P1",
+      "P1"
+    ],
+    "p6": [
+      "P1",
+      "P2",
+      "P4"
+    ],
+    "tolerance_ns": {
+      "12": 1200000000,
+      "24": 2400000000,
+      "3": 300000000,
+      "48": 3082000000,
+      "6": 600000000,
+      "96": 3081000000
+    },
+    "valid": [
+      140251,
+      139987,
+      138073,
+      135722,
+      260316,
+      252718
+    ]
+  },
+  "run_id": "predict_plan9_20261213_01",
+  "started_at": "2026-12-13T05:58:50.999945+00:00",
+  "task_id": "95cff06f2fae38f61da96b3f"
+}

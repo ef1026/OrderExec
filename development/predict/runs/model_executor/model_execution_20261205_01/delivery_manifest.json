@@ -1,0 +1,52 @@
+{
+  "identity": "83ec25f871b12f0b40788bb6a27e1845e38600360a95fb3e9aadd0e01705a6da",
+  "files": {
+    "verification_complete.json": "c5743628ddcc016b312afddd0f30087b2c64b9a5d6386df1265d8cb62925925a",
+    "data_manifest.json": "00334b9c49b8e458fffbcc50f318cb66dff0acbe86cf2a39d659b69aa3fd9043",
+    "resource_summary.json": "0111333a6cba83c6e4e48dd1f3d10aeee9f90b0af5ea5d7d1c49296ecd1445fb",
+    "execution_frozen.json": "21b3c58f2ec88a091573fb383591df82a61ff7da07abf948b7b6db686ac9c5d8",
+    "source_manifest.json": "aa4375757e5792511dc33d2c3375999eb681ccbc9c9a1ea24732eee4184ef04a",
+    "smoke_complete.json": "f08f9147c29d91ff928aa73e5de6512f17a55eb5a7b975d15f2b386eab335f30",
+    "execution_validation_complete.json": "574e41512519d8d6af4ccd95c5bdde5c0180b95c12d304f045ed8d4774c21af9",
+    "environment.json": "27aa484c10083df9f997ebd4e23f1e123ab0484a5559f553756d2401e7cfc47d",
+    "config_snapshot.json": "015adb7b883a0a2c381fb601ec48215d28b6ad7882f8699cb874777ddcf0278a",
+    "execution_validation_trace_audit.json": "9813b6a44120bfcd7897aa021572f52ba7ace1c2559a5a30ab424f22496157f9",
+    "source_prediction_reproduction.json": "caf6a532d1cea9c8d4d00195ccaeb010c9f6989719bce2857b8e4af65d42a158",
+    "final_evaluation_complete.json": "39853b6a232d42685ae69ef3e343e62b7a012e4636ddbf79901ab46409224017",
+    "registry.json": "0549e0a83161a73979153c055bed8c3a85255a8b77e82d58a9014444ba873f5c",
+    "final_evaluation_trace_audit.json": "b6645ad0855fcf6024003e254139d15790642b35213676fec8bd2a46ea82d5b3",
+    "report_complete.json": "9c4b12e3cef9d3aefc181e07b6038a7d91733770cdac4ce091a0b0c1ac9f84f5",
+    "recovery_history.json": "f98bf329f3ea770d825c8b6b3e736399a9749b5a6fa5ca291dd8cedc97113069",
+    "code_manifest.json": "6d1835493beebfc3fe206e0f43b9869a49bf65726d342272607809142fff9149",
+    "baseline_reproduction.json": "190e03588348dc637898179862e869496a29587187befcb2eeb55739fafa3c35",
+    "execution_checklist.json": "3b14214306651bf42d5f906df6e32b62cf41ff16d662fc39da274193290bf6f7",
+    "metrics/seed_comparisons.csv": "2919535cbf3d386e30a87de3d6427faf6ee3fc4ed1fd91fe0652bcb66f9a0bcd",
+    "metrics/prediction_execution_correspondence.csv": "3ee3f2d5debdf9c57cc2f2e618863172fb6bc96a996c5717dc4e23f5d55a2f77",
+    "metrics/daily.csv": "d239595a5bf5bfcb2dbfb3be38d4d9d7ac7e46a9f02c0f7aac64f01bbf8e989d",
+    "metrics/seed_summary.csv": "7e55d6e63a266df1dd8cbabb17e3d94164e34d23f38cdeeb6ca65f14c23ad835",
+    "metrics/comparisons.csv": "c983ac8240e21bedd3932e2f969850ab7098e4870956980cc636b7e6d417605a",
+    "metrics/feature_coverage.csv": "c36438d18cd32685c54e25f01b738d2f3eea1b045def75ad1e2d12eade2d0838",
+    "metrics/signal_coverage.csv": "f65a8137c3e3ba45adcc2723bfde4579cd69c05a6f79c0fa6522ccbee2ad1781",
+    "metrics/historical_rankings.csv": "c22ef5afc93fb36990be2476cd7c0163c5b4a8e339031e378bc799f8caa04038",
+    "metrics/summary.csv": "573132820eb0545fbc544d42cd8b1862846c287f1fc477a317af5c5352300c09"
+  },
+  "report": {
+    "report_sha256": "6c265a30aa4c7e20daf5d1c3abcce2ef6d0cbe692d5fa58d6320250eb769da06",
+    "figures": {
+      "execution_lambda0_vs_off_model_execution_20261205_01.png": "fbc412cc8b7b61339b698467925f101c99c4269fa4afb18fde51791779c5c7d2",
+      "execution_lambdas_queue_vs_off_model_execution_20261205_01.png": "f695fdffe4480de516ac24a4877ed280ed3cf36fa50dca36e5b2eac6cc57d280",
+      "execution_lambdas_cross_vs_off_model_execution_20261205_01.png": "0c8f4280b27cf1e26cd868941204925d2771d1496cb73721a90411eb4f912ddf",
+      "execution_lambda0_vs_twap_model_execution_20261205_01.png": "c96333b50e6c5011dd630d9137e9895c58b1614d47f14d4ef354f80dc30d162e",
+      "execution_lambdas_queue_vs_twap_model_execution_20261205_01.png": "fb717dcb1de13112e8e871baf72daac79b7c247f805c225249d8e4de61bd6251",
+      "execution_lambdas_cross_vs_twap_model_execution_20261205_01.png": "309162992a5cacea1bccf57347434cef5a7fc76d19960c19ad364842662417e8",
+      "prediction_execution_model_execution_20261205_01.png": "7c1d262e454315863ef794c13bbe7459c6e7790222fbb8be6c654c34fc03e204",
+      "execution_monthly_stability_model_execution_20261205_01.png": "9da06f94309c78df4f7a250711e113c561f117f97943e1d927e8366673bc9c77",
+      "execution_tail_completion_model_execution_20261205_01.png": "53ed6d50f211cffb281d9e980afe19d4b7b8722363eaca32e586206425aab803"
+    },
+    "analysis_code_sha256": {
+      "development/predict/method/model_executor/reporting.py": "e7d63a38eab1e00dbf13c949ee0df3e2c203412d44d90ae04140b62924215627",
+      "development/predict/method/model_executor/statistics.py": "5bfa2735614cc45c8239e57242412da0809185b60ca6a001bd8ee491193311ea"
+    }
+  },
+  "complete": true
+}

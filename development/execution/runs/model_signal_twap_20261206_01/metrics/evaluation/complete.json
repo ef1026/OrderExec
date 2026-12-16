@@ -1,0 +1,10 @@
+{
+  "identity": "79aefd7c29f5ed8f3a75893499ab0cb006630904a594b793f0048aa02a7d5ff8",
+  "rows": 1610560,
+  "strategy_fill_combinations": 80,
+  "parents": 40264,
+  "files": {
+    "summary.csv": "4363f6a4f1ae71fafb0008076b43a1910d0b885d30cfd67746187e51bc027bbc",
+    "daily.csv": "4740bab26ead34150ae87cdb63fe5f923c5092376dc6ba5fc959afa4d55b804e"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+  "counts": {
+    "traces": 2439840,
+    "decisions": 25618320,
+    "integer_optimality_checks": 24933552,
+    "model_signal_checks": 22720320,
+    "partitions": 690,
+    "simulations": 112176064,
+    "skipped_arrival_windows": 16,
+    "old_trace_checks": 198720
+  },
+  "decision_reasons": {
+    "twap": 57960,
+    "oracle": 2213232,
+    "model": 22720320,
+    "invalid_label": 626808
+  },
+  "reproduced_reference_rows": {
+    "development/execution/runs/model_signal_twap_20261206_01": 2537920,
+    "development/execution/runs/oracle_twap_20261205_02": 6598592
+  },
+  "selection_recomputed": true,
+  "all_checks_passed": true,
+  "training_runs": 0,
+  "audit_script_sha256": "bc0d34f5fe0cf3d36198e72a6acbdc9540508f04f656fd5d1e97b405502bbf80",
+  "selection_lock_sha256": "06c1b9ee9dd9ca1970362ba6ab3f4a9a287745ed7418167507d8a3a76a769929",
+  "protected": {
+    "development/report/report1.md": "6c265a30aa4c7e20daf5d1c3abcce2ef6d0cbe692d5fa58d6320250eb769da06",
+    "development/report/report2.md": "d75403d429e79013f1af10d0fa477a2dbb067e462e1a9d6ac126570e07a31ae2",
+    "development/report/report3.md": "602297abf44e95b8c3367469ea0e1b2a7d7ea0a1f6829dfb2db4e7ea1587b317",
+    "development/execution/runs/model_signal_twap_20261206_01/replay_complete.json": "7fa3763c54967efa7fe76d8c1a2bdd1613ce5c6e257c2b6ee3f09449a6026a16",
+    "development/execution/runs/model_signal_twap_20261206_01/independent_audit.json": "fce731c12a67fa6181dc2add8898afd56aee913da55576d550f5e911a8e5ec81",
+    "development/execution/runs/model_signal_twap_20261206_01/complete.json": "54a65a4a662cd5f4ff599b2d7448a66e21b25e5f65a24e431ede780a98cba6e9",
+    "development/execution/runs/model_signal_twap_20261206_01/manifest.json": "8dc0b7db99ca2ba0d38853a0815fc1182f55311f098cd83556a4a3bd4a93fe30",
+    "development/execution/runs/model_signal_twap_20261206_01/p2.json": "77c53321d7c1552181ace908139864d1f6055a4ab1d15ad79c50dc73b31111d5",
+    "development/execution/runs/model_signal_twap_20261206_01/progress.json": "00b5c1492055ecb494733a81da280de6f4abf5879b31827c3c6894bc8c7ae7c0",
+    "development/execution/runs/model_signal_twap_20261206_01/statistics_definition.json": "1416b59ad9354de7e28aeebb3f9693c20aea4dd6f0d72a8d473235953de8deae",
+    "development/execution/runs/model_signal_twap_20261206_01/p0.json": "aada11960fe805b482f3c0d40bf0eeef02f04066883dc7ec74eafad624048035",
+    "development/execution/runs/model_signal_twap_20261206_01/source_prediction_reproduction.json": "5e4f92b54973125c168651fce88b60d4e41720b5864aff393b483974bf038d27",
+    "development/execution/runs/model_signal_twap_20261206_01/registry.json": "62dfd07d4d023e4644db9bc87aeb76bc66d3976e635335beaa393f2f6bad7cae",
+    "development/execution/runs/model_signal_twap_20261206_01/execution_checklist.json": "de6f2fdabd2b76a34e353130f37237aa28b742599354638daca8490b0cec2883",
+    "development/execution/runs/model_signal_twap_20261206_01/report_delivery.json": "651e3dd7e25f2b6db7172138b3c50874dab7baa8ce29c83b09ce0109f8404b62",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/seed_comparisons.csv": "02b8d90f672e67909c57e7f28ac5c8e72d9c4051ae287b4a8cc44070a2d9e546",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/daily.csv": "ab844d147282f74426a05fbdb9d597a27cb89ccea1346a5ca97267ae791e9a37",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/seed_summary.csv": "9706dfc24511b236c473951fb3786a062b3a6f50f5e6a204dd6d4c41c66619d4",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/comparisons.csv": "5b0890e7663387e50ca6d3a6e2bcc13d7881d2c33f22fb0999f21f3fceda2ab1",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/ab_comparisons.csv": "daffbf09084307004ccff51758137f3c583ba77927eb590e6504d6e2f702fea9",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/summary.csv": "6f1e833a92a09bacd481d53bb6b0c44a4de35d8d838b70a2d7b1f92816ba334b",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/slices.csv": "31f55c0e427a26b60a34770e8de4f5cbc60f08463a110ea1bd3a00abd4bf7673",
+    "development/execution/runs/oracle_twap_20261205_02/selected.json": "873288851fb0722fee30e7226348c3e5428744d28b3c72d602b77c40c7fce526",
+    "development/execution/runs/oracle_twap_20261205_02/independent_audit.json": "430c29888411a39c8e4d59319d99ed9e5e0d964eedc4993b1763579693c11ff3",
+    "development/execution/runs/oracle_twap_20261205_02/complete.json": "9c446a7a8d08a1d6b821baadab5ce151f9ad3f3b6e2be3ad97d11861bcd61ada",
+    "development/execution/runs/oracle_twap_20261205_02/manifest.json": "ae90c045e51d01aed9a8397635a28cd33625bf0c2df1fb8b6eab9bfdec286af4",
+    "development/execution/runs/oracle_twap_20261205_02/delivery.json": "efd4d7a0ba59922446e81d169dc0d6b37b5e9c362de692f0834bc942903614f0",
+    "development/execution/runs/oracle_twap_20261205_02/outcome.json": "a9ba5a98c9c307f78b3461fcb65ac61f58a8677f41c5535b68f30a4661118592",
+    "development/execution/runs/oracle_twap_20261205_02/progress.json": "fc37b29bd16dec681638f878f9840dc1ed7fa7f5329babc032374307ff6ee3e3",
+    "development/execution/runs/oracle_twap_20261205_02/registry.json": "665c89bcbcc80475b78e58699be2b751955015dded1dfeaa882f5c63f162ce9c",
+    "development/execution/runs/oracle_twap_20261205_02/smoke.json": "db3c4da65d00e4dc6d8bc11226c181a72a9778213725b69b0287ff258c37bbb5",
+    "development/execution/runs/oracle_twap_20261205_02/real_data_zero_audit.json": "227f8d79278499b1f47561a9f209ee19627b769755fe5429caaa083eee4c39c2"
+  }
+}

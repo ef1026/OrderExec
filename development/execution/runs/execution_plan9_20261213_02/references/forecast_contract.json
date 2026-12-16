@@ -1,0 +1,6 @@
+{
+  "manifest_sha256": "4b45a48774cbe5112b4cb8baa36063c9d1af36dbab6faea0a264f7d8a42000ff",
+  "preparation": "28cf220bded5f859475daf157172b403aca40be3b93daf77972e00fefe851cbe",
+  "run_id": "predict_plan9_20261213_01",
+  "selection": "per-fold"
+}

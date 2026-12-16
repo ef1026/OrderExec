@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "smoke_run_id": "decoupled_20261205_03_smoke",
+  "days": {
+    "IM": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "ETF": [
+      "2022-07-22",
+      "2022-07-25"
+    ]
+  },
+  "prediction_checks": [
+    {
+      "symbol": "IM",
+      "method": "ridge",
+      "shape": [
+        128,
+        6
+      ],
+      "reload_equal": true
+    },
+    {
+      "symbol": "IM",
+      "method": "mlp",
+      "shape": [
+        128,
+        6
+      ],
+      "reload_equal": true
+    },
+    {
+      "symbol": "ETF",
+      "method": "ridge",
+      "shape": [
+        128,
+        6
+      ],
+      "reload_equal": true
+    },
+    {
+      "symbol": "ETF",
+      "method": "mlp",
+      "shape": [
+        128,
+        6
+      ],
+      "reload_equal": true
+    }
+  ],
+  "execution_fills": [
+    "queue",
+    "cross"
+  ],
+  "execution_sides": [
+    "BUY",
+    "SELL"
+  ],
+  "code_sha256": {
+    "development/predict/common/artifacts.py": "673d9f5c7679ccc3757a9a8e4f0a863b902371d7571d0236e6886c371bd63f5a",
+    "development/predict/common/dataset.py": "09178f05e827ef92f14ac7f14782e42199d23a4ffc4220bb38f7f3dbc886f45e",
+    "development/predict/common/features.py": "c0dd4fb02524522a9b68868690d2a65c78406335ff5b7a501bcb16eb7842ce96",
+    "development/predict/common/labels.py": "e5131d9142e3c51af2bb9823bdf3d8511df5d01b6a58a8bd5aaec7aba3744ec3",
+    "development/predict/common/market.py": "2b2665209d7d58e0d312bc3d140a28772fa42e2ecca53c8961aa59ebe510da73",
+    "development/predict/common/metrics.py": "a41228213dc1d931b7f94ede54abecf5c56c83634677934639a2f6641e0aff32",
+    "development/predict/common/p0.py": "922caba3368ba96b4eef036ac3f68652c5396b653b8dab728be618a93086044d",
+    "development/predict/common/prediction_evaluation.py": "ba52af75f1c7d1570d6d761578cf8f901dcbd3a58cb16fde6b909d5b8e199b0f",
+    "development/predict/common/preprocessing.py": "17005e20232aa9a5020ac4e40a1ac522f1d222dec2322c613b540de148fe9666",
+    "development/predict/common/recovery.py": "c86c32d2c07d64d188497346af901e2f150c4941756e8680022c3c3e7f34316c",
+    "development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/common/resources.py": "f2ea2cbcf41fec74ff53c3bc5a9ff89440d6ece8742ce1c31140baa4637887fa",
+    "development/predict/common/statistics.py": "a7a6cef0d9c5f7062f1d1f2eed4f664f9dc872cdd02945a41d165a00f8d30b2f",
+    "development/predict/common/training.py": "2e67bb40b4e6f1f3d359400a9cc4be2cb96c99f3762946e4f55355254ce481d9",
+    "development/predict/common/validation.py": "f28c03655764d1f8cf8e1f2bf897eacd7dccdbe17197b8865881b09aa48edc58",
+    "development/predict/method/mlp/model.py": "95f0a21854a078d1169376525c8708add64b3769ba97bd25ae5c9f7a7b04dbd2",
+    "development/predict/method/oracle_executor/experiment.py": "894702432cb8c9678b152bdb094493d3a4fda34ab859a0b44e5392bc7315265f",
+    "development/predict/method/oracle_executor/report.py": "e8604897642bf86346a40d176ea5515392c3b84533b26edd91a1ba95bce5cd31",
+    "development/predict/method/ridge/model.py": "1ec9b1c0c96b9714b6cb994c31983e30d7db9fd0e9203e02d4fd67c6763c3332",
+    "development/predict/run.py": "6402619fd8af7bf00ab587d802ade11b6e7c010cce396f199e03395de7ec7dba",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/artifacts.py": "673d9f5c7679ccc3757a9a8e4f0a863b902371d7571d0236e6886c371bd63f5a",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/dataset.py": "0097c9d8d75ed946cccaa81e4a0dd1d8bb307c2f93c9a3e975b827fb8c69c731",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/features.py": "c0dd4fb02524522a9b68868690d2a65c78406335ff5b7a501bcb16eb7842ce96",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/labels.py": "e5131d9142e3c51af2bb9823bdf3d8511df5d01b6a58a8bd5aaec7aba3744ec3",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/market.py": "2b2665209d7d58e0d312bc3d140a28772fa42e2ecca53c8961aa59ebe510da73",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/metrics.py": "a41228213dc1d931b7f94ede54abecf5c56c83634677934639a2f6641e0aff32",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/p0.py": "922caba3368ba96b4eef036ac3f68652c5396b653b8dab728be618a93086044d",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/prediction_evaluation.py": "ba52af75f1c7d1570d6d761578cf8f901dcbd3a58cb16fde6b909d5b8e199b0f",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/preprocessing.py": "17005e20232aa9a5020ac4e40a1ac522f1d222dec2322c613b540de148fe9666",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/resources.py": "f2ea2cbcf41fec74ff53c3bc5a9ff89440d6ece8742ce1c31140baa4637887fa",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/statistics.py": "a7a6cef0d9c5f7062f1d1f2eed4f664f9dc872cdd02945a41d165a00f8d30b2f",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/training.py": "2e67bb40b4e6f1f3d359400a9cc4be2cb96c99f3762946e4f55355254ce481d9",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/validation.py": "f28c03655764d1f8cf8e1f2bf897eacd7dccdbe17197b8865881b09aa48edc58",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/method/mlp/model.py": "95f0a21854a078d1169376525c8708add64b3769ba97bd25ae5c9f7a7b04dbd2",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/method/oracle_executor/experiment.py": "894702432cb8c9678b152bdb094493d3a4fda34ab859a0b44e5392bc7315265f",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/method/oracle_executor/report.py": "e8604897642bf86346a40d176ea5515392c3b84533b26edd91a1ba95bce5cd31",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/method/ridge/model.py": "1ec9b1c0c96b9714b6cb994c31983e30d7db9fd0e9203e02d4fd67c6763c3332",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/run.py": "9288dd75309bc4fca789fb80ab5366893f9c9704ab199dd8990e4b051576a86e",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/tests/test_experiments.py": "0e0dbe2a4d4d9c04e80137daefa93d1a95e5f2c9011a32739e334369159c9b9f",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/tests/test_p0.py": "3ca3a1f0806d81650e127f3ae53647b908cd0aeedcaba00b98a0e453a34636d4",
+    "development/predict/tests/test_experiments.py": "2ed2a6a7e699de4874d9fb122519cca7bed42e609f3db149b242a6d8fa57a61c",
+    "development/predict/tests/test_p0.py": "3ca3a1f0806d81650e127f3ae53647b908cd0aeedcaba00b98a0e453a34636d4"
+  },
+  "config_fingerprint": "38f1580bf0d78e18b4d371af48a61443899226354af0b0deec4bd84d5b53e319"
+}

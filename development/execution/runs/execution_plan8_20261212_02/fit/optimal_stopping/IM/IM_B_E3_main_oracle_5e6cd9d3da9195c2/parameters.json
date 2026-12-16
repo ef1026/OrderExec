@@ -1,0 +1,21 @@
+{
+  "config_sha256": "5a3698993ed9805d11f5bc923da3eb16bdd3bd9719f4bfeee9f5618b9f749343",
+  "decay": null,
+  "epochs": null,
+  "fit_id": "IM_B_E3_main_oracle_5e6cd9d3da9195c2",
+  "folder": "fit/optimal_stopping/IM/IM_B_E3_main_oracle_5e6cd9d3da9195c2",
+  "historical": false,
+  "input_group": "E5",
+  "method": "optimal_stopping",
+  "method_id": "E3",
+  "parameters": {},
+  "policy_seed": null,
+  "predictor_id": null,
+  "predictor_seed": null,
+  "registered_decay": null,
+  "scheme": "B",
+  "source": "oracle",
+  "source_kind": "oracle",
+  "symbol": "IM",
+  "variant": "main"
+}

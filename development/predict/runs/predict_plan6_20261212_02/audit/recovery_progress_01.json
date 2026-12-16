@@ -1,0 +1,290 @@
+{
+  "time_ns": 1797045871169506080,
+  "passed": true,
+  "prior_verified_groups": 28,
+  "new_verified_groups": {
+    "6c599ac9e6b77de143a8a5d7": {
+      "family": "mlp",
+      "symbol": "IM",
+      "receipt_sha256": "4bcfc5cb881020a991ccedc75b18dc051ec316e21a00e96325bb3750fd0dbacc"
+    }
+  },
+  "total_verified_groups": 29,
+  "preserved_committed_manifests": 3983,
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "latest_resource_observation": {
+    "time_ns": 1797045858444073188,
+    "pending": 4262,
+    "active": [
+      "d438c8f00ca1f292d98a5236",
+      "e8c1103d90ff5986517c0a69",
+      "50a989b417ff39de0e8ae8f9",
+      "69c62ab0da45424b4800b240",
+      "385a551c25f6c19fd2065392",
+      "d1c5b63d76340654357ff912",
+      "aa4c8efda2dfe7da8a53bde5",
+      "50a4ec781fd9ebef7d32b392"
+    ],
+    "failures": 0,
+    "physical_gpu_assignment": {
+      "d438c8f00ca1f292d98a5236": null,
+      "e8c1103d90ff5986517c0a69": 6,
+      "50a989b417ff39de0e8ae8f9": null,
+      "69c62ab0da45424b4800b240": null,
+      "385a551c25f6c19fd2065392": 6,
+      "d1c5b63d76340654357ff912": null,
+      "aa4c8efda2dfe7da8a53bde5": 2,
+      "50a4ec781fd9ebef7d32b392": 2
+    },
+    "gpu_headroom_ok": {
+      "6": true,
+      "2": true
+    },
+    "worker_cpu_affinity": {
+      "d438c8f00ca1f292d98a5236": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "e8c1103d90ff5986517c0a69": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "50a989b417ff39de0e8ae8f9": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "69c62ab0da45424b4800b240": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "385a551c25f6c19fd2065392": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "d1c5b63d76340654357ff912": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "aa4c8efda2dfe7da8a53bde5": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "50a4ec781fd9ebef7d32b392": [
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "host_available_bytes": 393162469376,
+    "ram_reserved_bytes": 120259084288,
+    "data1_free_bytes": 69907779584,
+    "archive_free_bytes": 69907779584,
+    "observations": {
+      "sample_time_ns": 1797045858198603904,
+      "workers": {
+        "d438c8f00ca1f292d98a5236": {
+          "pid": 745001,
+          "start_ticks": 447109729,
+          "cpu_user_ticks": 127270,
+          "cpu_system_ticks": 95,
+          "clock_ticks_per_second": 100,
+          "rss_bytes": 1765629952,
+          "threads": 10,
+          "read_bytes": 0,
+          "write_bytes": 40960,
+          "read_chars": 1861959385,
+          "write_chars": 36152
+        },
+        "e8c1103d90ff5986517c0a69": {
+          "pid": 745002,
+          "start_ticks": 447109729,
+          "cpu_user_ticks": 31379,
+          "cpu_system_ticks": 1169,
+          "clock_ticks_per_second": 100,
+          "rss_bytes": 3383070720,
+          "threads": 11,
+          "read_bytes": 0,
+          "write_bytes": 2297856,
+          "read_chars": 16773100182,
+          "write_chars": 2029279
+        },
+        "50a989b417ff39de0e8ae8f9": {
+          "pid": 745003,
+          "start_ticks": 447109729,
+          "cpu_user_ticks": 124516,
+          "cpu_system_ticks": 147,
+          "clock_ticks_per_second": 100,
+          "rss_bytes": 1555247104,
+          "threads": 10,
+          "read_bytes": 0,
+          "write_bytes": 3481600,
+          "read_chars": 3616731454,
+          "write_chars": 3453070
+        },
+        "69c62ab0da45424b4800b240": {
+          "pid": 745004,
+          "start_ticks": 447109730,
+          "cpu_user_ticks": 120472,
+          "cpu_system_ticks": 157,
+          "clock_ticks_per_second": 100,
+          "rss_bytes": 1043652608,
+          "threads": 10,
+          "read_bytes": 0,
+          "write_bytes": 4296704,
+          "read_chars": 5499894491,
+          "write_chars": 4245949
+        },
+        "385a551c25f6c19fd2065392": {
+          "pid": 745005,
+          "start_ticks": 447109730,
+          "cpu_user_ticks": 32080,
+          "cpu_system_ticks": 453,
+          "clock_ticks_per_second": 100,
+          "rss_bytes": 2427310080,
+          "threads": 11,
+          "read_bytes": 0,
+          "write_bytes": 53248,
+          "read_chars": 10064890894,
+          "write_chars": 45053
+        },
+        "d1c5b63d76340654357ff912": {
+          "pid": 745007,
+          "start_ticks": 447109730,
+          "cpu_user_ticks": 121139,
+          "cpu_system_ticks": 113,
+          "clock_ticks_per_second": 100,
+          "rss_bytes": 1377820672,
+          "threads": 10,
+          "read_bytes": 69632,
+          "write_bytes": 40960,
+          "read_chars": 1824615981,
+          "write_chars": 36152
+        },
+        "aa4c8efda2dfe7da8a53bde5": {
+          "pid": 745008,
+          "start_ticks": 447109730,
+          "cpu_user_ticks": 31300,
+          "cpu_system_ticks": 1249,
+          "clock_ticks_per_second": 100,
+          "rss_bytes": 2334957568,
+          "threads": 8,
+          "read_bytes": 0,
+          "write_bytes": 1822720,
+          "read_chars": 45905955547,
+          "write_chars": 1594152
+        },
+        "50a4ec781fd9ebef7d32b392": {
+          "pid": 771685,
+          "start_ticks": 447140394,
+          "cpu_user_ticks": 1731,
+          "cpu_system_ticks": 140,
+          "clock_ticks_per_second": 100,
+          "rss_bytes": 1769324544,
+          "threads": 8,
+          "read_bytes": 0,
+          "write_bytes": 53248,
+          "read_chars": 2072051401,
+          "write_chars": 43549
+        }
+      },
+      "worker_rss_sum_bytes": 15657013248,
+      "host_load_average": [
+        38.9228515625,
+        36.9296875,
+        36.892578125
+      ],
+      "host_logical_cpus": 256,
+      "gpu_values_describe_shared_devices_not_only_our_workers": true,
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-8b0a2b55-56d6-bbef-99c6-38dc77458fc9",
+          "name": "NVIDIA GPU",
+          "used_bytes": 56661901312,
+          "total_bytes": 76981207040,
+          "compute_utilization_percent": 16,
+          "memory_utilization_percent": 3
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-e11dff07-2f28-5e83-ec16-2ac5ecafc4cb",
+          "name": "NVIDIA GPU",
+          "used_bytes": 67981279232,
+          "total_bytes": 76981207040,
+          "compute_utilization_percent": 100,
+          "memory_utilization_percent": 7
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-6e894427-e2c5-c4cf-2f51-43dde1a51885",
+          "name": "NVIDIA GPU",
+          "used_bytes": 10203693056,
+          "total_bytes": 76981207040,
+          "compute_utilization_percent": 2,
+          "memory_utilization_percent": 0
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-20bcc614-5fa3-e59c-e958-7fc2d690a096",
+          "name": "NVIDIA GPU",
+          "used_bytes": 9067036672,
+          "total_bytes": 76981207040,
+          "compute_utilization_percent": 0,
+          "memory_utilization_percent": 0
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-919f97bf-9254-4b81-300a-7263479b5157",
+          "name": "NVIDIA GPU",
+          "used_bytes": 67983376384,
+          "total_bytes": 76981207040,
+          "compute_utilization_percent": 100,
+          "memory_utilization_percent": 3
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-82d9aa0b-49f7-c5ac-33c0-322b7fb8e2f6",
+          "name": "NVIDIA GPU",
+          "used_bytes": 67985473536,
+          "total_bytes": 76981207040,
+          "compute_utilization_percent": 56,
+          "memory_utilization_percent": 4
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-6029b115-a860-4663-e01c-a3d3a06ebf7f",
+          "name": "NVIDIA GPU",
+          "used_bytes": 1745879040,
+          "total_bytes": 76981207040,
+          "compute_utilization_percent": 20,
+          "memory_utilization_percent": 8
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-72f3adf2-9ef9-660f-25ea-78474f5a0809",
+          "name": "NVIDIA GPU",
+          "used_bytes": 68116545536,
+          "total_bytes": 76981207040,
+          "compute_utilization_percent": 100,
+          "memory_utilization_percent": 1
+        }
+      ]
+    }
+  },
+  "all_experiments_complete": false
+}

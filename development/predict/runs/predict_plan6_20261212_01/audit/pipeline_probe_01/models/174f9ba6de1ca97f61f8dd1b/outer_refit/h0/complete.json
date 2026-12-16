@@ -1,0 +1,91 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "IM",
+      "family": "xgboost",
+      "pack": "P2",
+      "mode": "T3",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "outer_refit",
+    "horizon_index": 0,
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "91a0f228aa274715d95b8eb689420b69663180f7ed6b7477bc5d32d02cb3e532",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [],
+    "selected": {
+      "classifier": {
+        "rounds": 20,
+        "actual_fits": 1
+      },
+      "up": {
+        "rounds": 15,
+        "actual_fits": 1
+      },
+      "down": {
+        "rounds": 9,
+        "actual_fits": 1
+      }
+    },
+    "device": "cpu",
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model_contract.json": {
+      "bytes": 307,
+      "sha256": "ad8343710f49ada949cf4e79a2450b41e0a935b2424735fd0b6e90b85b3944cb"
+    },
+    "models.joblib": {
+      "bytes": 27616,
+      "sha256": "bae669f7bc83a9ea23d11fc9a129b51d6b3cd7c0e5d3446c054381fa9b83df8d"
+    },
+    "parameters_history.json": {
+      "bytes": 5646,
+      "sha256": "e19b26238e87c5ec989d714f35bf51eba731fa1248551265abbb031990dd909f"
+    },
+    "preprocessing.json": {
+      "bytes": 3415,
+      "sha256": "b9ce4d66a112b3623ad7a26bb52fa66e8fa399ef70414bfe6a2e6c49521460fa"
+    },
+    "reload_probe.npz": {
+      "bytes": 49911,
+      "sha256": "c9946e0397501e2e5690f1567b3b36a55d30cc6931951590678e8835ba0e8524"
+    },
+    "selection.json": {
+      "bytes": 174,
+      "sha256": "13a128f5025404962315cc2735f2e44b519feeac8c4fd10429f14f70662ccd48"
+    }
+  },
+  "selection": {
+    "classifier": {
+      "rounds": 20,
+      "actual_fits": 1
+    },
+    "up": {
+      "rounds": 15,
+      "actual_fits": 1
+    },
+    "down": {
+      "rounds": 9,
+      "actual_fits": 1
+    }
+  },
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 844
+  },
+  "fit_rows": 713,
+  "seconds": 0.11082104220986366,
+  "reload_exact": true
+}

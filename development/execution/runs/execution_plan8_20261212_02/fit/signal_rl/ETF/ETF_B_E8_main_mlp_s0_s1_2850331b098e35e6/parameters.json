@@ -1,0 +1,21 @@
+{
+  "config_sha256": "5a3698993ed9805d11f5bc923da3eb16bdd3bd9719f4bfeee9f5618b9f749343",
+  "decay": 0.6,
+  "epochs": 10,
+  "fit_id": "ETF_B_E8_main_mlp_s0_s1_2850331b098e35e6",
+  "folder": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s0_s1_2850331b098e35e6",
+  "historical": false,
+  "input_group": "E6",
+  "method": "signal_rl",
+  "method_id": "E8",
+  "parameters": {},
+  "policy_seed": 1,
+  "predictor_id": "ce0cbe25220fcee426adf25521c7b12a9fbcc6c8364dfa2c89126d52ad7d8b0a",
+  "predictor_seed": 0,
+  "registered_decay": 0.6,
+  "scheme": "B",
+  "source": "mlp_s0",
+  "source_kind": "mlp",
+  "symbol": "ETF",
+  "variant": "main"
+}

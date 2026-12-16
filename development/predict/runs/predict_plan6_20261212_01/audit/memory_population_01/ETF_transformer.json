@@ -1,0 +1,24 @@
+{
+  "task": {
+    "symbol": "ETF",
+    "family": "transformer",
+    "pack": "P2",
+    "mode": "T2",
+    "horizon": null
+  },
+  "training_days": 469,
+  "training_rows": 869104,
+  "prepared_array_bytes": {
+    "x": 431075584,
+    "y": 41716992,
+    "valid": 5214624,
+    "weight": 6952832,
+    "sequence": 2044132608
+  },
+  "parameter_updates": 0,
+  "used_for_selection": false,
+  "original_IQR_rule_unchanged": true,
+  "forward_backward_batch": 256,
+  "seconds": 51.61293244548142,
+  "peak_process_rss_bytes": 19976552448
+}

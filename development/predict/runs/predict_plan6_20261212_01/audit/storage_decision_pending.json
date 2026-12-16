@@ -1,0 +1,11 @@
+{
+  "status": "awaiting_writable_overflow_path",
+  "requested_path": "/data2/user/OrderExec_plan6",
+  "data2_available_bytes_reported": 1125616328704,
+  "reason": "/data_cfs failed real file creation; /data2 root is not writable to user and sudo -n requires password",
+  "user_question_sent": true,
+  "data1_still_preferred": true,
+  "data1_free_floor_bytes": 10737418240,
+  "existing_data_may_be_deleted": false,
+  "measurements_continue_on_data1": true
+}

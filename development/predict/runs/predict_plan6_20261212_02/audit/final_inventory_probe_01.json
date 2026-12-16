@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "development_models_used_only": true,
+  "model_groups": [
+    {
+      "task_id": "ce87107eb257fb9f6fd7ff73",
+      "family": "lightgbm",
+      "stage": "inner_fit",
+      "members_checked": 6,
+      "actual_fits": 6
+    },
+    {
+      "task_id": "ce87107eb257fb9f6fd7ff73",
+      "family": "lightgbm",
+      "stage": "outer_refit",
+      "members_checked": 6,
+      "actual_fits": 6
+    },
+    {
+      "task_id": "27d2a8851734bc9f47b84e67",
+      "family": "catboost",
+      "stage": "inner_fit",
+      "members_checked": 6,
+      "actual_fits": 6
+    },
+    {
+      "task_id": "27d2a8851734bc9f47b84e67",
+      "family": "catboost",
+      "stage": "outer_refit",
+      "members_checked": 6,
+      "actual_fits": 6
+    },
+    {
+      "task_id": "a314d5ecb75b6bb1ac0e3766",
+      "family": "xgboost",
+      "stage": "inner_fit",
+      "members_checked": 6,
+      "actual_fits": 6
+    },
+    {
+      "task_id": "a314d5ecb75b6bb1ac0e3766",
+      "family": "xgboost",
+      "stage": "outer_refit",
+      "members_checked": 6,
+      "actual_fits": 6
+    },
+    {
+      "task_id": "237110d0cf462e4e7a5f0afd",
+      "family": "residual_mlp",
+      "stage": "inner_fit",
+      "members_checked": 6,
+      "actual_fits": 6
+    },
+    {
+      "task_id": "237110d0cf462e4e7a5f0afd",
+      "family": "residual_mlp",
+      "stage": "outer_refit",
+      "members_checked": 6,
+      "actual_fits": 6
+    }
+  ],
+  "members_checked": 48,
+  "incomplete_run_guard": "Final model inventory requires all 4299 development receipts",
+  "final_period_metrics_read": false,
+  "new_fits": 0,
+  "all_experiments_complete": false,
+  "exporter_sha256": "0860c60b9e74a580403b4292223f4ea2be059cefa516c43566a2c21a3192d86a"
+}

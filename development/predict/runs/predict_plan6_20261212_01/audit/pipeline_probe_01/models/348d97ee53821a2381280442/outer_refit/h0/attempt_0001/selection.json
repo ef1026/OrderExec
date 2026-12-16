@@ -1,0 +1,9 @@
+{
+  "ridge": {
+    "identity": {
+      "kind": "fixed",
+      "alpha": 20.0
+    },
+    "actual_fits": 1
+  }
+}

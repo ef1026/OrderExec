@@ -1,0 +1,11 @@
+{
+  "task_id": "174f9ba6de1ca97f61f8dd1b",
+  "family": "xgboost",
+  "mode": "T3",
+  "symbol": "IM",
+  "seconds": 2.5777203254401684,
+  "worker_peak_rss_bytes": 845185024,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

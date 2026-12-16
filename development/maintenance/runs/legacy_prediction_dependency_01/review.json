@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "source_sha256": {
+    "development/execution/model_run.py": "14b2122d49aa89b7041a7d291b1e617574cc31a9af04bbb2cf44a020dd73ab8d",
+    "development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_04/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_04/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_05/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_05/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_07/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_07/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_03/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_03/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_08/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_08/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_06/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/predict_plan6_20261212_01/audit/unit_06/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/execution/runs/model_signal_twap_20261206_01/source/development/execution/model_run.py": "14b2122d49aa89b7041a7d291b1e617574cc31a9af04bbb2cf44a020dd73ab8d",
+    "development/execution/runs/model_signal_twap_20261206_01/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/execution/runs/model_signal_twap_20261206_01/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/execution/runs/local_signal_sweep_20261211_01/source/development/execution/model_run.py": "14b2122d49aa89b7041a7d291b1e617574cc31a9af04bbb2cf44a020dd73ab8d",
+    "development/execution/runs/local_signal_sweep_20261211_01/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/execution/runs/local_signal_sweep_20261211_01/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/execution/runs/joint_signal_sweep_20261206_01/source/development/execution/model_run.py": "14b2122d49aa89b7041a7d291b1e617574cc31a9af04bbb2cf44a020dd73ab8d",
+    "development/execution/runs/joint_signal_sweep_20261206_01/source/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/execution/runs/joint_signal_sweep_20261206_01/source/development/predict/method/model_executor/verification.py": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "development/predict/common/prediction_evaluation.py": "ba52af75f1c7d1570d6d761578cf8f901dcbd3a58cb16fde6b909d5b8e199b0f",
+    "development/predict/common/plan6_legacy.py": "850ce4f169a07beb30dcfc8f87d4b01c7a9bed873160cca8811940af42e530b5",
+    "development/report/audit_plan6_core_delivery.py": "1bd0af728b41d9d82a28d46f02427b93c1f1c9e22a8a455a1bebfa1527c258cb"
+  },
+  "search_sha256": "2c8c80bbfa25d289083adfa6af5ba47174a4a0df573202ad9b2a9a0be020415c",
+  "unresolved_current_dependencies": [],
+  "classification": {
+    "first_validation_day_retained": [
+      "development/execution/model_run.py::reproduce",
+      "development/predict/method/model_executor/verification.py::verify"
+    ],
+    "retained_statistics_only": [
+      "development/predict/common/prediction_evaluation.py::collect"
+    ],
+    "requires_explicit_reconstruction_before_full_original_audit": [
+      "development/predict/common/reporting.py::audit"
+    ],
+    "new_predictions_from_protected_models_and_raw_data": [
+      "development/predict/common/plan6_legacy.py"
+    ],
+    "protected_execution_parents_and_caches_unchanged": true
+  },
+  "original_full_file_audit_remains_strict": true,
+  "old_manifests_unchanged": true,
+  "reader_check_required_immediately_before_deletion": true
+}

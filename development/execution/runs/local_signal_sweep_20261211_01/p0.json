@@ -1,0 +1,12 @@
+{
+  "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+  "strategies": 4052,
+  "models": 8,
+  "training_runs": 0,
+  "source_run": "development/execution/runs/joint_signal_sweep_20261206_01",
+  "free_bytes": 126082568192,
+  "sample_dates": [
+    "2025-07-01",
+    "2025-12-31"
+  ]
+}

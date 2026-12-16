@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "report_sha256": "f0fc14803bddf9623288280e649b34c71f5a7f50f26a241cda708f4a97986a0e",
+  "inspected_figures": {
+    "report4_mean_joint_signal_sweep_20261206_01.png": "cffe5269458cce21340554b89dbbc761d29b94df6c4bd3e4f9a9de1a75c2faf4",
+    "report4_gain_joint_signal_sweep_20261206_01.png": "a51b5ef2fc58dff367a4716d919de630fd93782299c6dcf1137b904764424507",
+    "report4_grid_E3_ridge_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": "a86570bbc4d8b414ab9f5bc68bd6c75986d59b7be7492982eb2c68b57aaaae93",
+    "report4_unfilled_joint_signal_sweep_20261206_01.png": "17efd8f086562ecfe22e2f52c6e5e338cd1c5d07188cdb785c05cee0be91091b",
+    "report4_monthly_joint_signal_sweep_20261206_01.png": "895123d38aa593229bbf8abbeb9b562d23d05ef0cd9d44baed7b46ab34f626c1",
+    "report4_behavior_joint_signal_sweep_20261206_01.png": "60d7fcb87fd1498325f3246a9d6a60977eb2647002b50783d57b06d002725788",
+    "report4_grid_oracle_oracle_evaluation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": "cabaf101df1ee4bbab7934bfbb7295c2c36d984aec75550ad42b2c98bf072472",
+    "report4_completion_joint_signal_sweep_20261206_01.png": "d314d879cd5ed9d7ab630df216f820cb79ecc58f2ab68399569b598209295d74"
+  },
+  "all_image_count": 61,
+  "image_dimensions": {
+    "report4_grid_E3_ridge_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_ridge_validation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_ridge_validation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_ridge_validation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_ridge_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_ridge_evaluation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_ridge_evaluation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_ridge_evaluation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_ridge_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_ridge_validation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_ridge_validation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_ridge_validation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_ridge_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_ridge_evaluation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_ridge_evaluation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_ridge_evaluation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_validation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_validation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_validation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_evaluation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_evaluation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_evaluation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_validation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_validation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_validation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_evaluation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_evaluation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_evaluation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_oracle_oracle_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_oracle_oracle_validation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_oracle_oracle_validation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_oracle_oracle_validation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_oracle_oracle_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_oracle_oracle_evaluation_cvar_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_oracle_oracle_evaluation_completion_delta_pp_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_oracle_oracle_evaluation_unfilled_reduction_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_seed0_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_seed0_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_seed1_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_seed1_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_seed2_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E3_mlp_seed2_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_seed0_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_seed0_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_seed1_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_seed1_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_seed2_validation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_grid_E5_mlp_seed2_evaluation_saving_bps_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1395
+    ],
+    "report4_mean_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1240
+    ],
+    "report4_tail_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1240
+    ],
+    "report4_completion_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1240
+    ],
+    "report4_unfilled_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1240
+    ],
+    "report4_gain_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1240
+    ],
+    "report4_oracle_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1240
+    ],
+    "report4_ab_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1240
+    ],
+    "report4_behavior_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1705
+    ],
+    "report4_monthly_joint_signal_sweep_20261206_01.png": [
+      1860,
+      1240
+    ]
+  },
+  "notes": "Visual sampling of eight listed figures covered bar charts, paired intervals, heatmaps, missing candidates, monthly curves and behavior metrics. Final behavior and completion figures inspected after last render; all 61 PNG hashes and image decoding, all local report links, selection lock and report1-3 hashes verified. Numerical audit is recorded separately."
+}

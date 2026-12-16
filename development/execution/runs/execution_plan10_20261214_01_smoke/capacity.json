@@ -1,0 +1,15 @@
+{
+  "chosen": 64,
+  "input": {
+    "key": "db9fdd586a49e84d01cfd80fb62a0baee3d8b676320b85db87bb3c00261284ad",
+    "seconds": 25.66927952785045,
+    "signals": "c37323f0d129bd3f86fe3312fa539948c6cbdc3161e98020583758102ed129ff"
+  },
+  "rates": {
+    "48": 28848.55951506028,
+    "64": 33844.38609767061,
+    "80": 36844.8463238045
+  },
+  "serial_equal": true,
+  "source": "e12ea8bf8e339243c502e56ce1200deb54add1b0c326c949fb8559bf53c8faea"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "d41c0680a0c70c5dfd47019c",
+  "family": "transformer",
+  "mode": "T2",
+  "symbol": "IM",
+  "seconds": 1.2707100845873356,
+  "worker_peak_rss_bytes": 2351083520,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

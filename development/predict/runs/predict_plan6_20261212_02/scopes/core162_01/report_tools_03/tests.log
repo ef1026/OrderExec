@@ -1,0 +1,22 @@
+test_effective_weight_decay_overrides_defaults_and_dropout_zero_is_explicit (development.predict.tests.test_plan6_core_report.CoreReport.test_effective_weight_decay_overrides_defaults_and_dropout_zero_is_explicit) ... ok
+test_export_gate_rejects_missing_groups_and_modified_file (development.predict.tests.test_plan6_core_report.CoreReport.test_export_gate_rejects_missing_groups_and_modified_file) ... ok
+test_probability_plot_keeps_six_horizons_and_undefined_bins (development.predict.tests.test_plan6_core_report.CoreReport.test_probability_plot_keeps_six_horizons_and_undefined_bins) ... ok
+test_report_preserves_all_routes_negative_results_and_undefined_intervals (development.predict.tests.test_plan6_core_report.CoreReport.test_report_preserves_all_routes_negative_results_and_undefined_intervals) ... ok
+test_supplemental_tasks_are_not_left_in_the_excluded_count (development.predict.tests.test_plan6_core_report.CoreReport.test_supplemental_tasks_are_not_left_in_the_excluded_count) ... ok
+test_coverage_denominators_and_latency_batch_units (development.predict.tests.test_plan6_report_figures.ReportFigureTests.test_coverage_denominators_and_latency_batch_units) ... ok
+test_monthly_negative_improvement_and_missing_month_rejected (development.predict.tests.test_plan6_report_figures.ReportFigureTests.test_monthly_negative_improvement_and_missing_month_rejected) ... ok
+test_negative_improvement_and_undefined_ic_are_preserved (development.predict.tests.test_plan6_report_figures.ReportFigureTests.test_negative_improvement_and_undefined_ic_are_preserved) ... ok
+test_quantile_units_and_probability_undefined_bins (development.predict.tests.test_plan6_report_figures.ReportFigureTests.test_quantile_units_and_probability_undefined_bins) ... ok
+test_seed_rmse_is_not_recomputed_and_input_unchanged (development.predict.tests.test_plan6_report_figures.ReportFigureTests.test_seed_rmse_is_not_recomputed_and_input_unchanged) ... ok
+test_each_historical_rule_must_hold (development.predict.tests.test_plan6_acceptance.AcceptanceTests.test_each_historical_rule_must_hold) ... ok
+test_key_horizon_boundary_and_seed_variation_are_separate (development.predict.tests.test_plan6_acceptance.AcceptanceTests.test_key_horizon_boundary_and_seed_variation_are_separate) ... ok
+test_missing_period_or_fold_is_rejected (development.predict.tests.test_plan6_acceptance.AcceptanceTests.test_missing_period_or_fold_is_rejected) ... ok
+test_ridge_improvement_is_not_claimed_against_zero_or_as_upgrade (development.predict.tests.test_plan6_acceptance.AcceptanceTests.test_ridge_improvement_is_not_claimed_against_zero_or_as_upgrade) ... ok
+test_all_historical_models_and_raw_bytes_are_protected (development.predict.tests.test_plan6_report_audit.ReportAuditTests.test_all_historical_models_and_raw_bytes_are_protected) ... ok
+test_csv_requires_all_original_rows_and_undefined_cells (development.predict.tests.test_plan6_report_audit.ReportAuditTests.test_csv_requires_all_original_rows_and_undefined_cells) ... ok
+test_latency_child_artifact_is_rechecked_not_just_parent_receipt (development.predict.tests.test_plan6_report_audit.ReportAuditTests.test_latency_child_artifact_is_rechecked_not_just_parent_receipt) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 2.851s
+
+OK

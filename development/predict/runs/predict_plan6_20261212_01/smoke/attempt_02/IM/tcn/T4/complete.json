@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "family": "tcn",
+    "mode": "T4",
+    "symbol": "IM",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "device": "cuda:0",
+    "config": "A",
+    "seed": 0,
+    "stage": "smoke",
+    "maximum_epochs": 2,
+    "maximum_trees_or_rounds": 20
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model.pt": {
+      "bytes": 155185,
+      "sha256": "6a24652cceea0c39c8fe732ef1eefba237f6d6de3200acaa6f414c08abc66998"
+    },
+    "parameters_history.json": {
+      "bytes": 6049,
+      "sha256": "d1a65a71d7d855c0e0af7d9a6336b1de290e5d307a355d3dfda6ac993e77e40e"
+    },
+    "preprocessing.json": {
+      "bytes": 12803,
+      "sha256": "e41ca239d8296a75eb1a8378eafdf062a09bc8c9d70b6f5219902bae5c000b5e"
+    },
+    "probe_predictions.npz": {
+      "bytes": 6452,
+      "sha256": "0d10068a62c07964f2b3ca160baf89e18bcd94d0cf2dd5b5dfcc15dfc1943a21"
+    }
+  },
+  "passed": true,
+  "symbol": "IM",
+  "family": "tcn",
+  "mode": "T4",
+  "training_rows": 713,
+  "seconds": 0.8503975756466389,
+  "worker_lifetime_peak_rss_bytes": 2197254144,
+  "validation_reuses_training_dates": true,
+  "used_for_selection": false,
+  "physical_cuda_visible_devices": "6"
+}

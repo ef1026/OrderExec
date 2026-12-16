@@ -1,0 +1,209 @@
+{
+  "runtime_sha256": "4c3c32529c30022272090e99d3a0a2016496671bd64782fb31de9a49588a0c4a",
+  "settings": {
+    "original_registry_sha256": "fe1e23a3345721299a008406c91b2e60e9b2fd5ae289995cfa63191820c305cf",
+    "core_registry_sha256": "328b3c5d03c58b4c0d233a88a1e9368f5d479ac985cc55dad8051e2be455cd18",
+    "gpu_slots_per_device": 4,
+    "ram_budget_bytes": 240518168576,
+    "admission_overrides": {
+      "cpu_workers": 16,
+      "task_ram_reservation_bytes": {
+        "table": 6442450944,
+        "sequence_or_flat": 21474836480
+      },
+      "task_write_reservation_bytes": {
+        "forest": 4294967296,
+        "other": 2147483648
+      },
+      "final_preparation_reservation_bytes": 0
+    },
+    "evidence": [
+      {
+        "path": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/scheduler_tests_01/complete.json",
+        "sha256": "e7fd60e0bc4fb495bc4c1078a7a5e59b80e713ab893b410377abaa51ae59b4fd"
+      },
+      {
+        "path": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/scheduler_tests_02/complete.json",
+        "sha256": "e7fd60e0bc4fb495bc4c1078a7a5e59b80e713ab893b410377abaa51ae59b4fd"
+      },
+      {
+        "path": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/gpu_concurrency_02/complete.json",
+        "sha256": "74ef5964db6f9bd9d64f4a28ff3825b0ef86c2fa06e75f955dcab9cba6b106e0"
+      },
+      {
+        "path": "development/predict/runs/predict_plan6_20261212_01/audit/memory_population_01/complete.json",
+        "sha256": "7bfde2bfd9e212975873fc68407492dd827abfb6cfdb6335305e91b0a1038d65"
+      }
+    ],
+    "staged_expansion_target": {
+      "cpu_workers": 16,
+      "gpu_slots_per_device": 4
+    },
+    "scientific_worker_settings_changed": false,
+    "change": "Target 24 slots; preserve reservations of already-running tasks. New P2/A tasks use measured 6/20 GiB RAM reserves. Host/GPU 20% headroom and data1 write reservations still gate every dispatch.",
+    "host_memory_at_revision": {
+      "MemTotal": 797795262464,
+      "MemAvailable": 390309183488
+    }
+  },
+  "active_tasks_preserved": [
+    "473f42e972a4c461258860f8",
+    "107c90b9718d6e25fa7c417c",
+    "a88738801dc74dbd730ba47e",
+    "058399cd7803f27629edb94a",
+    "98f6ccdc1c5a9bd1a6294bfd",
+    "998ae1412730b2ee35d3c5ad",
+    "a38be03c936232a4c552680e",
+    "86e8feb782f03931c40ed54e",
+    "6a575ad36c0f37604f127e02",
+    "4ff7e54079500a1c0ab02b96",
+    "724d0b9ff4601598ac5dc35d",
+    "13b959b858d717de7d6fd9f1"
+  ],
+  "worker_cpu_slots": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9,
+      10,
+      11
+    ],
+    [
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      16,
+      17,
+      18,
+      19
+    ],
+    [
+      20,
+      21,
+      22,
+      23
+    ],
+    [
+      24,
+      25,
+      26,
+      27
+    ],
+    [
+      28,
+      29,
+      30,
+      31
+    ],
+    [
+      32,
+      33,
+      34,
+      35
+    ],
+    [
+      36,
+      37,
+      38,
+      39
+    ],
+    [
+      40,
+      41,
+      42,
+      43
+    ],
+    [
+      44,
+      45,
+      46,
+      47
+    ],
+    [
+      48,
+      49,
+      50,
+      51
+    ],
+    [
+      52,
+      53,
+      54,
+      55
+    ],
+    [
+      56,
+      57,
+      58,
+      59
+    ],
+    [
+      60,
+      61,
+      62,
+      63
+    ],
+    [
+      64,
+      65,
+      66,
+      67
+    ],
+    [
+      68,
+      69,
+      70,
+      71
+    ],
+    [
+      72,
+      73,
+      74,
+      75
+    ],
+    [
+      76,
+      77,
+      78,
+      79
+    ],
+    [
+      80,
+      81,
+      82,
+      83
+    ],
+    [
+      84,
+      85,
+      86,
+      87
+    ],
+    [
+      88,
+      89,
+      90,
+      91
+    ],
+    [
+      92,
+      93,
+      94,
+      95
+    ]
+  ]
+}

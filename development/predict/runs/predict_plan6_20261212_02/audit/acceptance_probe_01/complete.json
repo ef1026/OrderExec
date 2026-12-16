@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "tests": 4,
+  "synthetic_rule_tests_only": true,
+  "final_acceptance_results_created": false,
+  "final_period_metrics_read": false,
+  "new_fits": 0,
+  "new_hypothesis_tests": 0,
+  "incomplete_run_rejected": true,
+  "all_experiments_complete": false,
+  "files": {
+    "export_plan6_acceptance.py": {
+      "sha256": "febf6207bb97a556babd830d196407a6311e20edbe662f903b721f3bb7dcc4c3",
+      "bytes": 9517
+    },
+    "test_plan6_acceptance.py": {
+      "sha256": "cde2dd82500e906a320ffd912cff183927185334f5d3255effaaa1f78ea73143",
+      "bytes": 3505
+    },
+    "tests.txt": {
+      "sha256": "26ad01c788cf5cac453cd1684ec4bcef1a93320a1ff389927f6a4c287b25ed84",
+      "bytes": 788
+    },
+    "guard.txt": {
+      "sha256": "033f3fbd4ab4b1addaac0fb215e4544c1892f8881941f3daa4a2b7630bd54e2f",
+      "bytes": 600
+    }
+  }
+}

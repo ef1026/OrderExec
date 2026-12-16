@@ -1,0 +1,111 @@
+{
+  "task": {
+    "symbol": "IM",
+    "family": "mlp",
+    "pack": "P2",
+    "mode": "T1",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "8258dcebe4c9ba3548f2f27a",
+    "owner_queue": "A",
+    "queues": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "input_dim": 84
+  },
+  "members": {
+    "h0": {
+      "manifest_sha256": "566b5e168c523983c87d80486c1c89811356474d3f0eee62f304504e5b85166f",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 7553,
+        "tree_nodes": 0
+      }
+    },
+    "h1": {
+      "manifest_sha256": "1264afafae0d2ceedb742ff6b6fd14db43ebece8430af6faf04ac4023537c32b",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 7553,
+        "tree_nodes": 0
+      }
+    },
+    "h2": {
+      "manifest_sha256": "a362ad186e62212422d3a2d28fafdea0ced1b32912087e6f63715e8ffb096075",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 7553,
+        "tree_nodes": 0
+      }
+    },
+    "h3": {
+      "manifest_sha256": "db750889c5eb46e844a2b9bd9a7091b080a0e1fdceae87000863afaea22a23ca",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 7553,
+        "tree_nodes": 0
+      }
+    },
+    "h4": {
+      "manifest_sha256": "2e45072f0db1f91e4f438581b0dee5a636728878cb7fefb7f29c92aefd318a89",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 7553,
+        "tree_nodes": 0
+      }
+    },
+    "h5": {
+      "manifest_sha256": "0641b2ac4a59f8e3a045663037c4d6d3c92f09e1e0bd5e3820289ab7c1acb3a6",
+      "selection": {
+        "network": {
+          "epochs": 2,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 7553,
+        "tree_nodes": 0
+      }
+    }
+  },
+  "evaluation_std": [
+    5.2535698589204225,
+    6.592356326217303,
+    9.128279605274697,
+    12.813051693669594,
+    18.698564022534665,
+    28.764607950039615
+  ]
+}

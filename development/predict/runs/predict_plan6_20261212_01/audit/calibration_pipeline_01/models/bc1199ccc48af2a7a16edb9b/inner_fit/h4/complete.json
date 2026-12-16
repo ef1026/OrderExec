@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "ETF",
+      "family": "mlp",
+      "pack": "P2",
+      "mode": "T3",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "inner_fit",
+    "horizon_index": 4,
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "438b45735e91a9a27503eff534aca71a10bb56ec3023f272fb7d13f7c223e95e",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "selected": null,
+    "device": "cuda:0",
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model.pt": {
+      "bytes": 43645,
+      "sha256": "380ad91ae2a41b09a856768cfbbdee9254976ac6377f7418b6dcc71e298f220e"
+    },
+    "model_contract.json": {
+      "bytes": 335,
+      "sha256": "256770149e5162cc3d53f437cc35a30e507bd2d037defeb1726aff2579c5521c"
+    },
+    "parameters_history.json": {
+      "bytes": 1738,
+      "sha256": "28a70d97d75357a42de1166f2fc593d62c1153eb8ed7d865ad86122863e2547d"
+    },
+    "preprocessing.json": {
+      "bytes": 16091,
+      "sha256": "e24d51665beff4f27cd20996e14843134b2cd32cee32d8d4eca5c5b27bea68bb"
+    },
+    "reload_probe.npz": {
+      "bytes": 51374,
+      "sha256": "fb85aae895208346275604ac488ea0ca1a85db4fb256ca43dcfb13323a0d990c"
+    },
+    "selection.json": {
+      "bytes": 61,
+      "sha256": "8d9b0c7a04676221adf1a7e29c32503127337b27093fc8eaf5330563793dc82d"
+    }
+  },
+  "selection": {
+    "network": {
+      "epochs": 2,
+      "actual_fits": 1
+    }
+  },
+  "complexity": {
+    "parameter_count": 10245,
+    "tree_nodes": 0
+  },
+  "fit_rows": 2960,
+  "seconds": 0.22741746250540018,
+  "reload_exact": true
+}

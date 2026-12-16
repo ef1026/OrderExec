@@ -1,0 +1,11 @@
+{
+  "purpose": "capacity_only",
+  "forest_tree_count": 400,
+  "uses_validation_or_final_period_scores": false,
+  "write_reservation_bytes": 34359738368,
+  "formal_registry_coverage_credit": false,
+  "horizon_indices": [
+    0,
+    5
+  ]
+}

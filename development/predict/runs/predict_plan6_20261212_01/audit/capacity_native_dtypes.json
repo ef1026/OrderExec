@@ -1,0 +1,242 @@
+{
+  "registry": {
+    "development_groups": 4299,
+    "new_groups_by_queue": {
+      "A": 792,
+      "B": 693,
+      "C": 882,
+      "D": 792,
+      "E": 1089,
+      "flat_control": 24,
+      "ridge_reference": 27
+    },
+    "logical_fit_stages": 8598,
+    "final_groups_maximum": 134
+  },
+  "source": "development/predict/runs/shared/decoupled_20261205_03/prediction_sample_counts.parquet",
+  "assumptions": [
+    "Existing history_valid counts; plan6 feature/label audit still required.",
+    "Prediction payload uses float32: tree float64 storage can double it.",
+    "No compression assumed; no per-model copy of sample keys or labels.",
+    "T3 saves six means, 18 probabilities and 12 amplitudes; T4 saves 18 quantiles.",
+    "Forest size is structural upper estimate before class/label filtering, not a measured forecast.",
+    "Final 134 groups, boosting models, forest leaf-label distributions and temporary files are additional."
+  ],
+  "disk_free_gib": 97.15884017944336,
+  "disk_budget_with_20pct_of_available_reserved_gib": 77.7270721435547,
+  "raw_rows": {
+    "IM": 27220273,
+    "ETF": 5141521
+  },
+  "training_anchor_upper": {
+    "IM": 1176445,
+    "ETF": 1186000
+  },
+  "all_days_shared_max_pack_float32_gib": 12.125548653304577,
+  "all_raw_rows_materialized_sequences_float32_gib": 85.48965373635292,
+  "training_anchor_sequences_once_float32_gib": 5.8059608191251755,
+  "development_prediction_float32_uncompressed_gib": {
+    "inner_valid": 71.27325014770031,
+    "outer_eval": 180.03868431597948
+  },
+  "development_predictions_total_float32_gib": 251.3119344636798,
+  "development_predictions_total_float64_gib": 502.6238689273596,
+  "development_predictions_neural_float32_tree_float64_gib": 363.28389105945826,
+  "forest_node_arrays_structural_upper_gib": 1438.411045074463,
+  "largest_single_training_matrix_float64_gib": 5.63248336315155,
+  "coverage": [
+    {
+      "symbol": "IM",
+      "fold": 1,
+      "stage": "inner_train",
+      "days": 169,
+      "ready": 1663446,
+      "anchor_upper": 333574
+    },
+    {
+      "symbol": "IM",
+      "fold": 1,
+      "stage": "inner_valid",
+      "days": 59,
+      "ready": 594868,
+      "anchor_upper": 115009
+    },
+    {
+      "symbol": "IM",
+      "fold": 1,
+      "stage": "outer_refit",
+      "days": 228,
+      "ready": 2258314,
+      "anchor_upper": 448583
+    },
+    {
+      "symbol": "IM",
+      "fold": 1,
+      "stage": "outer_eval",
+      "days": 124,
+      "ready": 1438300,
+      "anchor_upper": 243862
+    },
+    {
+      "symbol": "IM",
+      "fold": 2,
+      "stage": "inner_train",
+      "days": 292,
+      "ready": 2933306,
+      "anchor_upper": 572734
+    },
+    {
+      "symbol": "IM",
+      "fold": 2,
+      "stage": "inner_valid",
+      "days": 60,
+      "ready": 763308,
+      "anchor_upper": 119711
+    },
+    {
+      "symbol": "IM",
+      "fold": 2,
+      "stage": "outer_refit",
+      "days": 352,
+      "ready": 3696614,
+      "anchor_upper": 692445
+    },
+    {
+      "symbol": "IM",
+      "fold": 2,
+      "stage": "outer_eval",
+      "days": 117,
+      "ready": 2625406,
+      "anchor_upper": 234000
+    },
+    {
+      "symbol": "IM",
+      "fold": 3,
+      "stage": "inner_train",
+      "days": 410,
+      "ready": 5042553,
+      "anchor_upper": 808445
+    },
+    {
+      "symbol": "IM",
+      "fold": 3,
+      "stage": "inner_valid",
+      "days": 59,
+      "ready": 1279467,
+      "anchor_upper": 118000
+    },
+    {
+      "symbol": "IM",
+      "fold": 3,
+      "stage": "outer_refit",
+      "days": 469,
+      "ready": 6322020,
+      "anchor_upper": 926445
+    },
+    {
+      "symbol": "IM",
+      "fold": 3,
+      "stage": "outer_eval",
+      "days": 125,
+      "ready": 2966439,
+      "anchor_upper": 250000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 1,
+      "stage": "inner_train",
+      "days": 169,
+      "ready": 735436,
+      "anchor_upper": 336000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 1,
+      "stage": "inner_valid",
+      "days": 59,
+      "ready": 260057,
+      "anchor_upper": 118000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 1,
+      "stage": "outer_refit",
+      "days": 228,
+      "ready": 995493,
+      "anchor_upper": 454000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 1,
+      "stage": "outer_eval",
+      "days": 124,
+      "ready": 557717,
+      "anchor_upper": 248000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 2,
+      "stage": "inner_train",
+      "days": 292,
+      "ready": 1286516,
+      "anchor_upper": 582000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 2,
+      "stage": "inner_valid",
+      "days": 60,
+      "ready": 266694,
+      "anchor_upper": 120000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 2,
+      "stage": "outer_refit",
+      "days": 352,
+      "ready": 1553210,
+      "anchor_upper": 702000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 2,
+      "stage": "outer_eval",
+      "days": 117,
+      "ready": 531163,
+      "anchor_upper": 234000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 3,
+      "stage": "inner_train",
+      "days": 410,
+      "ready": 1818152,
+      "anchor_upper": 818000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 3,
+      "stage": "inner_valid",
+      "days": 59,
+      "ready": 266221,
+      "anchor_upper": 118000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 3,
+      "stage": "outer_refit",
+      "days": 469,
+      "ready": 2084373,
+      "anchor_upper": 936000
+    },
+    {
+      "symbol": "ETF",
+      "fold": 3,
+      "stage": "outer_eval",
+      "days": 125,
+      "ready": 571917,
+      "anchor_upper": 250000
+    }
+  ],
+  "training_started": false
+}

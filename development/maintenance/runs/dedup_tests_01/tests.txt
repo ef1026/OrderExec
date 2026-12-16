@@ -1,0 +1,11 @@
+test_corrupt_array_is_rejected_before_mutation (development.maintenance.test_deduplicate_datasets.DeduplicateTests.test_corrupt_array_is_rejected_before_mutation) ... ok
+test_preserves_paths_bytes_manifests_and_deduplicates (development.maintenance.test_deduplicate_datasets.DeduplicateTests.test_preserves_paths_bytes_manifests_and_deduplicates) ... ok
+test_read_only_file_passes_full_process_scan (development.maintenance.test_deduplicate_datasets.DeduplicateTests.test_read_only_file_passes_full_process_scan) ... ok
+test_real_open_writer_is_rejected (development.maintenance.test_deduplicate_datasets.DeduplicateTests.test_real_open_writer_is_rejected) ... ok
+test_symlink_is_rejected (development.maintenance.test_deduplicate_datasets.DeduplicateTests.test_symlink_is_rejected) ... ok
+test_writer_veto_preserves_arrays_and_failure_evidence (development.maintenance.test_deduplicate_datasets.DeduplicateTests.test_writer_veto_preserves_arrays_and_failure_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.086s
+
+OK

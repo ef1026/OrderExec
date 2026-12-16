@@ -1,0 +1,14 @@
+{
+  "guard_pid": 1773772,
+  "capacity_parent_pid": 1661752,
+  "source": "scheduling/capacity_guard_01.py",
+  "source_sha256": "bb650fa3fc4c9b758a8263bc19fd57fe9c0999dcc12e05118cb44005234bc453",
+  "poll_seconds": 10,
+  "stop_new_measurement_writes_below_free_bytes": 12884901888,
+  "required_data1_free_floor_bytes": 10737418240,
+  "host_memory_reserve_fraction": 0.2,
+  "scope": "only own current capacity-process children; stops watching when parent exits",
+  "log": "audit/capacity_fit_01/guard_samples.jsonl",
+  "last_observed_data1_free_bytes": 84299120640,
+  "shared_partition_usage_can_change": true
+}

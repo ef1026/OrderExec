@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "family": "gru",
+    "mode": "T0-J",
+    "symbol": "ETF",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "device": "cuda:0",
+    "config": "A",
+    "seed": 0,
+    "stage": "smoke",
+    "maximum_epochs": 2,
+    "maximum_trees_or_rounds": 20
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model.pt": {
+      "bytes": 47729,
+      "sha256": "3f4d6bc13972fa7f96e5d89e4d0140c247bf118dfc193610244a388a671325e1"
+    },
+    "parameters_history.json": {
+      "bytes": 1832,
+      "sha256": "52a1bed8fb8ed6f3bac38a47fbcd125c3edbda9b1626b65ca8e990ca8e69dded"
+    },
+    "preprocessing.json": {
+      "bytes": 19807,
+      "sha256": "3c221447b6d8564d39c51054dddf7369cb7a5763e2b60dafc4c4e6c5492b4522"
+    },
+    "probe_predictions.npz": {
+      "bytes": 6042,
+      "sha256": "b02a6e9d7e5cee7111e5a874015e0d61baf8dd4d5bd66217b8b3b69c70036b61"
+    }
+  },
+  "passed": true,
+  "symbol": "ETF",
+  "family": "gru",
+  "mode": "T0-J",
+  "training_rows": 604,
+  "seconds": 0.3197557954117656,
+  "worker_lifetime_peak_rss_bytes": 2338418688,
+  "validation_reuses_training_dates": true,
+  "used_for_selection": false,
+  "physical_cuda_visible_devices": "6"
+}

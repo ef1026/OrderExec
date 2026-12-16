@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "task_id": "8258dcebe4c9ba3548f2f27a",
+      "family": "mlp",
+      "measurements": 2,
+      "all_repeat_predictions_exact": true
+    },
+    {
+      "task_id": "32335b9ac91cedb37e52e407",
+      "family": "extra_trees",
+      "measurements": 2,
+      "all_repeat_predictions_exact": true
+    },
+    {
+      "task_id": "8e0a053076d5ad45fb5303eb",
+      "family": "gru",
+      "measurements": 2,
+      "all_repeat_predictions_exact": true
+    },
+    {
+      "task_id": "309952a0da09bf3795865d77",
+      "family": "catboost",
+      "measurements": 2,
+      "all_repeat_predictions_exact": true
+    }
+  ],
+  "new_training": 0,
+  "source_model_manifests_unchanged": true
+}

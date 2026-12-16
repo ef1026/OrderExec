@@ -1,0 +1,9 @@
+{
+  "protocol": "plan6_evaluated_weights_v1",
+  "task_id": "845c7daf91accf6008b6138d",
+  "authorization_sha256": "1d42d298767928fed30cc1ed0e28383c102b25d6efecf5490304b729a5d7dadf",
+  "completed_ns": 1797059210201962006,
+  "released_logical_bytes": 5471832,
+  "checkpoint_loadable": false,
+  "retained_evaluation_evidence_verified": true
+}

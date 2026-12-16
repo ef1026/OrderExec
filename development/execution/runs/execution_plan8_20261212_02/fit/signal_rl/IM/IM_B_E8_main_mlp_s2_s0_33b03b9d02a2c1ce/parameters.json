@@ -1,0 +1,21 @@
+{
+  "config_sha256": "5a3698993ed9805d11f5bc923da3eb16bdd3bd9719f4bfeee9f5618b9f749343",
+  "decay": 0.0,
+  "epochs": 10,
+  "fit_id": "IM_B_E8_main_mlp_s2_s0_33b03b9d02a2c1ce",
+  "folder": "fit/signal_rl/IM/IM_B_E8_main_mlp_s2_s0_33b03b9d02a2c1ce",
+  "historical": false,
+  "input_group": "E5",
+  "method": "signal_rl",
+  "method_id": "E8",
+  "parameters": {},
+  "policy_seed": 0,
+  "predictor_id": "ca54be156b372175b38678af0254eb624d9f0db0b1660696ef8254797112df02",
+  "predictor_seed": 2,
+  "registered_decay": 0.0,
+  "scheme": "B",
+  "source": "mlp_s2",
+  "source_kind": "mlp",
+  "symbol": "IM",
+  "variant": "main"
+}

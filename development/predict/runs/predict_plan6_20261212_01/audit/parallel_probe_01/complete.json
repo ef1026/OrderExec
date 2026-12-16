@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "original_workers": {
+    "cpu": 4,
+    "gpu": 1
+  },
+  "new_workers": {
+    "cpu": 1,
+    "gpu": 2
+  },
+  "comparisons": [
+    {
+      "symbol": "IM",
+      "family": "lightgbm",
+      "comparison": "all_8557_validation_predictions_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "catboost",
+      "comparison": "all_8557_validation_predictions_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "xgboost",
+      "comparison": "all_8557_validation_predictions_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "extra_trees",
+      "comparison": "all_8557_validation_predictions_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "random_forest",
+      "comparison": "all_8557_validation_predictions_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "mlp",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "residual_mlp",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "tcn",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "gru",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "lstm",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "IM",
+      "family": "transformer",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "lightgbm",
+      "comparison": "all_4178_validation_predictions_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "catboost",
+      "comparison": "all_4178_validation_predictions_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "xgboost",
+      "comparison": "all_4178_validation_predictions_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "extra_trees",
+      "comparison": "all_4178_validation_predictions_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "random_forest",
+      "comparison": "all_4178_validation_predictions_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "mlp",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "residual_mlp",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "tcn",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "gru",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "lstm",
+      "comparison": "all_neural_state_tensors_exact"
+    },
+    {
+      "symbol": "ETF",
+      "family": "transformer",
+      "comparison": "all_neural_state_tensors_exact"
+    }
+  ],
+  "source": "development/predict/runs/predict_plan6_20261212_01/smoke/attempt_02",
+  "source_receipt_sha256": "8bcbbcc330edc1b1e2fa121063a60841bb7f564d13a467f1d245509800ca0090"
+}

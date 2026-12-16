@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "comparisons": [
+    {
+      "family": "mlp",
+      "symbol": "IM",
+      "physical_gpu": 2,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "residual_mlp",
+      "symbol": "IM",
+      "physical_gpu": 6,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "tcn",
+      "symbol": "IM",
+      "physical_gpu": 2,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "gru",
+      "symbol": "IM",
+      "physical_gpu": 6,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "lstm",
+      "symbol": "IM",
+      "physical_gpu": 2,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "transformer",
+      "symbol": "IM",
+      "physical_gpu": 6,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "mlp",
+      "symbol": "ETF",
+      "physical_gpu": 2,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "residual_mlp",
+      "symbol": "ETF",
+      "physical_gpu": 6,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "tcn",
+      "symbol": "ETF",
+      "physical_gpu": 2,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "gru",
+      "symbol": "ETF",
+      "physical_gpu": 6,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "lstm",
+      "symbol": "ETF",
+      "physical_gpu": 2,
+      "all_state_tensors_exact": true
+    },
+    {
+      "family": "transformer",
+      "symbol": "ETF",
+      "physical_gpu": 6,
+      "all_state_tensors_exact": true
+    }
+  ],
+  "engineering_workers_per_gpu": 2,
+  "alongside_live_core_workers": true,
+  "observations_sha256": "9597b023ae6afb3098d1c8ab1387df3fb086df18d17d9bfb968883c42da3610d",
+  "source_receipt_sha256": "8bcbbcc330edc1b1e2fa121063a60841bb7f564d13a467f1d245509800ca0090",
+  "probe_source_sha256": "c556939d6e30b5f644ee3bed4a98ab7959ee8e7005ff8f8fe491a2eacdf69728",
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "fresh_sequential_references": true,
+  "formal_training_settings_changed": false,
+  "used_for_model_selection": false
+}

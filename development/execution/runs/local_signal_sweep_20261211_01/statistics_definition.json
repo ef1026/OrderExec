@@ -1,0 +1,18 @@
+{
+  "script_sha256": "2594ce2f2b3411f314809a08a154f5808ac67988aa900a60a34c1845fd5f202b",
+  "selection_lock": "69f99df07326f8d5ab68ae7df3eef2cb2e5cb32983313967104e3a7e5253fff0",
+  "bootstrap_source": "5bfa2735614cc45c8239e57242412da0809185b60ca6a001bd8ee491193311ea",
+  "repeats": 2000,
+  "seed": 0,
+  "fields": [
+    "mean_is_bps",
+    "p95_is_bps",
+    "cvar95_is_bps",
+    "completion",
+    "unfilled"
+  ],
+  "test": "expanded resample including unfilled passed",
+  "sign": "strategy minus reference",
+  "primary": "queue",
+  "cross": "same distribution after exact independent parent equality"
+}

@@ -1,0 +1,111 @@
+{
+  "task": {
+    "symbol": "IM",
+    "family": "lightgbm",
+    "pack": "P2",
+    "mode": "T1",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "ce87107eb257fb9f6fd7ff73",
+    "owner_queue": "A",
+    "queues": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "input_dim": 84
+  },
+  "members": {
+    "h0": {
+      "manifest_sha256": "e3d7f505c63d6bf50f7875956d7615c50f1f544d80bf15aac8c8a15eeafec3e5",
+      "selection": {
+        "regression": {
+          "rounds": 1,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 1
+      }
+    },
+    "h1": {
+      "manifest_sha256": "e03fdadad22816e17692898da438cd2d48490c4f3f38492fc4d57869a154f179",
+      "selection": {
+        "regression": {
+          "rounds": 1,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 1
+      }
+    },
+    "h2": {
+      "manifest_sha256": "d0b703b22ed8911c58fbbba939be3c11548005cdca507ca5c478203bdb3342db",
+      "selection": {
+        "regression": {
+          "rounds": 1,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 1
+      }
+    },
+    "h3": {
+      "manifest_sha256": "c6a546a02de941442b413259628ba3b53a6bdc498f8ee98d66a8633786a406c4",
+      "selection": {
+        "regression": {
+          "rounds": 1,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 1
+      }
+    },
+    "h4": {
+      "manifest_sha256": "0fe7d5ae999c900ff4d53c7ca72e22f0011bcda51013633c87acec76b422b1a7",
+      "selection": {
+        "regression": {
+          "rounds": 1,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 1
+      }
+    },
+    "h5": {
+      "manifest_sha256": "2d8f37a825d44a5df60320dae361c4ab9084a56f4cd0fc7bce65032b2221e0d6",
+      "selection": {
+        "regression": {
+          "rounds": 1,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 1
+      }
+    }
+  },
+  "evaluation_std": [
+    5.2535698589204225,
+    6.592356326217303,
+    9.128279605274697,
+    12.813051693669594,
+    18.698564022534665,
+    28.764607950039615
+  ]
+}

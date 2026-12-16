@@ -1,0 +1,21 @@
+{
+  "config_sha256": "5a3698993ed9805d11f5bc923da3eb16bdd3bd9719f4bfeee9f5618b9f749343",
+  "decay": 0.0,
+  "epochs": null,
+  "fit_id": "IM_B_E4_main_mlp_s1_6e29ac0ac1cd99ec",
+  "folder": "fit/discrete_dp/IM/IM_B_E4_main_mlp_s1_6e29ac0ac1cd99ec",
+  "historical": false,
+  "input_group": "E5",
+  "method": "discrete_dp",
+  "method_id": "E4",
+  "parameters": {},
+  "policy_seed": null,
+  "predictor_id": "b712d05edcbc045b5389c025f0c2d1eaf7a330bf385ca8a0001b410c9866f1d4",
+  "predictor_seed": 1,
+  "registered_decay": 0.0,
+  "scheme": "B",
+  "source": "mlp_s1",
+  "source_kind": "mlp",
+  "symbol": "IM",
+  "variant": "main"
+}

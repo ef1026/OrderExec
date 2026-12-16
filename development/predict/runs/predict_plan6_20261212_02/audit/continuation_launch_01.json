@@ -1,0 +1,6 @@
+{
+  "pid": 4119996,
+  "script_sha256": "4fa03f7687faf8eddeea701d979a006812e777dc85767f018fbfc914731b247b",
+  "existing_training_restarted": false,
+  "waits_for_verified_development_completion": true
+}

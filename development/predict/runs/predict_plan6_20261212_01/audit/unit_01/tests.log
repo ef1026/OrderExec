@@ -1,0 +1,30 @@
+test_cross_lag_staleness_and_level_one_only (test_plan6_features.FeatureContract.test_cross_lag_staleness_and_level_one_only) ... ok
+test_f0_exact_and_dimensions (test_plan6_features.FeatureContract.test_f0_exact_and_dimensions) ... ok
+test_gaps_contract_and_bad_book_restart_history (test_plan6_features.FeatureContract.test_gaps_contract_and_bad_book_restart_history) ... ok
+test_path_window_includes_entry_event_excludes_left_endpoint (test_plan6_features.FeatureContract.test_path_window_includes_entry_event_excludes_left_endpoint) ... ok
+test_prefix_invariance_and_sequence_shapes (test_plan6_features.FeatureContract.test_prefix_invariance_and_sequence_shapes) ... ok
+test_sequence_zero_trades_does_not_mask_ofi (test_plan6_features.FeatureContract.test_sequence_zero_trades_does_not_mask_ofi) ... ok
+test_trade_reset_missing_and_normal_zero_have_distinct_observation_masks (test_plan6_features.FeatureContract.test_trade_reset_missing_and_normal_zero_have_distinct_observation_masks) ... ok
+test_vwap_multiplier_and_lot (test_plan6_features.FeatureContract.test_vwap_multiplier_and_lot) ... ok
+test_bootstrap_mass_manual_distribution_reload_and_mean (test_plan6_forest_quantiles.ForestQuantileContract.test_bootstrap_mass_manual_distribution_reload_and_mean) ... ok
+test_one_leaf_uses_labels_not_tree_means (test_plan6_forest_quantiles.ForestQuantileContract.test_one_leaf_uses_labels_not_tree_means) ... ok
+test_all_architectures_decay_shapes_serialization (test_plan6_neural.NeuralContract.test_all_architectures_decay_shapes_serialization) ... ok
+test_direction_missing_classes_and_additive_loss (test_plan6_neural.NeuralContract.test_direction_missing_classes_and_additive_loss) ... ok
+test_encoder_causality_and_sample_state_reset (test_plan6_neural.NeuralContract.test_encoder_causality_and_sample_state_reset) ... ok
+test_masked_objective_equal_horizon_weight_nan_zero_gradient (test_plan6_neural.NeuralContract.test_masked_objective_equal_horizon_weight_nan_zero_gradient) ... ok
+test_quantiles_are_ordered_and_pinball_uses_all_three (test_plan6_neural.NeuralContract.test_quantiles_are_ordered_and_pinball_uses_all_three) ... ok
+test_transformer_invalid_keys_and_independent_layers (test_plan6_neural.NeuralContract.test_transformer_invalid_keys_and_independent_layers) ... ok
+test_missing_placeholders_excluded_and_flags_unchanged (test_plan6_preprocessing.PreprocessingContract.test_missing_placeholders_excluded_and_flags_unchanged) ... ok
+test_sequence_tokens_count_each_occurrence (test_plan6_preprocessing.PreprocessingContract.test_sequence_tokens_count_each_occurrence) ... ok
+test_target_unweighted_and_amplitude_no_mean (test_plan6_preprocessing.PreprocessingContract.test_target_unweighted_and_amplitude_no_mean) ... ok
+test_coverage_and_supported_objectives (test_plan6_registry.Plan6RegistryTests.test_coverage_and_supported_objectives) ... ok
+test_dimensions_and_no_fake_im_depth (test_plan6_registry.Plan6RegistryTests.test_dimensions_and_no_fake_im_depth) ... ok
+test_equivalent_ablation_reuses_canonical_pack (test_plan6_registry.Plan6RegistryTests.test_equivalent_ablation_reuses_canonical_pack) ... ok
+test_sparse_session_still_one_per_clock_bin_and_deterministic (test_plan6_sampling.SamplingContract.test_sparse_session_still_one_per_clock_bin_and_deterministic) ... ok
+test_windows_use_calendar_age_and_normalization_uses_fit_subset (test_plan6_sampling.SamplingContract.test_windows_use_calendar_age_and_normalization_uses_fit_subset) ... ok
+test_all_supported_branch_objectives_and_reload (test_plan6_trees.TreeApiContract.test_all_supported_branch_objectives_and_reload) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 2.468s
+
+OK

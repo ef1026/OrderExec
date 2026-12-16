@@ -1,0 +1,61 @@
+{
+  "goal_status": "active",
+  "formal_training_started": false,
+  "completed_this_stage": [
+    "All 12 representative IM pipeline cases passed six-horizon fit, inner-selected fixed refit, model reload, all-ready prediction and full-day statistics",
+    "Two ETF integration cases passed: CatBoost T2 and MLP T3, including frozen inner-prediction calibration bins",
+    "43 tests passed in an isolated server source snapshot; an additional completed-task integrity test passed locally and on server",
+    "Production development entry point implemented with source/environment fingerprints, chronology, task-level recovery validation and storage/RAM/GPU admission; full scheduler integration remains to validate",
+    "Development-only paired daily one-SE axis selection and final per-branch median mapping implemented; three dedicated selection tests passed",
+    "Mean/probability/quantile daily summaries and calibration implemented and tested",
+    "Full 469-day ETF training-window audit confirmed three tiny-positive-IQR columns and max transformed magnitude 1.812188889088e13; original preprocessing unchanged",
+    "Fifteen protected local files, including plan6.md, verified unchanged"
+  ],
+  "active_capacity_job": {
+    "pid": 1661752,
+    "worker_pids": [
+      1661883,
+      1661886
+    ],
+    "log": "logs_capacity_fit_01.txt",
+    "directory": "audit/capacity_fit_01",
+    "registered_fixed_forest_parameters": true,
+    "measurements_expected": 8,
+    "measurements_observed_complete": 2,
+    "concurrent_workers": 2,
+    "used_for_selection": false
+  },
+  "capacity_measurements_so_far": [
+    {
+      "symbol": "IM",
+      "family": "random_forest",
+      "config": "C",
+      "horizon_index": 0,
+      "training_days": 469,
+      "fit_rows": 445015,
+      "model_bytes": 18449159,
+      "worker_lifetime_peak_rss_bytes": 1981952000
+    },
+    {
+      "symbol": "IM",
+      "family": "random_forest",
+      "config": "C",
+      "horizon_index": 5,
+      "training_days": 469,
+      "fit_rows": 406957,
+      "model_bytes": 8271032,
+      "worker_lifetime_peak_rss_bytes": 1953673216
+    }
+  ],
+  "pending_user_decisions": [
+    "audit/preprocessing_decision_pending.json; new evidence audit/full_window_scaling_01.json",
+    "audit/storage_decision_pending.json; /data_cfs actual writes failed"
+  ],
+  "pending_required_work": [
+    "Finish eight capacity measurements; project full stored model/prediction size with actual output dtypes and compression",
+    "Validate resource scheduler and final source snapshot, then run all 4299 development groups when prerequisites resolved",
+    "Implement/run final selection lock orchestration, final 134 groups, historical paired evaluation, baseline comparisons and report6",
+    "Keep server-root code used by the active capacity process stable; latest local train/predict/metrics changes are tested in audit/unit_03/source and must be synchronized after capacity work before formal freeze"
+  ],
+  "source_sync_note": "New run_plan6.py and runner test synchronized; latest run_plan6.py CPU-worker cap guard and latest plan6_train.py output-field metadata remain local. Server root predict/metrics/train are older than local; capacity snapshot is immutable and retained."
+}

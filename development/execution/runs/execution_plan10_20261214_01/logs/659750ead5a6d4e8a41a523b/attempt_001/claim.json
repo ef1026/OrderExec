@@ -1,0 +1,11 @@
+{
+  "attempt": "attempt_001",
+  "host": "compute-host",
+  "input_sha256": "8b14f00c23e0b9f400cfcd8463821ab2849e028ff42715694af33e494b835eeb",
+  "pid": 4100360,
+  "process_started": "Mon Dec 14 11:59:44 2026",
+  "relative": "analysis/historical_test/IM",
+  "run_id": "execution_plan10_20261214_01",
+  "started_at": "2026-12-14T04:47:24.236699+00:00",
+  "task_id": "659750ead5a6d4e8a41a523b"
+}

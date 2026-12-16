@@ -1,0 +1,50 @@
+{
+  "attempt": "attempt_001",
+  "files": {
+    "tests.log": {
+      "bytes": 168,
+      "sha256": "bbd12b2dd2b61d0f15c91702e1d93d0d47ef897225d66c096da1dae1cb331453"
+    }
+  },
+  "finished_at": "2026-12-12T11:09:33.849577+00:00",
+  "host": "compute-host",
+  "input_sha256": "e9461344f301885fff4f0e38bf862cac1bc52900496df8ba9ae7bd812df4e25b",
+  "inputs": {
+    "identity": "335647b89df3fba2959451d7419b46e1b6cfc0ffa0eb24623037a5fb5078a296",
+    "upstream": {
+      "audit/P0": "4e0ae1a10a38329368d8dd2fec144f533037f9e7d32c5f9e673ecae33410149a"
+    }
+  },
+  "pid": 1504711,
+  "process_started": "Sat Dec 12 19:08:21 2026",
+  "relative": "audit/P1",
+  "result": {
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "development/execution/tests/test_local.py",
+      "development/execution/tests/test_model_signal_twap.py",
+      "development/execution/tests/test_plan8_analysis.py",
+      "development/execution/tests/test_plan8_common.py",
+      "development/execution/tests/test_plan8_diagnostics.py",
+      "development/execution/tests/test_plan8_partitions.py",
+      "development/execution/tests/test_signal_twap.py",
+      "development/execution/tests/test_sweep.py",
+      "development/execution/alpha_ac/tests/test_alpha_ac.py",
+      "development/execution/optimal_stopping/tests/test_optimal_stopping.py",
+      "development/execution/discrete_dp/tests/test_discrete_dp.py",
+      "development/execution/forecast_mpc/tests/test_forecast_mpc.py",
+      "development/execution/rollout/tests/test_rollout.py",
+      "development/execution/maker_taker/tests/test_maker_taker.py",
+      "development/execution/signal_rl/tests/test_signal_rl.py"
+    ],
+    "peak_rss_kib": 1042808,
+    "seconds": 11.18336890079081,
+    "status": 0
+  },
+  "run_id": "execution_plan8_20261212_02",
+  "started_at": "2026-12-12T11:09:22.665436+00:00",
+  "task_id": "f57ca8826974f95378f52e6b"
+}

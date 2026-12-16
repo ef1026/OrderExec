@@ -1,0 +1,11 @@
+{
+  "root": ".",
+  "cache_run": "development/predict/runs/predict_plan6_20261212_01",
+  "output_run": "development/predict/runs/predict_plan6_20261212_01/audit/latency_pipeline_01",
+  "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+  "code_hash": "ce5d9683cec7fe7d8c17ef7b0fc8a96e40abed7d563349fb394d0512185e9f26",
+  "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+  "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+  "smoke": true,
+  "prediction_batch_size": 1024
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "verified_packages": 10,
+  "python_matches": true,
+  "initial_verification_failure": {
+    "error": "frozen package record changed: numpy",
+    "cause": "verifier hashed raw CRLF RECORD bytes, while original environment snapshot hashed importlib.metadata.read_text(RECORD) with universal-newline normalization"
+  },
+  "fix": "compare the original metadata text representation; all ten hashes match; no package or original snapshot changed",
+  "resume_integrity_test": {
+    "passed_locally": true,
+    "passed_on_server": true,
+    "cases": "completed receipt rejects modified model and modified prediction despite unchanged parent receipt"
+  }
+}

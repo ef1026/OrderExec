@@ -1,0 +1,22 @@
+{
+  "files": {
+    "plan6.md": "ffdb68a32524cb1f591ca9ed8b00d34a194b4febe2906fdb9ca47079dac9abce",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source_manifest.json": "310b281c8fa1db75ddacadf4bf8fe531fc74c48907d0b32e1addedaa6c748696",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/complete.json": "ef05b73ccf02973bbf295cd67639d17aeb7d2780745d41713b469430de061c09",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/tests.log": "d37b3bbd0ea80ce76505a87e88b1a168fae0a48c4eaf408eadee9cfab3fd686b",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/test_plan6_memory_results.py": "2d2d2bfcb4bd2bf95fe58c62c99247ed99194ecd07d72ef2afb7c03f2d8b08d1",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/test_plan6_final_retention.py": "b04c03bc6ba31e77c44639c2e7c64f371b9032056030fcc307efe2d03cca55cf",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/retire_legacy_predictions.py": "ce0c6dbccc0a7a0a5ce18d1f7506ebdf825ab9802214bd0ced55b8df5b8ba384",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/audit_plan6_memory_results.py": "e63ec85f9e6d72250f777ed036088d8f448173b6ef47f71e9a21073c690d240d",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/plan6_final_retention.py": "fb672d5acbf40a49bd6d04af13ec7049ca59c1aa3e2919d9472634e7b806e5c2",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/plan6_retention.py": "04e900c347c0cb13e58307a019c45aa6f7019d7c9b88805e3c26a3277f863dab",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/__pycache__/retire_legacy_predictions.cpython-313.pyc": "8317868101391994052e5594138eb97b9e5bf36f4eef62fe417730616dc1c4c8",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/__pycache__/plan6_final_retention.cpython-313.pyc": "4146f923279f8baaea1c229b0eb66a485400ba827476eceb6e68c03909bfcce2",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/__pycache__/plan6_retention.cpython-313.pyc": "5df7d83c45b14f69848352446f45704bee493049e03c4eb8d354a406af6b6179",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/__pycache__/audit_plan6_memory_results.cpython-313.pyc": "3ea7cb5560f2c6c7c40e0a051548e9252789384357e6b5361c7bd9c7452a5f34",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/__pycache__/test_plan6_final_retention.cpython-313.pyc": "48f84e218704f8f8989e0e807fa1eddaeaeacc443632745f3a2b03c92e406331",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/post_delivery_tools_01/source/__pycache__/test_plan6_memory_results.cpython-313.pyc": "4d8481511a87cb4fb632a6fd4c7e59ee4cc1b976c5b28e4d936d8c4e2066cda0",
+    "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/memory_storage_audit_01/complete.json": "dc2d9ffce19d8d67ed3f4d19bc6eccdb5a16adb8c67ba0496fa8cf31c485e856"
+  },
+  "purpose": "Post-delivery tools tested but final retirement not activated; memory storage audit is a partial core snapshot."
+}

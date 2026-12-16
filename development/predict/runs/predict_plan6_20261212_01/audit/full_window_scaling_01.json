@@ -1,0 +1,27 @@
+{
+  "training_end": "2024-06-28",
+  "training_days": 469,
+  "fit_rows": 460071,
+  "preprocessing_changed": false,
+  "max_abs_transformed": 18121888890880.0,
+  "tiny_positive_scales": [
+    {
+      "column": "w0_spread_ticks",
+      "scale": 4.440892098500626e-13,
+      "center": 0.9999999999998899,
+      "max_abs_transformed": 11258998816768.0
+    },
+    {
+      "column": "w5_spread_ticks",
+      "scale": 4.093392291792952e-13,
+      "center": 0.9999999999999091,
+      "max_abs_transformed": 18121888890880.0
+    },
+    {
+      "column": "w15_spread_ticks",
+      "scale": 4.547473508864641e-13,
+      "center": 0.9999999999999394,
+      "max_abs_transformed": 6176176603136.0
+    }
+  ]
+}

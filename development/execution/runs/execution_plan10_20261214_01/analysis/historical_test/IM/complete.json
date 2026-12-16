@@ -1,0 +1,95 @@
+{
+  "attempt": "attempt_001",
+  "files": {
+    "scores.npz": {
+      "bytes": 1397862,
+      "sha256": "8065416311291f832fdbfcc1332fe1e8a9d918f4d8a64bf72f5530af7cb2f1f1"
+    },
+    "summary.parquet": {
+      "bytes": 19687,
+      "columns": [
+        "blocks",
+        "axis",
+        "fixed",
+        "mode",
+        "candidates",
+        "splits",
+        "eligible",
+        "fallback",
+        "strict",
+        "median",
+        "inclusive",
+        "selected",
+        "evaluated",
+        "not_better",
+        "passed",
+        "mean_is",
+        "cvar95",
+        "completion",
+        "unfilled"
+      ],
+      "rows": 324,
+      "schema_sha256": "06ae364cab9f1c090cce8bf37d252c324d5af7aaffc25d87e5f06045a837666a",
+      "sha256": "1a640c06213b9746b4e7ee0e358de9f281345f9dc736c45068543c7fc2c41c26"
+    },
+    "winners.parquet": {
+      "bytes": 1045722,
+      "columns": [
+        "split_id",
+        "winner",
+        "weight",
+        "selected",
+        "evaluated",
+        "rank",
+        "omega",
+        "logit",
+        "fail",
+        "blocks",
+        "axis",
+        "fixed",
+        "mode"
+      ],
+      "rows": 132154,
+      "schema_sha256": "2b243a1811d48240abdb5acbcd8292fed47e9519cba31325860b134082a6ef0f",
+      "sha256": "5117b41c027d759be0f2fc996883b6dc1cf21e6766143dbc360f5f02f20ad65b"
+    }
+  },
+  "finished_at": "2026-12-14T04:47:26.883173+00:00",
+  "host": "compute-host",
+  "input_sha256": "8b14f00c23e0b9f400cfcd8463821ab2849e028ff42715694af33e494b835eeb",
+  "inputs": {
+    "manifest": "dbb2eeb55d362a91a80e187f5ef6bc88dceb2d0ccdb213e761ed2e9b2818db2a",
+    "split": "historical_test",
+    "symbol": "IM"
+  },
+  "pid": 4100360,
+  "process_started": "Mon Dec 14 11:59:44 2026",
+  "relative": "analysis/historical_test/IM",
+  "result": {
+    "arrays": 2,
+    "bytes": 394917312,
+    "daily_fingerprint": "dfeeaeeaf47f7465ef84f37e5a435a0c8e9fbddd2a29845d68d8c62eaff72330",
+    "days": 219,
+    "identities": 818,
+    "matched": 1636,
+    "max_abs_error": {
+      "completion_rate": 0.0,
+      "cvar95_bps": 0.0,
+      "day_mean_bps": 0.0,
+      "incomplete": 0.0,
+      "mean_is_bps": 0.0,
+      "p50_bps": 0.0,
+      "p95_bps": 0.0,
+      "parents": 0.0,
+      "tail_n": 0.0,
+      "unfilled": 0.0
+    },
+    "orders": 32909776,
+    "prediction_cpu_s": 66355.28629438579,
+    "replay_cpu_s": 19111.07763796579,
+    "worker_max_kib": 1907608
+  },
+  "run_id": "execution_plan10_20261214_01",
+  "started_at": "2026-12-14T04:47:24.236699+00:00",
+  "task_id": "659750ead5a6d4e8a41a523b"
+}

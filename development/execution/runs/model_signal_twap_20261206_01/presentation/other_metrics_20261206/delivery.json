@@ -1,0 +1,35 @@
+{
+  "run_id": "model_signal_twap_20261206_01",
+  "report": "development/report/report3.md",
+  "report_sha256": "602297abf44e95b8c3367469ea0e1b2a7d7ea0a1f6829dfb2db4e7ea1587b317",
+  "previous_report_sha256": "ea56e53e3427c924b2cd1f7432e145ed76c949383bf6a6782e15ad8b251e510f",
+  "frozen_artifacts_unchanged": {
+    "development/execution/runs/model_signal_twap_20261206_01/complete.json": "54a65a4a662cd5f4ff599b2d7448a66e21b25e5f65a24e431ede780a98cba6e9",
+    "development/execution/runs/model_signal_twap_20261206_01/report_delivery.json": "651e3dd7e25f2b6db7172138b3c50874dab7baa8ce29c83b09ce0109f8404b62",
+    "development/report/report1.md": "6c265a30aa4c7e20daf5d1c3abcce2ef6d0cbe692d5fa58d6320250eb769da06",
+    "development/report/report2.md": "d75403d429e79013f1af10d0fa477a2dbb067e462e1a9d6ac126570e07a31ae2",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/ab_comparisons.csv": "daffbf09084307004ccff51758137f3c583ba77927eb590e6504d6e2f702fea9",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/comparisons.csv": "5b0890e7663387e50ca6d3a6e2bcc13d7881d2c33f22fb0999f21f3fceda2ab1",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/daily.csv": "ab844d147282f74426a05fbdb9d597a27cb89ccea1346a5ca97267ae791e9a37",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/seed_comparisons.csv": "02b8d90f672e67909c57e7f28ac5c8e72d9c4051ae287b4a8cc44070a2d9e546",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/seed_summary.csv": "9706dfc24511b236c473951fb3786a062b3a6f50f5e6a204dd6d4c41c66619d4",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/slices.csv": "31f55c0e427a26b60a34770e8de4f5cbc60f08463a110ea1bd3a00abd4bf7673",
+    "development/execution/runs/model_signal_twap_20261206_01/analysis/summary.csv": "6f1e833a92a09bacd481d53bb6b0c44a4de35d8d838b70a2d7b1f92816ba334b"
+  },
+  "figures": {
+    "report3_extra_tail_ci_model_signal_twap_20261206_01.png": "b50ac51216b269d32e5a7292df42deee1aa5c0937662ddca613b5eaf7c3a6877",
+    "report3_extra_unfinished_model_signal_twap_20261206_01.png": "013bb3193cec28cb0b6e2e729cb35ef5e5e83f5f09393712ebd9b678bfab708c",
+    "report3_extra_sweep_model_signal_twap_20261206_01.png": "9db324c58a18fff3f23190c9088d582b5e66972129aa4678032a3570b9c923b5",
+    "report3_extra_execution_model_signal_twap_20261206_01.png": "9d940dd9313be772d33f54d225363095f3138eb62723a11a76ab121dfb83901a",
+    "report3_extra_cost_components_model_signal_twap_20261206_01.png": "dd0f6a926a0c988390edf54d8b76586ed1a03fd4b7ee8583079b591cfe138610",
+    "report3_extra_positive_months_model_signal_twap_20261206_01.png": "f79d86dad3f91249c73c48ab760c7a6bc2386a626711b8fbfde928b8c24e25af",
+    "report3_extra_directions_model_signal_twap_20261206_01.png": "650d28121693e88fcdb51658a8826cc114d55d13703a7e3e66094a188ef5db7f"
+  },
+  "data": {
+    "plot_values.csv": "3567a3a3d374b8dd933e20016e350ce8f855f0cbaf27508eae8633d0a81c01e0",
+    "direction_summary.csv": "146b070494ff07a76ae21d30c2d1af5eb6ffb217f471a60540ad772d06cc1902",
+    "behavior.csv": "ec1257c94e4c6be83287f716a4681f32b3357f0d76472a4294c0bce3babcc980",
+    "monthly_signs.csv": "dab5b3e6a91700ee32809f28326c0f529ed66c49e9aa07f273c8100ee61d1054"
+  },
+  "script_sha256": "3715e835035b9290735fc48c71eb550f500ea4c41cc92d6e459f63bef0e43ac8"
+}

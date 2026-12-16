@@ -1,0 +1,11 @@
+{
+  "task_id": "8258dcebe4c9ba3548f2f27a",
+  "family": "mlp",
+  "mode": "T1",
+  "symbol": "IM",
+  "seconds": 3.0965546248480678,
+  "worker_peak_rss_bytes": 1604616192,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

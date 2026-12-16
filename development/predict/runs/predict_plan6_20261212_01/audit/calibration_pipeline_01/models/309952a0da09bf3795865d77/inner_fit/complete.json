@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "ETF",
+      "family": "catboost",
+      "pack": "P2",
+      "mode": "T2",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "inner_fit",
+    "code_hash": "438b45735e91a9a27503eff534aca71a10bb56ec3023f272fb7d13f7c223e95e",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "members": {
+      "joint": "767c043c77c272e3f38fc5324905a7b974a7c14dc10ddb4b1611eb44c5f626ef"
+    },
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "members.json": {
+      "bytes": 843,
+      "sha256": "68141458de712cce4d40e6486ee64b473c81bd2f55a72062bd1477ba4f9e0265"
+    }
+  },
+  "model_members": 1,
+  "actual_fit_count": 1
+}

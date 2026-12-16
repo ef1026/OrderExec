@@ -1,0 +1,14 @@
+{
+  "identity": "83ec25f871b12f0b40788bb6a27e1845e38600360a95fb3e9aadd0e01705a6da",
+  "files": {
+    "source_manifest.json": "aa4375757e5792511dc33d2c3375999eb681ccbc9c9a1ea24732eee4184ef04a",
+    "registry.json": "0549e0a83161a73979153c055bed8c3a85255a8b77e82d58a9014444ba873f5c",
+    "config_snapshot.json": "015adb7b883a0a2c381fb601ec48215d28b6ad7882f8699cb874777ddcf0278a",
+    "data_manifest.json": "00334b9c49b8e458fffbcc50f318cb66dff0acbe86cf2a39d659b69aa3fd9043",
+    "code_manifest.json": "6d1835493beebfc3fe206e0f43b9869a49bf65726d342272607809142fff9149",
+    "verification_complete.json": "c5743628ddcc016b312afddd0f30087b2c64b9a5d6386df1265d8cb62925925a",
+    "smoke_complete.json": "f08f9147c29d91ff928aa73e5de6512f17a55eb5a7b975d15f2b386eab335f30",
+    "execution_validation_complete.json": "574e41512519d8d6af4ccd95c5bdde5c0180b95c12d304f045ed8d4774c21af9",
+    "source_prediction_reproduction.json": "caf6a532d1cea9c8d4d00195ccaeb010c9f6989719bce2857b8e4af65d42a158"
+  }
+}

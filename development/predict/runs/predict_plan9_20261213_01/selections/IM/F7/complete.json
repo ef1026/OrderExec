@@ -1,0 +1,73 @@
+{
+  "attempt": "attempt_001",
+  "files": {
+    "selection.json": {
+      "bytes": 20301,
+      "sha256": "bf11267f26cf91a06544600ed3f2fe76fbc12910c7a6ee7b102c7ef92c70359c"
+    }
+  },
+  "finished_at": "2026-12-13T05:55:31.161041+00:00",
+  "host": "compute-host",
+  "input_sha256": "89e7ac573048f614ba352d8799db1033c79ddf7754ccd20a68ca6c0dfa2882ee",
+  "inputs": {
+    "upstream": {
+      "models/IM/F7/LSTM_s0": "b53343ded44a4da77eb22cb8a7ee7f5eb77e98156f0c796731cf559bb376e8c2",
+      "models/IM/F7/LSTM_s1": "fd2c041f871ea51f701bd3b69d58e491e7415c1c29c6c65502eb2c4d72557127",
+      "models/IM/F7/LSTM_s2": "16dc3c09656e1fd6083beb375232ad457e4afd7b71366bd94d6511d7b6a54baa",
+      "models/IM/F7/MLP_J_s0": "9dc38206051aa09bab7c65d7c948f4867a9abe55984290663752d6ac4a3cc99e",
+      "models/IM/F7/MLP_J_s1": "c759319e970ac1ee398968a818f9170960b0a4d306f5945564dd87a7f373eee7",
+      "models/IM/F7/MLP_J_s2": "14902af0858b1a58c09af03c9c11177fdc082738d7127ed5425fcade424d06be",
+      "models/IM/F7/P0": "2606bd15527ad6e82f5b90ae209658bc870cbb6827d67fbb00728a272697708d",
+      "models/IM/F7/P1_s0": "44b1e8854066f77ad33c419af6c57930f4f0ee7187b86da2c658fac4f53268a6",
+      "models/IM/F7/P1_s1": "ee53231294e495dc243c59eed27c59e15ec31ea0bc8947a0cae3a0a2a519d378",
+      "models/IM/F7/P1_s2": "b59c35f523055e9441e37c240a556693f09cd8ed1b4d5e5cdac38e15c98474ae",
+      "models/IM/F7/P2_s0": "57c932504f30e1d9d899afdcf9ad71464454fd47b3637497e0f75f66d5df6afd",
+      "models/IM/F7/P2_s1": "e907520da0e56fa5cfa2cc66bc5642474f9d1e8e3a592327f6e08ff35868c37a",
+      "models/IM/F7/P2_s2": "fd49b7d47bb72faa2d9579863488ed716d2c3d8b095e6b5ccd88532c47a71fe1",
+      "models/IM/F7/P3_s0": "edd4986e8d58d0f8ea75bf859f187c5e30e37315226038fb6178f11074d97580",
+      "models/IM/F7/P3_s1": "ddbc5e2140a45642b5a958d5a870287ee195f4bf92f0f9c9e44a12c9896ac169",
+      "models/IM/F7/P3_s2": "66a648e25ad5b9b03909c7579205d49a0bbcb76fcdd6051de1683ad24d9d48d4",
+      "models/IM/F7/P4_s0": "373a13a6f3c1ab125ed7e433e7e6409469f9968d62708b37f7a73ad6d067720a",
+      "models/IM/F7/P4_s1": "0d38a11d3db2831a3da20b3ecb4fce3208a7e5983025ae58e88109ab0000e3ec",
+      "models/IM/F7/P4_s2": "5b77a3914da6d388de48687c0957bc8898313b701a7a9749d4487a1e1d49eb7a"
+    }
+  },
+  "pid": 3939000,
+  "process_started": "Sun Dec 13 12:32:27 2026",
+  "relative": "selections/IM/F7",
+  "result": {
+    "information_cutoff_ns": 1751295599800000000,
+    "p5": [
+      "P1",
+      "P4",
+      "P3",
+      "P3",
+      "P3",
+      "P4"
+    ],
+    "p6": [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "tolerance_ns": {
+      "1": 100000000,
+      "16": 1000000000,
+      "2": 200000000,
+      "32": 1000000000,
+      "4": 400000000,
+      "8": 800000000
+    },
+    "valid": [
+      1296778,
+      1294217,
+      1288960,
+      1329277,
+      1319823,
+      1283904
+    ]
+  },
+  "run_id": "predict_plan9_20261213_01",
+  "started_at": "2026-12-13T05:55:31.156509+00:00",
+  "task_id": "38234cc00fef71b3f5423138"
+}

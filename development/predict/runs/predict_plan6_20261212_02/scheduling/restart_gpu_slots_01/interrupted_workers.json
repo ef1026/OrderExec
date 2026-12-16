@@ -1,0 +1,84 @@
+{
+  "workers": [
+    {
+      "pid": 3929858,
+      "task_id": "fdf48654e71ac352bea98f81",
+      "start_ticks": 446458371
+    },
+    {
+      "pid": 4074957,
+      "task_id": "d438c8f00ca1f292d98a5236",
+      "start_ticks": 446522316
+    },
+    {
+      "pid": 4098380,
+      "task_id": "91a6c0cfb71c7e1644ef7892",
+      "start_ticks": 446550555
+    },
+    {
+      "pid": 4134207,
+      "task_id": "3c47191ccd40012da45ec369",
+      "start_ticks": 446593500
+    },
+    {
+      "pid": 122506,
+      "task_id": "a314d5ecb75b6bb1ac0e3766",
+      "start_ticks": 446697157
+    },
+    {
+      "pid": 124231,
+      "task_id": "237110d0cf462e4e7a5f0afd",
+      "start_ticks": 446698058
+    }
+  ],
+  "uncommitted_partitions": [
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/models/d438c8f00ca1f292d98a5236/inner_fit/h2/writer.json",
+      "owner": {
+        "pid": 4074957,
+        "hostname": "compute-host",
+        "started_ns": 1797041031599426296
+      }
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/models/a314d5ecb75b6bb1ac0e3766/inner_fit/h1/writer.json",
+      "owner": {
+        "pid": 122506,
+        "hostname": "compute-host",
+        "started_ns": 1797041485573292714
+      }
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/models/91a6c0cfb71c7e1644ef7892/outer_refit/h0/writer.json",
+      "owner": {
+        "pid": 4098380,
+        "hostname": "compute-host",
+        "started_ns": 1797041489790166901
+      }
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/models/3c47191ccd40012da45ec369/inner_fit/h5/writer.json",
+      "owner": {
+        "pid": 4134207,
+        "hostname": "compute-host",
+        "started_ns": 1797041360792947751
+      }
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/models/fdf48654e71ac352bea98f81/outer_refit/h2/writer.json",
+      "owner": {
+        "pid": 3929858,
+        "hostname": "compute-host",
+        "started_ns": 1797041276535317041
+      }
+    },
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/models/237110d0cf462e4e7a5f0afd/inner_fit/h1/writer.json",
+      "owner": {
+        "pid": 124231,
+        "hostname": "compute-host",
+        "started_ns": 1797041484178853715
+      }
+    }
+  ]
+}

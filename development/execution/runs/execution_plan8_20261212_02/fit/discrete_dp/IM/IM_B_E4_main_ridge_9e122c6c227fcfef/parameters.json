@@ -1,0 +1,21 @@
+{
+  "config_sha256": "5a3698993ed9805d11f5bc923da3eb16bdd3bd9719f4bfeee9f5618b9f749343",
+  "decay": 0.0,
+  "epochs": null,
+  "fit_id": "IM_B_E4_main_ridge_9e122c6c227fcfef",
+  "folder": "fit/discrete_dp/IM/IM_B_E4_main_ridge_9e122c6c227fcfef",
+  "historical": false,
+  "input_group": "E5",
+  "method": "discrete_dp",
+  "method_id": "E4",
+  "parameters": {},
+  "policy_seed": null,
+  "predictor_id": "174ef62985e2493e7ed24fae203f066c0d0fa6c6d2b7fe652a87aee6c2e51554",
+  "predictor_seed": null,
+  "registered_decay": 0.0,
+  "scheme": "B",
+  "source": "ridge",
+  "source_kind": "ridge",
+  "symbol": "IM",
+  "variant": "main"
+}

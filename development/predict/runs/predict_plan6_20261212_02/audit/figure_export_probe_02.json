@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "rendering_tests": 5,
+  "test_command": "python -m unittest development.predict.tests.test_plan6_report_figures -v",
+  "test_result_observed": "Ran 5 tests in 1.294s; OK",
+  "synthetic_plot_fixtures_only": true,
+  "formal_result_figures_created": 0,
+  "incomplete_run_guard": "Final figures require all 4299 development receipts",
+  "exporter_sha256": "281965c7f7fd50b56991807554c163e5f46cf6b104ed2beab4bc1e5884eb0df2",
+  "test_sha256": "b631bebf29ef5f4e6e950b501152f5f5b78875f3bc3feb79fd1ad82e53ff682b",
+  "added_checks": [
+    "monthly negative improvement retained",
+    "undefined zero-baseline ratio remains undefined",
+    "missing month rejected",
+    "causal and label coverage denominators separate",
+    "batch latency not divided by batch size"
+  ],
+  "all_experiments_complete": false
+}

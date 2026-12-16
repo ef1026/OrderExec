@@ -1,0 +1,23 @@
+{
+  "task": {
+    "symbol": "ETF",
+    "family": "ridge",
+    "pack": "flat_P2",
+    "mode": "T1",
+    "horizon": 5
+  },
+  "training_days": 469,
+  "training_rows": 801517,
+  "prepared_array_bytes": {
+    "x": 4565440832,
+    "y": 6412136,
+    "valid": 801517,
+    "weight": 6412136,
+    "sequence": null
+  },
+  "parameter_updates": 0,
+  "used_for_selection": false,
+  "original_IQR_rule_unchanged": true,
+  "seconds": 50.03535707015544,
+  "peak_process_rss_bytes": 19441627136
+}

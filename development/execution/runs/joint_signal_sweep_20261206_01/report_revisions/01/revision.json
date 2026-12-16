@@ -1,0 +1,12 @@
+{
+  "kind": "editorial_revision",
+  "reason": "User requested concise report with clear research meaning",
+  "original_report_sha256": "f0fc14803bddf9623288280e649b34c71f5a7f50f26a241cda708f4a97986a0e",
+  "revised_report_sha256": "e3faf229bc88a4be5ef6a184c4ca0393316234e78f0c530d1986b0c2213e9b1c",
+  "original_completion_sha256": "d7455721bceb272607500004fde385f5b45a24624706951874ab65c1ccba201a",
+  "note": "Original complete.json and report_delivery.json attest the original archived report. This receipt attests the editorial revision. Experiment data, selection, statistics, figures and original audit files unchanged. Frozen render source reproduces the original report.",
+  "original_characters": 15809,
+  "revised_characters": 3278,
+  "inline_figures": 4,
+  "validated_links": 19
+}

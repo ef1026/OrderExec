@@ -1,0 +1,34 @@
+{
+  "reason": "User confirmed 162 core groups and increased concurrency",
+  "parent": {
+    "pid": 744913,
+    "start_ticks": 447109603,
+    "state": "S",
+    "command": [
+      "python",
+      "-u",
+      "-m",
+      "development.predict.run_plan6",
+      "schedule",
+      "--run",
+      "development/predict/runs/predict_plan6_20261212_02",
+      "--runtime-policy",
+      "development/predict/runs/predict_plan6_20261212_02/scheduling/runtime_policy_02.json"
+    ]
+  },
+  "controller": {
+    "pid": 2829602,
+    "start_ticks": 448472948,
+    "state": "S",
+    "command": [
+      "python",
+      "-u",
+      "development/predict/runs/predict_plan6_20261212_02/retention/source/continue_formal_04.py"
+    ]
+  },
+  "original_registry_sha256": "fe1e23a3345721299a008406c91b2e60e9b2fd5ae289995cfa63191820c305cf",
+  "scope_registry_sha256": "328b3c5d03c58b4c0d233a88a1e9368f5d479ac985cc55dad8051e2be455cd18",
+  "old_plan_sha256": "4ea8f8baf3d555428f11aab545f8e77e4f7926e7c78a6d519b575b1f6b948578",
+  "original_scope_not_completed": true,
+  "time_ns": 1797060053221353445
+}

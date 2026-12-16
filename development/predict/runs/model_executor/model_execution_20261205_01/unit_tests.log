@@ -1,0 +1,40 @@
+test_all_features_prefix_invariant_and_column_order (test_experiments.FeatureTests.test_all_features_prefix_invariant_and_column_order) ... ok
+test_gap_ofi_not_bridged (test_experiments.FeatureTests.test_gap_ofi_not_bridged) ... ok
+test_original_ranks_and_decay (test_experiments.FeatureTests.test_original_ranks_and_decay) ... ok
+test_preprocessor_fits_only_training_and_preserves_train_parameters (test_experiments.FeatureTests.test_preprocessor_fits_only_training_and_preserves_train_parameters) ... ok
+test_shared_index_preserves_both_symbols_six_horizons (test_experiments.FeatureTests.test_shared_index_preserves_both_symbols_six_horizons) ... ok
+test_target_roundtrip_and_alias_registration (test_experiments.FeatureTests.test_target_roundtrip_and_alias_registration) ... ok
+test_time_weighted_mean_and_open_left_ofi (test_experiments.FeatureTests.test_time_weighted_mean_and_open_left_ofi) ... ok
+test_deadline_actual_match_mask_and_fallback (test_experiments.OracleTests.test_deadline_actual_match_mask_and_fallback) ... ok
+test_displayed_liquidity_not_replenished_without_increase (test_experiments.OracleTests.test_displayed_liquidity_not_replenished_without_increase) ... ok
+test_full_simulator_off_and_twap_reproduction (test_experiments.OracleTests.test_full_simulator_off_and_twap_reproduction) ... ok
+test_no_spread_gate_bypass_or_positive_zero (test_experiments.OracleTests.test_no_spread_gate_bypass_or_positive_zero) ... ok
+test_off_never_reads_provider (test_experiments.OracleTests.test_off_never_reads_provider) ... ok
+test_prices_after_deadline_cannot_change_action (test_experiments.OracleTests.test_prices_after_deadline_cannot_change_action) ... ok
+test_threshold_sign_cooldown_reset_and_rounding (test_experiments.OracleTests.test_threshold_sign_cooldown_reset_and_rounding) ... ok
+test_bootstrap_resamples_whole_days_weighted_by_counts (test_experiments.StatisticsTests.test_bootstrap_resamples_whole_days_weighted_by_counts) ... ok
+test_constant_ic_zero_baseline_and_calibration (test_experiments.StatisticsTests.test_constant_ic_zero_baseline_and_calibration) ... ok
+test_pairing_rejects_missing_duplicate (test_experiments.StatisticsTests.test_pairing_rejects_missing_duplicate) ... ok
+test_commit_integrity_and_interruption (test_model_execution.ExecutionTests.test_commit_integrity_and_interruption) ... ok
+test_exact_cache_and_future_label_independence (test_model_execution.ExecutionTests.test_exact_cache_and_future_label_independence) ... ok
+test_model_nominal_only_oracle_actual_deadline (test_model_execution.ExecutionTests.test_model_nominal_only_oracle_actual_deadline) ... ok
+test_off_and_simulator_invariants (test_model_execution.ExecutionTests.test_off_and_simulator_invariants) ... ok
+test_prefix_predictor_and_decision (test_model_execution.ExecutionTests.test_prefix_predictor_and_decision) ... ok
+test_registry_and_alias_identities (test_model_execution.ExecutionTests.test_registry_and_alias_identities) ... ok
+test_sign_threshold_cooldown_caps_rounding_reset (test_model_execution.ExecutionTests.test_sign_threshold_cooldown_caps_rounding_reset) ... ok
+test_missing_duplicate_pairing (test_model_execution.PairedStatisticsTests.test_missing_duplicate_pairing) ... ok
+test_weighted_bootstrap_exact_expanded_samples (test_model_execution.PairedStatisticsTests.test_weighted_bootstrap_exact_expanded_samples) ... ok
+test_boundary_does_not_search_next_segment (test_p0.P0Tests.test_boundary_does_not_search_next_segment) ... ok
+test_duplicate_target_is_preserved (test_p0.P0Tests.test_duplicate_target_is_preserved) ... ok
+test_empty (test_p0.P0Tests.test_empty) ... ok
+test_forward_and_tolerance (test_p0.P0Tests.test_forward_and_tolerance) ... ok
+test_gap_invalid_and_contract_reset (test_p0.P0Tests.test_gap_invalid_and_contract_reset) ... ok
+test_levels_not_compacted (test_p0.P0Tests.test_levels_not_compacted) ... ok
+test_nearest_rank (test_p0.P0Tests.test_nearest_rank) ... ok
+test_no_cross_session_or_day (test_p0.P0Tests.test_no_cross_session_or_day) ... ok
+test_prefix_causality (test_p0.P0Tests.test_prefix_causality) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.080s
+
+OK

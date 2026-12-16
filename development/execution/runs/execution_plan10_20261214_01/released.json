@@ -1,0 +1,12 @@
+{
+  "arrays": 8,
+  "bytes": 1054018560,
+  "free_after": 1033555193856,
+  "free_before": 1033530183680,
+  "live_arrays": 0,
+  "orders": {
+    "execution_validation": 18900480,
+    "historical_test": 68934400
+  },
+  "temporary_files": 0
+}

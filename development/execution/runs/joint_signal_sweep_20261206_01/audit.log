@@ -1,0 +1,15 @@
+Audit 50/690
+Audit 100/690
+Audit 150/690
+Audit 200/690
+Audit 250/690
+Audit 300/690
+Audit 350/690
+Audit 400/690
+Audit 450/690
+Audit 500/690
+Audit 550/690
+Audit 600/690
+Audit 650/690
+Audit 690/690
+{"traces": 2439840, "decisions": 25618320, "integer_optimality_checks": 24933552, "model_signal_checks": 22720320, "partitions": 690, "simulations": 112176064, "skipped_arrival_windows": 16, "old_trace_checks": 198720}

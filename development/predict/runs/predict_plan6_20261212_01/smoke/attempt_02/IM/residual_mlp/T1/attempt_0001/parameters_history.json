@@ -1,0 +1,72 @@
+{
+  "best_epoch": 2,
+  "best_validation_loss": 1.0175498311023685,
+  "epochs_executed": 2,
+  "early_stopping": true,
+  "history": [
+    {
+      "epoch": 1,
+      "training_online_loss": 1.436428427696228,
+      "validation_loss": 1.073752654238922,
+      "seconds": 0.07252817880362272
+    },
+    {
+      "epoch": 2,
+      "training_online_loss": 1.189881682395935,
+      "validation_loss": 1.0175498311023685,
+      "seconds": 0.06450600456446409
+    }
+  ],
+  "parameter_count": 39041,
+  "architecture": "ResidualMLP(\n  (network): Sequential(\n    (0): Linear(in_features=84, out_features=64, bias=True)\n    (1): ResidualBlock(\n      (branch): Sequential(\n        (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n        (1): Linear(in_features=64, out_features=128, bias=True)\n        (2): GELU(approximate='none')\n        (3): Linear(in_features=128, out_features=64, bias=True)\n        (4): Dropout(p=0.1, inplace=False)\n      )\n    )\n    (2): ResidualBlock(\n      (branch): Sequential(\n        (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n        (1): Linear(in_features=64, out_features=128, bias=True)\n        (2): GELU(approximate='none')\n        (3): Linear(in_features=128, out_features=64, bias=True)\n        (4): Dropout(p=0.1, inplace=False)\n      )\n    )\n    (3): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (4): Linear(in_features=64, out_features=1, bias=True)\n  )\n)",
+  "decay_groups": {
+    "decay": [
+      "network.0.weight",
+      "network.1.branch.1.weight",
+      "network.1.branch.3.weight",
+      "network.2.branch.1.weight",
+      "network.2.branch.3.weight",
+      "network.4.weight"
+    ],
+    "exempt": [
+      "network.0.bias",
+      "network.1.branch.0.weight",
+      "network.1.branch.0.bias",
+      "network.1.branch.1.bias",
+      "network.1.branch.3.bias",
+      "network.2.branch.0.weight",
+      "network.2.branch.0.bias",
+      "network.2.branch.1.bias",
+      "network.2.branch.3.bias",
+      "network.3.weight",
+      "network.3.bias",
+      "network.4.bias"
+    ]
+  },
+  "initial_state_sha256": "18893cc43b3c783dc91a9ce1a37c5da8bf01d1effeb7cf9a82e866a41ab2472d",
+  "state_sha256": "4b2e8ccac1eef8b0bca3fa47fad895964026ce74362c820dcb37c7da8131fb57",
+  "optimizer": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": false,
+    "capturable": false,
+    "differentiable": false,
+    "fused": false,
+    "decoupled_weight_decay": true
+  },
+  "effective_batch_size": 1024,
+  "microbatch_size": 1024,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "gradient_clip_norm": 1.0,
+  "gradient_norm_accumulation_dtype": "float64",
+  "peak_cuda_allocated_bytes": 71902208,
+  "peak_cuda_reserved_bytes": 73400320
+}

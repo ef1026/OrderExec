@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "prior_inventory_sha256": "6322a2d28918c07a4a2b505acbf43264cfe14408d87693147cb62381da3d991b",
+  "prior_verified_count": 20,
+  "prior_receipts_unchanged": true,
+  "new_verified": [
+    {
+      "task_id": "fdf48654e71ac352bea98f81",
+      "family": "extra_trees",
+      "symbol": "ETF",
+      "config": "A",
+      "receipt_sha256": "688cac6490cf2871432bd4cb382556fbf77fdc26e50f1d4c08e9f5580356c4a8"
+    }
+  ],
+  "expected_development": 4299,
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "all_experiments_complete": false,
+  "time_ns": 1797044001229551157
+}

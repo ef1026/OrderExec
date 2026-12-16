@@ -1,0 +1,9 @@
+{
+  "config_fingerprint": "38f1580bf0d78e18b4d371af48a61443899226354af0b0deec4bd84d5b53e319",
+  "methods": [
+    "ridge",
+    "mlp"
+  ],
+  "unique_models": 96,
+  "registered_runs": 160
+}

@@ -1,0 +1,43 @@
+{
+  "identity": {
+    "task_id": "309952a0da09bf3795865d77",
+    "model_manifest_sha256": "014ae48c942ab0d53df85db09f71eac051f3a11d45860693776f08106263d2b2",
+    "feature_manifest_sha256": "6f4ab880a64c6320b264fe71391b1566399a7d21639454e43178d12a5db8e160",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "symbol": "ETF",
+    "day": "2022-07-25",
+    "stage": "outer_refit",
+    "split": "engineering_evaluation",
+    "code_hash": "4b3be7e3727bddc5ad5642a33b4b9def1b150025b24d059026ff96182fd6a391",
+    "calibration_edges": null,
+    "device": "cpu",
+    "smoke": true,
+    "prediction_storage": "memory"
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "statistics.json": {
+      "bytes": 5990,
+      "sha256": "6b11740fd8b2c818aef5bbfc7110b64ba830b93181311235385e504fd3e1c882"
+    }
+  },
+  "key_hash": "f7bab3267b1e0f3e6b53a6675920723c0ae4cd161af59e6855032d48620618d4",
+  "label_manifest_sha256": "8e689e6cd63664beba633d990989335f40279f3bfda42ad07794b65f8ed92bad",
+  "ready_count": 3750,
+  "prediction_seconds": 0.00895686075091362,
+  "raw_output_bytes": 180000,
+  "output_hashes": {
+    "mean_ticks": {
+      "shape": [
+        3750,
+        6
+      ],
+      "dtype": "float64",
+      "sha256": "0fa6363c91bb44facab43387ab002bded1eaea907bb2af252a5e4dc4c805c2af"
+    }
+  },
+  "prediction_storage": "memory",
+  "dtypes": {
+    "mean_ticks": "float64"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "controller": {
+    "pid": 3761633,
+    "start_ticks": 448935127,
+    "command": [
+      "python",
+      "-u",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/report_continuation_02/source/continue_plan6_report.py",
+      "--run",
+      "development/predict/runs/predict_plan6_20261212_02",
+      "--scope",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+      "--attempt",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/report_continuation_02"
+    ]
+  },
+  "upstream": {
+    "pid": 3448348,
+    "start_ticks": 448804686,
+    "command": [
+      "python",
+      "-u",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/source/continue_plan6_final.py",
+      "--run",
+      "development/predict/runs/predict_plan6_20261212_02",
+      "--core-scope",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+      "--final-scope",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01"
+    ]
+  },
+  "source_sha256": "ff99d91404d10fc9ed45cbbca8acef8c08d81464a8a2a5c62331de1e207e5cef",
+  "tested_report_source_manifest_sha256": "f07f0ee8d8a21b5db3800e0959f774b86b328e1277efa60c58f310a91a51026e"
+}

@@ -1,0 +1,46 @@
+{
+  "run": "development/predict/runs/predict_plan6_20261212_02",
+  "snapshot_time_ns": 1797039569198399077,
+  "worker_sample_time_ns": 1797039559309009321,
+  "exporter_sha256": "3cf71d1de4cf85a7ec19f82ee475595d725a360260ac268eea03a76bc5999a55",
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "plan_sha256": "4e03828b8728be453a53568e1e8caf4ea82bf5b2a113b0a0cf892e1354711718",
+  "development_registry_groups": 4299,
+  "logical_queue_references": 4893,
+  "states": {
+    "pending": 4292,
+    "verified_completed": 1,
+    "live_worker_observed": 6
+  },
+  "completed_receipts_verified": {
+    "27d2a8851734bc9f47b84e67": "c22be43849d92b59537b2490ade51fa8fc50a74dcbb6298dd0bb0d9a216e873a"
+  },
+  "completed_model_members_observed": 55,
+  "actual_completed_fits_by_stage": {
+    "inner_fit": 35,
+    "outer_refit": 20
+  },
+  "failed_attempts_observed": 0,
+  "development_coverage_complete": false,
+  "all_experiments_complete": false,
+  "final_period_labels_read": false,
+  "interpretation": "Concurrent snapshot: new commits after receipt capture remain for the next snapshot; only captured task receipts count toward completed coverage.",
+  "files": {
+    "fit_inventory.jsonl": {
+      "bytes": 114417,
+      "sha256": "4724c04e08ee88248e7f603c8e60417622028ba2791c8299c5b3a157b0b63939"
+    },
+    "failed_attempts.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "scheduler_finishes.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "candidate_ledger.jsonl": {
+      "bytes": 1537567,
+      "sha256": "f82eb9348f968745a3b95d8f107cd7a7eb6631953af5a8bc7d31ec8be112d982"
+    }
+  }
+}

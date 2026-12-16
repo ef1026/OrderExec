@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "run_id": "decoupled_20261205_03",
+  "evidence": {
+    "train_only_target_scaling_and_unique_sample_keys": true,
+    "all_shared_index_rows_checked": 9077029,
+    "ridge_candidate_fits": 144,
+    "mlp_checkpoints_and_early_stopping_verified": 72,
+    "maximum_reloaded_validation_mse_difference": 2.3822999128952915e-10,
+    "original_source_full_trajectory_replays": 48,
+    "preexisting_model_and_data_helpers_unchanged": true,
+    "source_sha256": "a218da3132f612377871187868993a187fb10d907fb8b1efbb232f7e4c8eaa8d"
+  }
+}

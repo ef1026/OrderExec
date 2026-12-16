@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "prior_verified": 5,
+  "new_verified": [
+    {
+      "task_id": "2e90623bdec92e449b44d6c9",
+      "family": "gru",
+      "symbol": "IM",
+      "receipt_sha256": "15d90b161440c2314b0409264af50207663cb4efffd54d5bd77981fa0294788e"
+    },
+    {
+      "task_id": "ab1ac9ff3f531703cd347a49",
+      "family": "lstm",
+      "symbol": "ETF",
+      "receipt_sha256": "1a40eb5e9e3b42ca3b5c6d0f58cf3b68bbddd58d1b866ce076d3d942cf41c510"
+    }
+  ],
+  "expected": 4299,
+  "active": 6,
+  "failed": 0,
+  "ram_gib": 9.859806060791016,
+  "disk_free_gib": 77.91914749145508,
+  "complete": false
+}

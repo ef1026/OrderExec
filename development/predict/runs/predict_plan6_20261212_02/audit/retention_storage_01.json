@@ -1,0 +1,35 @@
+{
+  "time_ns": 1797059289060376285,
+  "completed_now": 136,
+  "buckets": {
+    "models": {
+      "files": 10116,
+      "logical_bytes": 196938410,
+      "allocated_bytes": 222191616
+    },
+    "live_weight_files": {
+      "files": 36,
+      "logical_bytes": 84026470,
+      "allocated_bytes": 84119552
+    },
+    "predictions": {
+      "files": 33728,
+      "logical_bytes": 239727579,
+      "allocated_bytes": 284426240
+    },
+    "metrics": {
+      "files": 678,
+      "logical_bytes": 215354008,
+      "allocated_bytes": 216969216
+    },
+    "retention": {
+      "files": 3531,
+      "logical_bytes": 1708240,
+      "allocated_bytes": 14581760
+    }
+  },
+  "observed_peak_worker_rss_bytes": 23964942336,
+  "data1_free_bytes": 75677810688,
+  "all_experiments_complete": false,
+  "interpretation": "Concurrent observed usage, not a full-matrix peak bound. Live weight files include uncommitted/failed attempts and are protected."
+}

@@ -1,0 +1,59 @@
+{
+  "python": "3.13.18 | packaged by conda-forge | (main, Nov 27 2026, 04:06:01) [GCC 15.3.0]",
+  "executable": "python",
+  "platform": "Linux-5.15.0-181-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "numpy": {
+      "version": "2.5.5",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "c68e4e913f53c614adb7f2a6b5e52a0451060437257c52e43411b5112b63a9bf"
+    },
+    "scipy": {
+      "version": "1.18.1",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "48a02410e3e56f3935841d7f49e2d2d607197aefe701a6f2fa3300c17849d674"
+    },
+    "scikit-learn": {
+      "version": "1.9.1",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "0f56a51985956fd4f4bed558de139da02ed68f33617050bc303aa25dcb1f842c"
+    },
+    "torch": {
+      "version": "2.10.0+cu128",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "b5e5da51520df29e0fab66b32eb263dea932cb1a6d8cf8284881320fcdcfb4db"
+    },
+    "pyarrow": {
+      "version": "26.0.1",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "5e0065ac5489faf56c3496d7a93ea6c49a97e8475e226404f0630fb278ba5aa7"
+    },
+    "pandas": {
+      "version": "2.3.3",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "b67fcdfee53663a53bd1c14e0786a212a3b6ad3135d72d7f7faa5b396acb37d5"
+    },
+    "lightgbm": {
+      "version": "4.7.0",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "99ca17e76cfd01ee3df70adbf6219627f4205b91256a84e5868d2e4e9ae7d1e8"
+    },
+    "catboost": {
+      "version": "1.2.10",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "062a9b6373ce491ba2ef31a35af9d57b72094128e8a36a004a2d03fa72efa22b"
+    },
+    "xgboost": {
+      "version": "3.4.1",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "5e70accae141273d5ac1737feaa13b0ed6808fd9e7f0e9a12ad774eb63b7830b"
+    },
+    "joblib": {
+      "version": "1.6.0",
+      "location": ".venv/lib/python3.13/site-packages",
+      "distribution_record_sha256": "585ff9f9f99590d977d0899761adb7965152c0644cf5c34b705e26df662f7ecf"
+    }
+  },
+  "resolved_downloads_sha256": "39116e433c736b6f792bb648b6c1aff2e5b1cdf1ab7e9a855c4df8aea66d5f47",
+  "formal_training_started": false
+}

@@ -1,0 +1,1 @@
+{"passed": true, "scheduler_pid": 744913, "scheduler_live_verified": true, "completed_now": 133, "required_development": 4299, "actions_after_success": ["prepare-final", "schedule --phase final", "compare-final", "compare-references", "benchmark-final"], "commands_started": 0, "report_and_delivery_still_required": true}

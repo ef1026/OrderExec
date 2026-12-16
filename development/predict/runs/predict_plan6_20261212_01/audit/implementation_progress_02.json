@@ -1,0 +1,34 @@
+{
+  "goal_status": "active",
+  "formal_training_started": false,
+  "completed_this_stage": [
+    "Isolated server environment installed; base NumPy/PyTorch/sklearn environment reused without upgrade",
+    "All 2112 raw files checked against historical SHA256 and row-count manifest",
+    "Development-period turnover/volume ratios support IM multiplier 200 and ETF multiplier 1",
+    "F0-F5 and lazy sequences implemented, artificial and real-data prefix invariance checked",
+    "Plan6 clock-bin sampling implemented independently of historical sampling",
+    "Six neural architectures A-D, AdamW parameter grouping, masked/direction/quantile objectives implemented",
+    "Five tree families A-D and supported branch loss APIs implemented",
+    "Forest leaf-label quantiles implemented with actual bootstrap multiplicities and rational CDF boundary checks",
+    "Train-only median/IQR and unweighted target scaling implemented",
+    "25 unit tests passed on server with tested-source hashes in unit_01/result.json",
+    "Real feature/cache probe passed for 2022-07-22 and 2022-07-25, both symbols",
+    "15 protected local project files verified unchanged",
+    "User disk preference recorded: /data1 free floor 10 GiB, no fixed 60 GiB new-usage cap"
+  ],
+  "pending_required_work": [
+    "Frozen reference model loading and baseline prediction compatibility",
+    "Complete training data/label index and preprocessing cache pipeline",
+    "Neural trainer, horizon/class orchestration, early stopping and outer refit contracts",
+    "Metrics, bootstrap/Holm inference, selection/final-evaluation pipeline",
+    "Resource-aware persistent parallel scheduler, checkpoints and strict recovery",
+    "All-family all-supported-target real-data smoke jobs including GPU and peak resource measurements",
+    "Measured total storage projection and verified storage placement before formal launch",
+    "Complete 4299 development groups, final selected models, historical evaluation and report6"
+  ],
+  "prior_test_findings_resolved": [
+    "Neural serialization comparison now uses eval plus no_grad on both sides, matching inference execution",
+    "Forest parallel predictions use fixed tree-index reduction instead of completion-order addition",
+    "Exact discrete quantile boundary resolves floating accumulation of 0.1 masses at tau=0.9"
+  ]
+}

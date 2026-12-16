@@ -1,0 +1,126 @@
+{
+  "task": {
+    "symbol": "IM",
+    "family": "ridge",
+    "pack": "P2",
+    "mode": "T1",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "348d97ee53821a2381280442",
+    "owner_queue": "ridge_reference",
+    "queues": [
+      "ridge_reference"
+    ],
+    "input_dim": 84
+  },
+  "members": {
+    "h0": {
+      "manifest_sha256": "74415ea4e423eede110b3831d0e6f7f5362327175484723f57b9c7c08274e6fb",
+      "selection": {
+        "ridge": {
+          "identity": {
+            "kind": "fixed",
+            "alpha": 20.0
+          },
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 85,
+        "tree_nodes": 0
+      }
+    },
+    "h1": {
+      "manifest_sha256": "e1b0439ba5698648a92280deb1fbdd8f47be8bec283690c33963e4d6fc1584ea",
+      "selection": {
+        "ridge": {
+          "identity": {
+            "kind": "fixed",
+            "alpha": 20.0
+          },
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 85,
+        "tree_nodes": 0
+      }
+    },
+    "h2": {
+      "manifest_sha256": "2a23e1ece10bb9aaad02f23cf9926a139cd161c79df05d5a6c89eb2465dd2de6",
+      "selection": {
+        "ridge": {
+          "identity": {
+            "kind": "fixed",
+            "alpha": 20.0
+          },
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 85,
+        "tree_nodes": 0
+      }
+    },
+    "h3": {
+      "manifest_sha256": "84367a36379c35caa65857667ddc71f6fa9d2343fd664237645b85d734bc8508",
+      "selection": {
+        "ridge": {
+          "identity": {
+            "kind": "fixed",
+            "alpha": 20.0
+          },
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 85,
+        "tree_nodes": 0
+      }
+    },
+    "h4": {
+      "manifest_sha256": "fa21a91b6eeb3b720a722d3f5fe605abbad51dcac95e8428b7c9a53becb693b8",
+      "selection": {
+        "ridge": {
+          "identity": {
+            "kind": "fixed",
+            "alpha": 20.0
+          },
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 85,
+        "tree_nodes": 0
+      }
+    },
+    "h5": {
+      "manifest_sha256": "dd86063b2dc4dd7c466681f3219b12bc378f467015e1a3e376fa652c5d96ec8f",
+      "selection": {
+        "ridge": {
+          "identity": {
+            "kind": "rho",
+            "rho": 0.01
+          },
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 85,
+        "tree_nodes": 0
+      }
+    }
+  },
+  "evaluation_std": [
+    5.2535698589204225,
+    6.592356326217303,
+    9.128279605274697,
+    12.813051693669594,
+    18.698564022534665,
+    28.764607950039615
+  ]
+}

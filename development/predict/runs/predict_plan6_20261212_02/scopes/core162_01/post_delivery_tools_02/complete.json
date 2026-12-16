@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "test_count": 12,
+  "source_manifest_sha256": "020ac01457d657a3aa2687490e42491738d54ac8a673369e14ff4aa84533c478",
+  "log_sha256": "699e865d8dd1920eafdc0e0d89b56acb19ec279492bfc7a22db9186347ed682b",
+  "production_final_retirement_enabled": false,
+  "change": "Receipt count derives from the authorized task inventory; formal authorization still requires exactly 14. Copy probes report their actual smaller count."
+}

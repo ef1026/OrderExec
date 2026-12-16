@@ -1,0 +1,1 @@
+tools/plan6/export_plan6_core_inventory.py

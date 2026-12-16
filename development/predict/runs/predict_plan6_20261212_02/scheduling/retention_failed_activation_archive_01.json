@@ -1,0 +1,23 @@
+{
+  "source": "development/predict/runs/predict_plan6_20261212_02/retention",
+  "destination": "development/predict/runs/predict_plan6_20261212_02/retention_failed_activation_01",
+  "reason": "Controller still referenced continuation_03; startup failed before creating continuation_04. No training interruption or production weight release.",
+  "files": {
+    "activation.failure_1797059066644487927.json": "e5b3411dfa216bcca6019bef41dd204ffa2e3a9b122c2b3f6905ff011190ac2a",
+    "pre_activation_verification.log": "0139ba369c5dc5d12de123aec888b5f4ccf24fb8a221ba740b17704bc5feb086",
+    "activation.intent.json": "241a2d539a7d45ac34dbd2c4057fa1a50290ee7b96be24df549e3888729e265c",
+    "policy.json": "60393131e38b44e4babe816958b0c7c1d95d96a98b772ee6cc45ad40c833aa1a",
+    "controller_check.log": "c6ae936bfd81315e816f748f5b1f9e9d14c3e8ee497b18d861155b400126b611",
+    "source/continue_formal_04.py": "74ffb2fe1228cc7ad219b5a4c08aaf9e5f3d264a77d8b4528d6effc932a398c9",
+    "source/plan6_resources.py": "87cfb1a7ccca65799b4908f797945aa62c03e7502230d88373ee98a74d66d2a1",
+    "source/run_plan6.py": "947bbd0745346c26771c225bcb24160e1ce40928d3606409e90a3a735ac2256d",
+    "source/run_with_retention.py": "138e766e937eb26456dbe3ab8cfa4b6f16d2b45a322e611dacbfa984ee7fa997",
+    "source/plan6_retention.py": "04e900c347c0cb13e58307a019c45aa6f7019d7c9b88805e3c26a3277f863dab",
+    "consumers/1797059062032095651_2819337.json": "0477069c50e7142ab6c55e6cd9690375ccdb361e2f796410e0843ae0e6f600bc",
+    "consumers/verify_1797059065972842463.json": "6da0779e1206093eb2ebf22998af80b7a04a7e1db0344123a391ef212a93d5f3",
+    "source/__pycache__/run_plan6.cpython-313.pyc": "ca10f183b744a0308b148b24c73577493ecc8ea5d03f015665a64c5fa7a9b8ff",
+    "source/__pycache__/plan6_resources.cpython-313.pyc": "44095fe8333a42baf9d9d77337d97272d89db9930e5efbe77636a66623ea4e87",
+    "source/__pycache__/plan6_retention.cpython-313.pyc": "c16f2898c63371da63cfef2f38d3a41303b539808346ec94fff2136500bd7b5f"
+  },
+  "original_policy_paths_preserved_as_historical_evidence": true
+}

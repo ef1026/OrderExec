@@ -1,0 +1,9 @@
+{
+  "ridge": {
+    "identity": {
+      "kind": "rho",
+      "rho": 0.01
+    },
+    "actual_fits": 6
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "new_verified": [
+    {
+      "task_id": "ce87107eb257fb9f6fd7ff73",
+      "family": "lightgbm",
+      "symbol": "IM",
+      "receipt_sha256": "968012bfd63736b8749191b95dc3b4e5dd0e301d060f2399e7b770f6aef75717"
+    }
+  ],
+  "prior_verified": 4,
+  "formal_expected": 4299,
+  "complete": false
+}

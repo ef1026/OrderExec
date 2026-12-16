@@ -1,0 +1,6 @@
+{
+  "loss": 3.3025133562019447e+19,
+  "all_gradients_finite": true,
+  "norm32": "inf",
+  "norm64": 8.824741586913186e+20
+}

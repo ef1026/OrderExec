@@ -1,0 +1,81 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "IM",
+      "family": "ridge",
+      "pack": "P2",
+      "mode": "T1",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "outer_refit",
+    "horizon_index": 5,
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "91a0f228aa274715d95b8eb689420b69663180f7ed6b7477bc5d32d02cb3e532",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [],
+    "selected": {
+      "ridge": {
+        "identity": {
+          "kind": "rho",
+          "rho": 0.01
+        },
+        "actual_fits": 6
+      }
+    },
+    "device": "cpu",
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model_contract.json": {
+      "bytes": 304,
+      "sha256": "eef9bc6d3d8941ce8c10b90e0bed150f554297d652b199b01015f488fd6be041"
+    },
+    "models.joblib": {
+      "bytes": 1150,
+      "sha256": "1f075f5ba56defd4b309b983dfbcd81fc37ec475a0880938fcc10279e6d2291d"
+    },
+    "parameters_history.json": {
+      "bytes": 339,
+      "sha256": "9bfcb23e4d199970caa2ce6ccc5150fbc68db67fe525603f609121a1548c5ef9"
+    },
+    "preprocessing.json": {
+      "bytes": 11339,
+      "sha256": "d1a83862489117a0122deddc75aa4f1f76a1409fb30c9b55c6672b90b09538fb"
+    },
+    "reload_probe.npz": {
+      "bytes": 54803,
+      "sha256": "606b40bddbcc12c86dbd1216d0e1c7aa4217d3ab73e0e6386fc1d8ed7e8b9bc6"
+    },
+    "selection.json": {
+      "bytes": 106,
+      "sha256": "05a79d20e5fb8cb563cec71d94a23e79c796e0a3777ae2fb93a915c1f31e1740"
+    }
+  },
+  "selection": {
+    "ridge": {
+      "identity": {
+        "kind": "rho",
+        "rho": 0.01
+      },
+      "actual_fits": 1
+    }
+  },
+  "complexity": {
+    "parameter_count": 85,
+    "tree_nodes": 0
+  },
+  "fit_rows": 543,
+  "seconds": 0.0494716539978981,
+  "reload_exact": true
+}

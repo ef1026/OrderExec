@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "scheduler_pid": 744913,
+  "continuation_pid": 744989,
+  "completed_groups_preserved": 28,
+  "committed_manifests_preserved": 3983,
+  "retired_dead_writer_locks": 6,
+  "resource_policy_sha256": "62a748b9e189649663766c65738219abf2e84ad77f2927eb6f8ba9c2a7553c61",
+  "controller_sha256": "627b199a69cd134766a0eb809bb8fbae48710be1bb88191fd3cfd0a5d1903083",
+  "recovery_script_sha256": "cf6897ee1ab640dfcb4c0b4ca22289e9da6bb869953a5bbdfa2f390f24f8b057",
+  "resource_observer_sha256": "87cfb1a7ccca65799b4908f797945aa62c03e7502230d88373ee98a74d66d2a1",
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "all_experiments_complete": false
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "evaluation",
+  "done": 438,
+  "total": 438,
+  "last": [
+    "model_signal_twap_20261206_01",
+    "evaluation",
+    "ETF",
+    "2026-11-27"
+  ],
+  "seconds": 31.910633306019008
+}

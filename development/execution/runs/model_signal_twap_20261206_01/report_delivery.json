@@ -1,0 +1,13 @@
+{
+  "report": "development/report/report3.md",
+  "report_sha256": "ea56e53e3427c924b2cd1f7432e145ed76c949383bf6a6782e15ad8b251e510f",
+  "figures": {
+    "report3_mean_model_signal_twap_20261206_01.png": "c4d87319578739b4355ce3975ed2dec1c898d063cb147941e3f011bf04b0acdc",
+    "report3_tail_model_signal_twap_20261206_01.png": "d54fc0af7f41e6dfe62187dc9d5ca51dc28407d16980b53cf6ea77eb5ad62054",
+    "report3_completion_model_signal_twap_20261206_01.png": "e3c73cf1fc0e51ae07b99e5887960bfc7bc130be4576c3f1d24a9ee829a16472",
+    "report3_oracle_model_signal_twap_20261206_01.png": "3fcc52ac9089580d8d5dae24ad6732957a86b0e76b356d7724101b91052873a9",
+    "report3_ab_model_signal_twap_20261206_01.png": "b15fde719407509e05c227cb2b2932a44a11c992f4be43808ed794a924c86716",
+    "report3_monthly_model_signal_twap_20261206_01.png": "b3a6fa858e216fd24b2974aee3ba4862ff5dabdcf26d1fc23c36dfb1e02fac50"
+  },
+  "script_sha256": "0d1aac88a24a5aa4f23f4299215011d39cd03ddbacb70af567253889c730988c"
+}

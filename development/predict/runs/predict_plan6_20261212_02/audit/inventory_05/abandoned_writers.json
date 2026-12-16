@@ -1,0 +1,62 @@
+[
+  {
+    "task_id": "a314d5ecb75b6bb1ac0e3766",
+    "path": "development/predict/runs/predict_plan6_20261212_02/models/a314d5ecb75b6bb1ac0e3766/inner_fit/h1/abandoned_writer_1797041705730475865.json",
+    "sha256": "f8ab7a7787e206e50392c1a07213a0ef354496b84e0dfc660fa77cb988d7b6ff",
+    "owner": {
+      "pid": 122506,
+      "hostname": "compute-host",
+      "started_ns": 1797041485573292714
+    }
+  },
+  {
+    "task_id": "91a6c0cfb71c7e1644ef7892",
+    "path": "development/predict/runs/predict_plan6_20261212_02/models/91a6c0cfb71c7e1644ef7892/outer_refit/h0/abandoned_writer_1797041510412210779.json",
+    "sha256": "998bd55ecb9a8f276e5e4c371989144d6f8c7e98cf9a4a7e03fa077511f3c43a",
+    "owner": {
+      "pid": 4098380,
+      "hostname": "compute-host",
+      "started_ns": 1797041489790166901
+    }
+  },
+  {
+    "task_id": "237110d0cf462e4e7a5f0afd",
+    "path": "development/predict/runs/predict_plan6_20261212_02/models/237110d0cf462e4e7a5f0afd/inner_fit/h1/abandoned_writer_1797041510545089936.json",
+    "sha256": "ca6fc58a4faf12aa961b3a4afdb8c7ab48785cbb2c9a65be796aba48715bdf43",
+    "owner": {
+      "pid": 124231,
+      "hostname": "compute-host",
+      "started_ns": 1797041484178853715
+    }
+  },
+  {
+    "task_id": "3c47191ccd40012da45ec369",
+    "path": "development/predict/runs/predict_plan6_20261212_02/models/3c47191ccd40012da45ec369/inner_fit/h5/abandoned_writer_1797041510524081251.json",
+    "sha256": "8ae6549073126d4c71b83e7bb1a7b396804134d368cc75029ffe190f78021bce",
+    "owner": {
+      "pid": 4134207,
+      "hostname": "compute-host",
+      "started_ns": 1797041360792947751
+    }
+  },
+  {
+    "task_id": "fdf48654e71ac352bea98f81",
+    "path": "development/predict/runs/predict_plan6_20261212_02/models/fdf48654e71ac352bea98f81/outer_refit/h2/abandoned_writer_1797041510466690254.json",
+    "sha256": "01b03a07acdcc269842748a21717f205f0c105b42e8ee03c6c9d86718988ec02",
+    "owner": {
+      "pid": 3929858,
+      "hostname": "compute-host",
+      "started_ns": 1797041276535317041
+    }
+  },
+  {
+    "task_id": "d438c8f00ca1f292d98a5236",
+    "path": "development/predict/runs/predict_plan6_20261212_02/models/d438c8f00ca1f292d98a5236/inner_fit/h2/abandoned_writer_1797041510412513110.json",
+    "sha256": "e69eabb611c4926f9d8a0356a58d86061521759794868fe0955e8a7a8088212c",
+    "owner": {
+      "pid": 4074957,
+      "hostname": "compute-host",
+      "started_ns": 1797041031599426296
+    }
+  }
+]

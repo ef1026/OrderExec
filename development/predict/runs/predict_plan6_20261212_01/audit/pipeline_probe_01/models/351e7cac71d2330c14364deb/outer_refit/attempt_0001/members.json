@@ -1,0 +1,43 @@
+{
+  "task": {
+    "symbol": "IM",
+    "family": "catboost",
+    "pack": "P2",
+    "mode": "T2",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "351e7cac71d2330c14364deb",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  "members": {
+    "joint": {
+      "manifest_sha256": "b4600286959cd985e18ab1b45549f75976626bc4bb2dc3db38d751f95d42692a",
+      "selection": {
+        "regression": {
+          "rounds": 20,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 620
+      }
+    }
+  },
+  "evaluation_std": [
+    5.2535698589204225,
+    6.592356326217303,
+    9.128279605274697,
+    12.813051693669594,
+    18.698564022534665,
+    28.764607950039615
+  ]
+}

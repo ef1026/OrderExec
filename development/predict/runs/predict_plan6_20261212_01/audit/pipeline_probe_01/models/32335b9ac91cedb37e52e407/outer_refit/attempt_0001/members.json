@@ -1,0 +1,108 @@
+{
+  "task": {
+    "symbol": "IM",
+    "family": "extra_trees",
+    "pack": "P2",
+    "mode": "T4",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "32335b9ac91cedb37e52e407",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 84
+  },
+  "members": {
+    "h0": {
+      "manifest_sha256": "18d043f1637ec53f268ef10e7b683aa863fc54709d0655ff788aa1ed547f7275",
+      "selection": {
+        "regression": {
+          "rounds": 20,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 88
+      }
+    },
+    "h1": {
+      "manifest_sha256": "320f7e0ac511153f1592d9a494b51d5edd13e8e003e36e7b1246f271de379fe0",
+      "selection": {
+        "regression": {
+          "rounds": 20,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 86
+      }
+    },
+    "h2": {
+      "manifest_sha256": "efcc98375a0de5e0c3bfff2d5d9f36a7927258ad88eeadedd2babaf82b6f15c3",
+      "selection": {
+        "regression": {
+          "rounds": 20,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 78
+      }
+    },
+    "h3": {
+      "manifest_sha256": "51e3671537143c074b2226e6dec533df9328ae74c8296c435a6a609e81451bbd",
+      "selection": {
+        "regression": {
+          "rounds": 20,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 86
+      }
+    },
+    "h4": {
+      "manifest_sha256": "cd5a8290302e75a599c3cae3e36c312a732ac92d24885de6e360649cb14e4c92",
+      "selection": {
+        "regression": {
+          "rounds": 20,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 78
+      }
+    },
+    "h5": {
+      "manifest_sha256": "68a8295b9794ce51bbd0f428e1552213dddd4afbed649479f4f566df8a2df5d2",
+      "selection": {
+        "regression": {
+          "rounds": 20,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 60
+      }
+    }
+  },
+  "evaluation_std": [
+    5.2535698589204225,
+    6.592356326217303,
+    9.128279605274697,
+    12.813051693669594,
+    18.698564022534665,
+    28.764607950039615
+  ]
+}

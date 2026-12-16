@@ -1,0 +1,21 @@
+{
+  "AGENTS.md": "e66d5da9bcc911de30ce2378f4d2d8c602c8979f0c12ca4df23cfe7e7a3a7347",
+  "algos.py": "2ff4ca6013d848fbbd0a400a10bea11e3c1fef21ee401951ded961416c1c4daa",
+  "development/README.md": "86d975fccb84b2d9ade301c4991b0b13e3262d59b2743faccffa131279381586",
+  "development/predict/README.md": "26382a241cfd2303edfee4047de52b74d44e81554594c9663f2b0113fbdbbadb",
+  "development/predict/common/labels.py": "e5131d9142e3c51af2bb9823bdf3d8511df5d01b6a58a8bd5aaec7aba3744ec3",
+  "development/predict/common/market.py": "2b2665209d7d58e0d312bc3d140a28772fa42e2ecca53c8961aa59ebe510da73",
+  "development/predict/common/p0.py": "922caba3368ba96b4eef036ac3f68652c5396b653b8dab728be618a93086044d",
+  "development/predict/configs/feature_scan.json": "a025ee28f31d599358b652e973f3ba126dc3e7f8330b600ad7b3d009225670ee",
+  "development/predict/configs/first_round_training.json": "54d9f1c5a92612142cc23309144539da14550570994a79a4b3a15843ca90ae27",
+  "development/predict/method/mlp/README.md": "ff70e096868b460c083852bce3c192eace5dfee716f42bfac3c1175e2ad09a5d",
+  "development/predict/method/oracle_executor/README.md": "ceb099f2aa20ac3bcdeb7b00bdd79937f565d9e9d7637531b834bb4360208933",
+  "development/predict/method/ridge/README.md": "045c7e513caad2d5ae15a78255d113c773de7f2739736a3f5d56a3fbbddc3594",
+  "development/predict/run.py": "b9f66bee87817be161a59e659f3994a74ad6eefd86f853c79488bb952d12498e",
+  "development/predict/tests/test_p0.py": "3ca3a1f0806d81650e127f3ae53647b908cd0aeedcaba00b98a0e453a34636d4",
+  "development/requirements.txt": "c288f17ad38ab7be04d3f2ca1126b36018d3b7541390dadbaeb1dfa68b05a4f9",
+  "evaluate.py": "7220aee1aa06e1059135f2765ef29a35ae5d7ab9a43001679082b72abb7eb7e8",
+  "plan.md": "341640b4fbb09660f2019295f41fb9819a6d13ea2ec15240c9afb40c2ce88ccf",
+  "proposal.md": "bc929dd9d4a8f53fa20cf85f4462e62108eeddbd40f1de85a3f22b7adb2c579c",
+  "requirements.txt": "9631c4b2e71e77d6aea1d2755a33cd885ee68152c2f7ebb6c773b8d481edeb8d"
+}

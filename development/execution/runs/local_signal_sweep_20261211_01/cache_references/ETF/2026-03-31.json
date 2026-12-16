@@ -1,0 +1,26 @@
+{
+  "source": "development/execution/runs/model_signal_twap_20261206_01/cache/ETF/2026-03-31",
+  "source_complete_sha256": "d8eb5d7175d83486f64fbc39a546a8122f666310e72b6af4c6c5134f19598814",
+  "files": {
+    "ETF_E5_ridge_s0.npz": "26326f7afdc8030ba608ea8e7b255244afbb5cf966d4c80f2cd8afd39d80c955",
+    "index.npz": "2ab65b93ecafb2ec1a7a92db4398a853b835524aad7e1cb8ade22fb11937136a",
+    "ETF_E5_mlp_s2.npz": "9869d02b2eccf42643d2acb56519c73c194427e90b1660f99ee62d0fec6a9f8c",
+    "ETF_E3_mlp_s2.npz": "d1ce005ef3b84e14032e59e52961b241dbfc9f22cbdeccae8b220110f55707e0",
+    "ETF_E3_ridge_s0.npz": "986d046d61917b0e2f9b4ebd2d2836971d0b8c1a26fccaa6cbd84c7f827f34cd",
+    "ETF_E5_mlp_s1.npz": "c0006f49387f31bfc9723a4c948e9a42c3ff527b81a2409542c7ef056cd02838",
+    "ETF_E5_mlp_s0.npz": "ae652adf833062d59660f43bae9835cde945cd7879c2bf8629328a156e8ad2fc",
+    "ETF_E3_mlp_s0.npz": "cd8922fd2d7e1447e23ced616ad17c7e3c92d1877a391e684bc47e192da7e77f",
+    "ETF_E3_mlp_s1.npz": "c0c5b54d098d628f20e34c53c7a95b95cb2b55c8e9289fdc0cc32c1c5c9f5690"
+  },
+  "data_sha256": "4094f8fc23710a84d48867536159d59390319119b19219817ee716861fca7d27",
+  "models": {
+    "ETF_E3_ridge_s0": "6e3dc9822418f09dbce1d406a9a5a6a4ec12de69058f1f81fc32f4d0b71c0679",
+    "ETF_E5_ridge_s0": "9f2c91becdbf535ee00b1f45213178e3819a008e91b16e2601f1b77532d69bb4",
+    "ETF_E3_mlp_s0": "a1c99ff07625046d700573af46490e6f906011cbcb118bc115cde5bec25f8ec8",
+    "ETF_E3_mlp_s1": "00b68d2c7da2ac5604bdae366d3377ef4b086805386138f014f0af9741df1d93",
+    "ETF_E3_mlp_s2": "c61bef22b42f05ea802a22898d4c2ad00b02d654389a337425831a625c32ac2b",
+    "ETF_E5_mlp_s0": "b3b4cd1a8e9beb9e907a2101fb02e11098c53c7ab4be11d2829891705daf8cde",
+    "ETF_E5_mlp_s1": "1a280d78a4f92792f00c90415c9a78f52fb218aa54d44b0603a7558922726cc2",
+    "ETF_E5_mlp_s2": "8176d7c6829fed5823f9849ee72f14392ab21c7a055ca3045f94af436767a356"
+  }
+}

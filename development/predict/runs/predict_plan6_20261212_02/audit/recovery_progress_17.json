@@ -1,0 +1,34 @@
+{
+  "time_ns": 1797048629917665441,
+  "passed": true,
+  "prior_evidence_sha256": {
+    "development/predict/runs/predict_plan6_20261212_02/audit/inventory_06/complete.json": "3a8a575ae6515ab22f98d50f037c9cc0ae34ec69d5389ecb9fd8ea2a21b760cb",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_01.json": "642dc5536017fbe4883f0b9c3dc1881d7f1b3b7ee0d4b03d08c0e2e03f885936",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_02.json": "e483d91c493d2ab8449050a1d8472b32561ec2b31884a19d2c17fc2ad6e871a2",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_03.json": "c71e635b89905f3ba93c78d4f5d15dad78cbdc55719335a17ff70b67405ee0cd",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_04.json": "fabcc3ef0ee79232b90475a9a42f5349cc43b2ab735e215100dcdd838afcbf78",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_05.json": "ff354ca10a39bcda5b2561331e6db145dfb5ab457c5f8f722492a09bb6915b52",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_06.json": "2f5a39bd07595436df0c289204458880a563498b68e303539b24e1342e70df50",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_07.json": "6e030d1209c0b433815e881a7ffd9af80402568afc0f366d3668a10bd322d256",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_08.json": "38d0f590213b0d482bcaf36c68a927679c69d2b8d5bfb53c80b253de3a412fd0",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_09.json": "122c24372a482cdb9b214d9bc18149c2f00b9dbb7bdd5dfa62a9cf46fcc781a4",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_10.json": "c01f35656298ccf8c5601d8cabb38c89e55d7b5d7ac8ab5551fd33f8b83b99b3",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_11.json": "a208096b3cc609e97679948d2372fdb6f34017f32008a3d9830bf349ad90dfda",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_12.json": "bd71cc40e6130a5ae60d1466170034d9b5aca8c85771f93e380e1aa8d72ffea0",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_13.json": "0d0b39a41525191f9f1f6cce4125beda87e2ffadae61cc4806417df8ae109f3a",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_14.json": "7c706fafa54c9e11a4f0329392733f470edb9c7b88ff11d800acb709165a14b6",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_15.json": "8b5f91eb6069f1d3041dca03210d91eea6804fb131e70d99aec6e15bb4418f74",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_16.json": "2e096690be8319821cbcd55fea78a82f4356247ed579e4f970498df0cb39be6b"
+  },
+  "prior_verified_groups": 49,
+  "new_verified_groups": {
+    "4ec7503052e2b5ab52549480": {
+      "family": "transformer",
+      "symbol": "ETF",
+      "receipt_sha256": "ffa5da99822ce3f22595dda3babd0af356e14ec418070a2e55ef4d2998b21693"
+    }
+  },
+  "total_verified_groups": 50,
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "all_experiments_complete": false
+}

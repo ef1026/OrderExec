@@ -1,0 +1,17 @@
+bootstrap 10/66
+bootstrap 20/66
+bootstrap 30/66
+bootstrap 40/66
+bootstrap 50/66
+bootstrap 60/66
+bootstrap 66/66
+P5 paired statistics complete.
+Audit 50/345
+Audit 100/345
+Audit 150/345
+Audit 200/345
+Audit 250/345
+Audit 300/345
+Audit 345/345
+{"traces": 5439960, "decisions": 57119580, "integer_optimality_checks": 54322512, "model_signal_checks": 50772960, "partitions": 345, "simulations": 250238160, "referenced_rows": 6982800, "skipped_arrival_windows": 0, "old_trace_checks": 0}
+Report5 generated: 131 figure/index files.

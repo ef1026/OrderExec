@@ -1,0 +1,34 @@
+{
+  "run_id": "decoupled_20261205_03",
+  "passed": true,
+  "registered_model_configs": 80,
+  "registered_runs_with_seeds": 160,
+  "unique_ridge": 24,
+  "unique_mlp": 72,
+  "ridge_candidate_fits": 144,
+  "model_validation_days": 117,
+  "execution_validation_days": 126,
+  "final_evaluation_days": 219,
+  "report_files": {
+    "execution_checklist.json": "93f830adef16b08a243da56ff86ec3bd28a9eb1b612c1100277858f444ae7803",
+    "independent_audit.json": "3bf9b585bb3722904c7ef9e6f09b37f2f830041614cdb65fa4abb0c4a9d0c1fc",
+    "source_and_configuration.tar.gz": "b8c01064bf99be112c5118f07d032cdee30072b364be0650d79dde2fb2ed8300",
+    "../../../../report/report.md": "d281bf4da1c8f58f03a9530c862ee3a1e5c0295cd3698515ce596a7d88d2d854",
+    "../../../../report/figures/oracle_costs.png": "36b1182a94290b781371238eea72bd41f323865aec6f7cbb31ba671ea5f44a88",
+    "../../../../report/figures/prediction_accuracy.png": "5566b08bc384ec943f308f0d2ff8ca03ea57384147b905bc2778b87d73e83913",
+    "../../../../report/figures/lambda_mse_improvement.png": "0adb4caa67f81809c87789b82d880e40dec9928358fd4b05d4fa35b172790be9"
+  },
+  "detailed_records_location": "development/predict/runs",
+  "unfinished_items": [],
+  "report_consolidation": {
+    "date": "2026-12-05",
+    "scope": "local report consolidation; experiment metrics and audit records unchanged",
+    "superseded_report_sha256": {
+      "prediction_report.md": "be487e0146057b7b2e622ed2ff700dc3bfb00e02a18ae1979c2f8376380bee13",
+      "execution_report.md": "3eec47397e065c24085f53a35761781496528eaf006e0008b37cadccaf6549fb",
+      "execution_report_execution_validation.md": "da7a22a2c9111f421b660f7af5dd9789389e498d2a1203a6daba389543b0cbe3",
+      "execution_report_final_evaluation.md": "6f5db4fb59e8b4c0fd91ef13ff9d5a5189c0bd96c7eaaf79900174607a94bc75"
+    },
+    "current_report": "../../../../report/report.md"
+  }
+}

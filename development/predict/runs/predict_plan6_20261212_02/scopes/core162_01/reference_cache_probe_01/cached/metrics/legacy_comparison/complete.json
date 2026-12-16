@@ -1,0 +1,109 @@
+{
+  "identity": {
+    "code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+    "inventory": {
+      "references": [
+        {
+          "reference_id": "legacy_ETF_mlp_seed0",
+          "path": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed0",
+          "symbol": "ETF",
+          "method": "mlp",
+          "seed": 0,
+          "complete_sha256": "6b906ce428b4b55724c094bb21917bfd8f640f15c43260b7c18e60f1d7ea9afc"
+        },
+        {
+          "reference_id": "legacy_ETF_mlp_seed1",
+          "path": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed1",
+          "symbol": "ETF",
+          "method": "mlp",
+          "seed": 1,
+          "complete_sha256": "d1150377c291f23303df71b99eb68d2e3dced8212de850e5dd95f25a54b0e37b"
+        },
+        {
+          "reference_id": "legacy_ETF_mlp_seed2",
+          "path": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed2",
+          "symbol": "ETF",
+          "method": "mlp",
+          "seed": 2,
+          "complete_sha256": "d5c8ab9e16b811b96c76319eb08a8e81f249d52d8103c841471de28f4e55e9f9"
+        },
+        {
+          "reference_id": "legacy_ETF_ridge_seed0",
+          "path": "development/predict/runs/ridge/E6_lambda_0.0/ETF/decoupled_20261205_03",
+          "symbol": "ETF",
+          "method": "ridge",
+          "seed": 0,
+          "complete_sha256": "8787ab2aefb8c916268d34ae94cea84b79bbc0f5ef9e966bb3290c4601702ee9"
+        },
+        {
+          "reference_id": "legacy_IM_mlp_seed0",
+          "path": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed0",
+          "symbol": "IM",
+          "method": "mlp",
+          "seed": 0,
+          "complete_sha256": "46b48f7d464e6c4ab2b014cdf12febd64ce0675420f78ab2b80807d2737cdc18"
+        },
+        {
+          "reference_id": "legacy_IM_mlp_seed1",
+          "path": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed1",
+          "symbol": "IM",
+          "method": "mlp",
+          "seed": 1,
+          "complete_sha256": "648c12e160381d660a9019d7bc5f919e5ad89fdcd3bf40a0a3f7eb4f3c630d71"
+        },
+        {
+          "reference_id": "legacy_IM_mlp_seed2",
+          "path": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed2",
+          "symbol": "IM",
+          "method": "mlp",
+          "seed": 2,
+          "complete_sha256": "ca29631c9897ae9529664d4f3b78e5a43b07a89e723a85f9f5d0b1033bf9dbf5"
+        },
+        {
+          "reference_id": "legacy_IM_ridge_seed0",
+          "path": "development/predict/runs/ridge/E5_lambda_0.0/IM/decoupled_20261205_03",
+          "symbol": "IM",
+          "method": "ridge",
+          "seed": 0,
+          "complete_sha256": "bad2dc63cf57388a069d69052126635525435f7e8d1581dc3b29297266e6f3d4"
+        }
+      ],
+      "source_manifest_sha256": "5fc931f8a26dd564595e1a6d4935e5e0d834f89d6de2bf017de3ef51805430ea",
+      "compatibility_receipt_sha256": "a91d5e01834dcdd70c95d7f853a2f7051abca3a006cf06a4852228f6f0ee46f1"
+    },
+    "source_manifests": {
+      "legacy_IM_mlp_seed0/engineering_evaluation": "b7026ee544a6334147923d3774f02416a27d3f12412d2421fe97a81e0652208d",
+      "legacy_IM_mlp_seed1/engineering_evaluation": "2ca9fd42e08f5fd3282503d81a729c3e9d2d45187878119454d51e6d97716e17",
+      "legacy_IM_mlp_seed2/engineering_evaluation": "970a5d24cbb3ab6ed4c92f9485eeeec00042eb70eacb61014a0e305b8378ca7d",
+      "legacy_IM_ridge_seed0/engineering_evaluation": "1f66a78f10d0a69cde23af4c76f0146ca77eaf406452670ff2db8e455a5955c2",
+      "8258dcebe4c9ba3548f2f27a/engineering_evaluation": "8885c9c40b06543d661046dd74082efd86be7ed607de4e0f46ad00cb9b0d7871",
+      "348d97ee53821a2381280442/engineering_evaluation": "a0192bda38f20ea9424131300932ed79b83815422153c8974bfbb8c8870f6427",
+      "legacy_ETF_mlp_seed0/engineering_evaluation": "9ea10e5f931dd1a976dc50f54c1b9713e26d32733aa526cab86dd1c7f285b20d",
+      "legacy_ETF_mlp_seed1/engineering_evaluation": "653daba00195fcf91859d0d653cd3033d94ad78c1f13b2625f968879800b4202",
+      "legacy_ETF_mlp_seed2/engineering_evaluation": "3aa2407cc70539947fee8f3be2c610da1a730d1a15ca93dc3f9e33ec02c3e8df",
+      "legacy_ETF_ridge_seed0/engineering_evaluation": "ff48adc00701f8a74e4ed41ae665e09abb46637ff9289cec503a5fd8cb5d61f3",
+      "309952a0da09bf3795865d77/engineering_evaluation": "56ff2c2450602640fb5636b2be0e6de3cf3b68b1f5507f2e0c9b129aea37da82",
+      "bc1199ccc48af2a7a16edb9b/engineering_evaluation": "c78033155849c67b4153752a216800df48bec2806666dffb649c01b7f3e9e02e"
+    },
+    "formal_main_ranking": false,
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "comparisons.json": {
+      "bytes": 68376,
+      "sha256": "6d5646db5cab4f95494b3926756a764f2829cc10c5bd3d6137d25f57c72d0e26"
+    },
+    "interpretation.json": {
+      "bytes": 270,
+      "sha256": "93a92db4b205d4f10d2c46c37c75874036e9dc520a4f8bec3d25fa74f389336d"
+    },
+    "summaries.json": {
+      "bytes": 21575,
+      "sha256": "087cd21216ca1c2d6344095b6962a307206a76991a5a24092f036213806f5a71"
+    }
+  },
+  "comparisons": 16,
+  "historical_models": 8,
+  "delivery_complete": false
+}

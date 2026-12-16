@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "measurements": [
+    {
+      "task": {
+        "symbol": "ETF",
+        "family": "transformer",
+        "pack": "P2",
+        "mode": "T2",
+        "horizon": null
+      },
+      "training_days": 469,
+      "training_rows": 869104,
+      "prepared_array_bytes": {
+        "x": 431075584,
+        "y": 41716992,
+        "valid": 5214624,
+        "weight": 6952832,
+        "sequence": 2044132608
+      },
+      "parameter_updates": 0,
+      "used_for_selection": false,
+      "original_IQR_rule_unchanged": true,
+      "forward_backward_batch": 256,
+      "seconds": 51.61293244548142,
+      "peak_process_rss_bytes": 19976552448
+    },
+    {
+      "task": {
+        "symbol": "IM",
+        "family": "transformer",
+        "pack": "P2",
+        "mode": "T2",
+        "horizon": null
+      },
+      "training_days": 469,
+      "training_rows": 484811,
+      "prepared_array_bytes": {
+        "x": 162896496,
+        "y": 23270928,
+        "valid": 2908866,
+        "weight": 3878488,
+        "sequence": 1419526608
+      },
+      "parameter_updates": 0,
+      "used_for_selection": false,
+      "original_IQR_rule_unchanged": true,
+      "forward_backward_batch": 256,
+      "seconds": 52.41403025109321,
+      "peak_process_rss_bytes": 16224051200
+    },
+    {
+      "task": {
+        "symbol": "ETF",
+        "family": "ridge",
+        "pack": "flat_P2",
+        "mode": "T1",
+        "horizon": 5
+      },
+      "training_days": 469,
+      "training_rows": 801517,
+      "prepared_array_bytes": {
+        "x": 4565440832,
+        "y": 6412136,
+        "valid": 801517,
+        "weight": 6412136,
+        "sequence": null
+      },
+      "parameter_updates": 0,
+      "used_for_selection": false,
+      "original_IQR_rule_unchanged": true,
+      "seconds": 50.03535707015544,
+      "peak_process_rss_bytes": 19441627136
+    }
+  ],
+  "failures": []
+}

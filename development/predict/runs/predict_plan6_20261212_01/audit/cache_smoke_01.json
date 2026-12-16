@@ -1,0 +1,61 @@
+{
+  "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+  "days": 4,
+  "start": "2022-07-22",
+  "end": "2022-07-25",
+  "partitions": [
+    {
+      "symbol": "ETF",
+      "day": "2022-07-22",
+      "ready_counts": [
+        2147,
+        2075
+      ],
+      "anchor_counts": [
+        900,
+        889
+      ],
+      "reused": false
+    },
+    {
+      "symbol": "ETF",
+      "day": "2022-07-25",
+      "ready_counts": [
+        1783,
+        1967
+      ],
+      "anchor_counts": [
+        752,
+        846
+      ],
+      "reused": false
+    },
+    {
+      "symbol": "IM",
+      "day": "2022-07-22",
+      "ready_counts": [
+        3377,
+        1767
+      ],
+      "anchor_counts": [
+        300,
+        172
+      ],
+      "reused": false
+    },
+    {
+      "symbol": "IM",
+      "day": "2022-07-25",
+      "ready_counts": [
+        3240,
+        1696
+      ],
+      "anchor_counts": [
+        276,
+        155
+      ],
+      "reused": false
+    }
+  ],
+  "data_audit_sha256": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892"
+}

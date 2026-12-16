@@ -1,0 +1,62 @@
+.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+======================================================================
+ERROR: test_all_supported_branch_objectives_and_reload (test_plan6_trees.TreeApiContract.test_all_supported_branch_objectives_and_reload) (family='xgboost', objective='classification')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "development/predict/tests/test_plan6_trees.py", line 34, in test_all_supported_branch_objectives_and_reload
+    model, info = fit_branch(family, "A", 0, objective, x[:1000], y[:1000], weight[:1000],
+                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        validation=(x[1000:], y[1000:], weight[1000:]), rounds=4, quantile=.5)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "development/predict/common/plan6_trees.py", line 87, in fit_branch
+    model.fit(x, y, sample_weight=weight, verbose=False, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.13/site-packages/xgboost/core.py", line 569, in inner_f
+    return func(**kwargs)
+  File ".venv/lib/python3.13/site-packages/xgboost/sklearn.py", line 1857, in fit
+    self._Booster = train(
+                    ~~~~~^
+        params,
+        ^^^^^^^
+    ...<9 lines>...
+        callbacks=self.callbacks,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ".venv/lib/python3.13/site-packages/xgboost/core.py", line 569, in inner_f
+    return func(**kwargs)
+  File ".venv/lib/python3.13/site-packages/xgboost/training.py", line 195, in train
+    bst = cb_container.before_training(bst)
+  File ".venv/lib/python3.13/site-packages/xgboost/callback.py", line 186, in before_training
+    model = c.before_training(model=model)
+  File ".venv/lib/python3.13/site-packages/xgboost/callback.py", line 385, in before_training
+    self.starting_round = model.num_boosted_rounds()
+                          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File ".venv/lib/python3.13/site-packages/xgboost/core.py", line 2929, in num_boosted_rounds
+    _check_call(_LIB.XGBoosterBoostedRounds(self.handle, ctypes.byref(rounds)))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.13/site-packages/xgboost/_c_api.py", line 190, in _check_call
+    raise XGBoostError(py_str(_LIB.XGBGetLastError()))
+xgboost._c_api.XGBoostError: [09:25:29] /__w/xgboost/xgboost/src/common/common.cu:16: /__w/xgboost/xgboost/src/common/cuda_dr_utils.cc: 28: cudaErrorNoDevice: no CUDA-capable device is detected
+Stack trace:
+  [bt] (0) .venv/lib/python3.13/site-packages/xgboost/lib/libxgboost.so(+0x21ec5c) [0x7f52b3a1ec5c]
+  [bt] (1) .venv/lib/python3.13/site-packages/xgboost/lib/libxgboost.so(+0xaadc5e) [0x7f52b42adc5e]
+  [bt] (2) .venv/lib/python3.13/site-packages/xgboost/lib/libxgboost.so(+0x306a82) [0x7f52b3b06a82]
+  [bt] (3) .venv/lib/python3.13/site-packages/xgboost/lib/libxgboost.so(+0x307d33) [0x7f52b3b07d33]
+  [bt] (4) /lib/x86_64-linux-gnu/libc.so.6(+0x99ee8) [0x7f5d11191ee8]
+  [bt] (5) .venv/lib/python3.13/site-packages/xgboost/lib/libxgboost.so(+0x306855) [0x7f52b3b06855]
+  [bt] (6) .venv/lib/python3.13/site-packages/xgboost/lib/libxgboost.so(+0xaafbf5) [0x7f52b42afbf5]
+  [bt] (7) .venv/lib/python3.13/site-packages/xgboost/lib/libxgboost.so(+0xaae73c) [0x7f52b42ae73c]
+  [bt] (8) .venv/lib/python3.13/site-packages/xgboost/lib/libxgboost.so(+0xe67416) [0x7f52b4667416]
+
+
+
+----------------------------------------------------------------------
+Ran 62 tests in 2.860s
+
+FAILED (errors=1)

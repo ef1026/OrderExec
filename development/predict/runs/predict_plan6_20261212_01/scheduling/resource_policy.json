@@ -1,0 +1,18 @@
+{
+  "status": "preflight_policy_not_training_started",
+  "preferred_root": ".",
+  "data1_free_floor_bytes": 10737418240,
+  "fixed_new_usage_cap_bytes": null,
+  "disk_admission_rule": "free_bytes - outstanding_write_reservations - next_task_peak_temporary_and_final_bytes >= data1_free_floor_bytes",
+  "disk_policy_source": "User instruction relayed from side chat: prioritize /data1 and retain only 10 GiB free; supersedes the earlier 60 GiB incremental usage budget and plan6 disk reserve preference.",
+  "delete_existing_data": false,
+  "initial_ram_budget_bytes": 137438953472,
+  "host_ram_reserve_fraction": 0.2,
+  "gpu_memory_reserve_fraction": 0.2,
+  "initial_cpu_training_workers": 4,
+  "threads_per_tree_worker": 4,
+  "initial_gpu_training_workers": 1,
+  "preferred_gpu": 6,
+  "recheck_other_jobs_before_launch": true,
+  "formal_launch_requires_measured_storage_projection": true
+}

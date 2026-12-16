@@ -1,0 +1,7 @@
+{
+  "identity": "83ec25f871b12f0b40788bb6a27e1845e38600360a95fb3e9aadd0e01705a6da",
+  "smoke_run": "model_execution_20261205_01_smoke",
+  "split": "smoke",
+  "daily_partitions": 8,
+  "trace_audits": 664
+}

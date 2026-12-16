@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "family": "tcn",
+    "mode": "T2",
+    "symbol": "ETF",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "b24b3f6414ade16e936776012d4daa89422b8af9e483453e352ff3b1ef70335a",
+    "dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "device": "cuda:0",
+    "config": "A",
+    "seed": 0,
+    "stage": "smoke",
+    "maximum_epochs": 2,
+    "maximum_trees_or_rounds": 20
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model.pt": {
+      "bytes": 162737,
+      "sha256": "03eb0618108e8763987adf1e2d465ad5312c4834e8d3ca974f0c95fe10c289d0"
+    },
+    "parameters_history.json": {
+      "bytes": 6062,
+      "sha256": "167749e059be736d86325132e9f44ae7c4589c13f33a2416b08c054a9bb9c66a"
+    },
+    "preprocessing.json": {
+      "bytes": 19972,
+      "sha256": "97c64bd92735c2d72147621f98447e37e683a4d86c44dad630cc6c172923f2f0"
+    },
+    "probe_predictions.npz": {
+      "bytes": 5708,
+      "sha256": "48f82e969d656f68940d2292d69fc5a5171fe5475ee01e4b3037d730330ca75e"
+    }
+  },
+  "passed": true,
+  "symbol": "ETF",
+  "family": "tcn",
+  "mode": "T2",
+  "training_rows": 3266,
+  "seconds": 0.7595084793865681,
+  "worker_lifetime_peak_rss_bytes": 2338418688,
+  "validation_reuses_training_dates": true,
+  "used_for_selection": false,
+  "physical_cuda_visible_devices": "6"
+}

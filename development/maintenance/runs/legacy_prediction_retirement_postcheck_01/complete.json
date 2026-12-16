@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "archive_complete_sha256": "d2379f90f31b3f06f9841cd98a7f0b6fb53cd16c7d144f49a9d063ce333ab2cb",
+  "protected_original_sources": {
+    "raw_file_count": 2112,
+    "raw_bytes_rehashed": 602612126,
+    "historical_models_verified": 96,
+    "historical_artifacts_verified": 576,
+    "data_manifest_sha256": "16c93f938c98f04ce564c8ec9fdad8f4f0e3e2fb0d3f929866891964469c473d",
+    "historical_model_manifest_sha256": "5fc931f8a26dd564595e1a6d4935e5e0d834f89d6de2bf017de3ef51805430ea",
+    "operation": "Byte hashes only; no label construction or model inference."
+  },
+  "cases": [
+    {
+      "model": "development/predict/runs/ridge/E3_lambda_0.0/IM/decoupled_20261205_03",
+      "split": "model_validation",
+      "day": "2025-01-03",
+      "rows": 22860,
+      "sha256": "0ba53f502a9cb95e0b4403ea439d215fe8e66339c32b0aff533d73a9a6ee0637",
+      "exact_original_parquet_bytes": true,
+      "chunk_rows": 65536,
+      "bytes": 3879057
+    },
+    {
+      "model": "development/predict/runs/ridge/E1_lambda_0.0/ETF/decoupled_20261205_03",
+      "split": "model_validation",
+      "day": "2025-01-03",
+      "rows": 983,
+      "sha256": "7a42452d1ca239a419fd6dfb40747318454365c28f052eb5b072c0a5f60288c6",
+      "exact_original_parquet_bytes": true,
+      "chunk_rows": 65536,
+      "bytes": 178533
+    },
+    {
+      "model": "development/predict/runs/mlp/E3_lambda_0.0/IM/decoupled_20261205_03_seed0",
+      "split": "final_evaluation",
+      "day": "2026-01-06",
+      "rows": 15192,
+      "sha256": "c7feeb045885dba1aa3806761ae4704d8e6fb7932084a5c9cd99ab1df2479ef0",
+      "exact_original_parquet_bytes": true,
+      "chunk_rows": 65536,
+      "bytes": 2487274
+    },
+    {
+      "model": "development/predict/runs/mlp/E1_lambda_0.0/ETF/decoupled_20261205_03_seed0",
+      "split": "final_evaluation",
+      "day": "2026-01-06",
+      "rows": 976,
+      "sha256": "f525e01a880a8a52fc9519798276154f9e59d2ae46069066699c19b9104fc3f4",
+      "exact_original_parquet_bytes": true,
+      "chunk_rows": 65536,
+      "bytes": 174693
+    }
+  ],
+  "all_retained_dependencies_reverified": 3705,
+  "first_day_samples_retained": 192,
+  "original_manifests_unchanged": true,
+  "postcheck_duplicates_removed": true,
+  "all_per_row_tables_available": false
+}

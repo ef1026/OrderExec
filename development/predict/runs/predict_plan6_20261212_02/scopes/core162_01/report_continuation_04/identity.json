@@ -1,0 +1,42 @@
+{
+  "controller": {
+    "pid": 1288615,
+    "start_ticks": 449723688,
+    "command": [
+      "python",
+      "-u",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/report_continuation_04/source/continue_plan6_report.py",
+      "--run",
+      "development/predict/runs/predict_plan6_20261212_02",
+      "--scope",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+      "--attempt",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/report_continuation_04",
+      "--final-controller-identity",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/continuation_02/controller.identity.json"
+    ]
+  },
+  "upstream": {
+    "pid": 1288456,
+    "start_ticks": 449723505,
+    "command": [
+      "python",
+      "-u",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/continuation_02/source/continue_plan6_final.py",
+      "--run",
+      "development/predict/runs/predict_plan6_20261212_02",
+      "--core-scope",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+      "--final-scope",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01",
+      "--attempt",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/continuation_02",
+      "--reference-cache-tools",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/reference_cache_tools_01"
+    ]
+  },
+  "upstream_identity_path": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/continuation_02/controller.identity.json",
+  "upstream_identity_sha256": "7ed52bd52575e7e4f59df734e16ebd68ff06a78d3258b743c743a4fe4c1cd0d3",
+  "source_sha256": "978710f66b04303e12f11ef2f2da9134f00cd319a0685d7d88a105157500be17",
+  "tested_report_source_manifest_sha256": "cce2c91f8050982f63f2aa9015b2a926f36bac57cd35902cbf7bb638480220f1"
+}

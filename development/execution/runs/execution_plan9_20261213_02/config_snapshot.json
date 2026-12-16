@@ -1,0 +1,966 @@
+{
+  "baseline": "E0",
+  "batch": 128,
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 0,
+    "unit": "day"
+  },
+  "epochs": 10,
+  "execution": {
+    "ETF": {
+      "duration": 96,
+      "interval": 6,
+      "tail": 12
+    },
+    "IM": {
+      "duration": 32,
+      "interval": 2,
+      "tail": 4
+    }
+  },
+  "fit_fill": "queue",
+  "horizons": {
+    "ETF": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+    ],
+    "IM": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "instruments": {
+    "ETF": {
+      "fee_bps": 0.5,
+      "lot": 100,
+      "max_child": 1000000,
+      "multiplier": 1,
+      "quantity": 1000000,
+      "tick": 0.001
+    },
+    "IM": {
+      "fee_bps": 0.23,
+      "lot": 1,
+      "max_child": 5,
+      "multiplier": 200,
+      "quantity": 5,
+      "tick": 0.2
+    }
+  },
+  "ppo": {
+    "ETF": {
+      "0": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": null,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 0,
+        "minibatch": 256,
+        "module": "signal_rl",
+        "optimizer": "Adam",
+        "outputs": 7,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "1": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 1,
+        "minibatch": 256,
+        "module": "ppo_residual",
+        "offsets": [
+          -1,
+          -0.5,
+          0,
+          0.5,
+          1,
+          2
+        ],
+        "optimizer": "Adam",
+        "outputs": 6,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "10": {
+        "activation": "tanh",
+        "budget": "E0 incomplete rate and remaining fraction",
+        "clip": 0.2,
+        "discount": 1.0,
+        "dual_init": 0.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 10,
+        "minibatch": 256,
+        "module": "ppo_constrained",
+        "optimizer": "Adam",
+        "outputs": 7,
+        "parent_batch": 256,
+        "passes": 4,
+        "rate": 0.01,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "11": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 11,
+        "minibatch": 256,
+        "module": "ppo_cvar",
+        "optimizer": "Adam",
+        "outputs": 7,
+        "parent_batch": 256,
+        "passes": 4,
+        "risk_weight": 0.5,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "tail": 0.05,
+        "threshold": "batch policy IS quantile",
+        "value": 0.5
+      },
+      "12": {
+        "activation": "tanh",
+        "block_slots": 4,
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "goal_offsets": [
+          -1,
+          0,
+          1
+        ],
+        "hidden": [
+          64,
+          64
+        ],
+        "high_outputs": 3,
+        "inference": "argmax, smaller amount, first index",
+        "low": "WAIT or positive clipped E8 quantity with TAKE/MAKE",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 12,
+        "minibatch": 256,
+        "module": "ppo_hierarchical",
+        "optimizer": "Adam",
+        "outputs": 13,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "low",
+          "high"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "3": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "gate": "wait or positive",
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "joint argmax, smaller amount",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 3,
+        "minibatch": 256,
+        "module": "ppo_factorized",
+        "optimizer": "Adam",
+        "outputs": 8,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "4": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 4,
+        "minibatch": 256,
+        "module": "ppo_adaptive_twap",
+        "optimizer": "Adam",
+        "outputs": 9,
+        "pairs": [
+          [
+            2.0,
+            1.0
+          ],
+          [
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            3.0
+          ],
+          [
+            4.0,
+            1.0
+          ],
+          [
+            4.0,
+            2.0
+          ],
+          [
+            4.0,
+            3.0
+          ],
+          [
+            8.0,
+            1.0
+          ],
+          [
+            8.0,
+            2.0
+          ],
+          [
+            8.0,
+            3.0
+          ]
+        ],
+        "parent_batch": 256,
+        "passes": 4,
+        "requires_delta": true,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "5": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "e1": [
+          4.0,
+          2.0
+        ],
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "experts": [
+          "E0",
+          "E1",
+          "E2",
+          "E6",
+          "E5_full",
+          "E5_short"
+        ],
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 5,
+        "minibatch": 256,
+        "module": "ppo_expert_selection",
+        "optimizer": "Adam",
+        "outputs": 6,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "6": {
+        "activation": "tanh",
+        "base": "E5_full",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 6,
+        "minibatch": 256,
+        "module": "ppo_mpc",
+        "offsets": [
+          -1,
+          -0.5,
+          0,
+          0.5,
+          1
+        ],
+        "optimizer": "Adam",
+        "outputs": 5,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "7": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "trade if p>0.5, conditional Beta mean, half-lot ties down",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 7,
+        "minibatch": 256,
+        "module": "ppo_continuous",
+        "optimizer": "Adam",
+        "outputs": 4,
+        "parent_batch": 256,
+        "passes": 4,
+        "positive_interval": "[lot,min(remaining,max_child)]",
+        "shapes": "1 + softplus",
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "8": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, TAKE before MAKE before WAIT",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 8,
+        "minibatch": 256,
+        "module": "ppo_maker_taker",
+        "optimizer": "Adam",
+        "outputs": 3,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "ttl_seconds": 3,
+        "value": 0.5
+      },
+      "9": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          32,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "memory": "GRU",
+        "method": 9,
+        "minibatch": 256,
+        "minibatch_unit": "complete nonempty sequences",
+        "module": "ppo_recurrent",
+        "optimizer": "Adam",
+        "outputs": 7,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      },
+      "matched": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": true,
+        "max_grad_norm": 0.5,
+        "method": 0,
+        "minibatch": 256,
+        "module": "signal_rl",
+        "optimizer": "Adam",
+        "outputs": 7,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "ETF",
+        "value": 0.5
+      }
+    },
+    "IM": {
+      "0": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": null,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 0,
+        "minibatch": 256,
+        "module": "signal_rl",
+        "optimizer": "Adam",
+        "outputs": 6,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "value": 0.5
+      },
+      "1": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 1,
+        "minibatch": 256,
+        "module": "ppo_residual",
+        "offsets": [
+          -1,
+          0,
+          1,
+          2
+        ],
+        "optimizer": "Adam",
+        "outputs": 4,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "value": 0.5
+      },
+      "10": {
+        "activation": "tanh",
+        "budget": "E0 incomplete rate and remaining fraction",
+        "clip": 0.2,
+        "discount": 1.0,
+        "dual_init": 0.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 10,
+        "minibatch": 256,
+        "module": "ppo_constrained",
+        "optimizer": "Adam",
+        "outputs": 6,
+        "parent_batch": 256,
+        "passes": 4,
+        "rate": 0.01,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "value": 0.5
+      },
+      "11": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 11,
+        "minibatch": 256,
+        "module": "ppo_cvar",
+        "optimizer": "Adam",
+        "outputs": 6,
+        "parent_batch": 256,
+        "passes": 4,
+        "risk_weight": 0.5,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "tail": 0.05,
+        "threshold": "batch policy IS quantile",
+        "value": 0.5
+      },
+      "12": {
+        "activation": "tanh",
+        "block_slots": 4,
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "goal_offsets": [
+          -1,
+          0,
+          1
+        ],
+        "hidden": [
+          64,
+          64
+        ],
+        "high_outputs": 3,
+        "inference": "argmax, smaller amount, first index",
+        "low": "WAIT or positive clipped E8 quantity with TAKE/MAKE",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 12,
+        "minibatch": 256,
+        "module": "ppo_hierarchical",
+        "optimizer": "Adam",
+        "outputs": 11,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "low",
+          "high"
+        ],
+        "symbol": "IM",
+        "value": 0.5
+      },
+      "2": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 2,
+        "minibatch": 256,
+        "module": "ppo_stopping",
+        "optimizer": "Adam",
+        "outputs": 2,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "value": 0.5,
+        "wait_if": "14-slot > remaining"
+      },
+      "3": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "gate": "wait or positive",
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "joint argmax, smaller amount",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 3,
+        "minibatch": 256,
+        "module": "ppo_factorized",
+        "optimizer": "Adam",
+        "outputs": 7,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "value": 0.5
+      },
+      "4": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 4,
+        "minibatch": 256,
+        "module": "ppo_adaptive_twap",
+        "optimizer": "Adam",
+        "outputs": 9,
+        "pairs": [
+          [
+            4.0,
+            0.5
+          ],
+          [
+            4.0,
+            1.0
+          ],
+          [
+            4.0,
+            1.5
+          ],
+          [
+            8.0,
+            0.5
+          ],
+          [
+            8.0,
+            1.0
+          ],
+          [
+            8.0,
+            1.5
+          ],
+          [
+            16.0,
+            0.5
+          ],
+          [
+            16.0,
+            1.0
+          ],
+          [
+            16.0,
+            1.5
+          ]
+        ],
+        "parent_batch": 256,
+        "passes": 4,
+        "requires_delta": true,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "value": 0.5
+      },
+      "5": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "e1": [
+          8.0,
+          1.0
+        ],
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "experts": [
+          "E0",
+          "E1",
+          "E2",
+          "E6"
+        ],
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 5,
+        "minibatch": 256,
+        "module": "ppo_expert_selection",
+        "optimizer": "Adam",
+        "outputs": 4,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "value": 0.5
+      },
+      "8": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, TAKE before MAKE before WAIT",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "method": 8,
+        "minibatch": 256,
+        "module": "ppo_maker_taker",
+        "optimizer": "Adam",
+        "outputs": 3,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "ttl_seconds": 0.5,
+        "value": 0.5
+      },
+      "9": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          32,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": false,
+        "max_grad_norm": 0.5,
+        "memory": "GRU",
+        "method": 9,
+        "minibatch": 256,
+        "minibatch_unit": "complete nonempty sequences",
+        "module": "ppo_recurrent",
+        "optimizer": "Adam",
+        "outputs": 6,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "value": 0.5
+      },
+      "matched": {
+        "activation": "tanh",
+        "clip": 0.2,
+        "discount": 1.0,
+        "entropy": 0.01,
+        "epochs_per_stage": 10,
+        "fallback": "E0",
+        "gae": 0.95,
+        "hidden": [
+          64,
+          64
+        ],
+        "inference": "argmax, smaller amount, first index",
+        "lr": 0.0003,
+        "matched": true,
+        "max_grad_norm": 0.5,
+        "method": 0,
+        "minibatch": 256,
+        "module": "signal_rl",
+        "optimizer": "Adam",
+        "outputs": 6,
+        "parent_batch": 256,
+        "passes": 4,
+        "stages": [
+          "main"
+        ],
+        "symbol": "IM",
+        "value": 0.5
+      }
+    }
+  },
+  "replay_fills": [
+    "queue",
+    "cross"
+  ],
+  "retention": "summary",
+  "windows": {
+    "D1": 66,
+    "D2": 126,
+    "D3": 183,
+    "D4": 244,
+    "D5": 308,
+    "D6": 425
+  }
+}

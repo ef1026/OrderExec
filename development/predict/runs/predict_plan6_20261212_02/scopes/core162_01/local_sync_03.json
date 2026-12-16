@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "report_tools_sha256": "cce2c91f8050982f63f2aa9015b2a926f36bac57cd35902cbf7bb638480220f1",
+  "real_metadata_probe_sha256": "6e22029481b906be09aa9b1e9ec23640d40c6531d8b8ba2035afb43beec8d5e6",
+  "controller_verification_sha256": "b76a3a83367b7a104d721c76590968a8d038b04b7c8f6b847a5d391735c966f5",
+  "formal_report_not_generated": true,
+  "all_experiments_complete": false
+}

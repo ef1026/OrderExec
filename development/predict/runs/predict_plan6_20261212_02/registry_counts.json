@@ -1,0 +1,14 @@
+{
+  "development_groups": 4299,
+  "new_groups_by_queue": {
+    "A": 792,
+    "B": 693,
+    "C": 882,
+    "D": 792,
+    "E": 1089,
+    "flat_control": 24,
+    "ridge_reference": 27
+  },
+  "logical_fit_stages": 8598,
+  "final_groups_maximum": 134
+}

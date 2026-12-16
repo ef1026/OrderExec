@@ -1,0 +1,26 @@
+{
+  "time_ns": 1797046552594241858,
+  "passed": true,
+  "prior_evidence_sha256": {
+    "development/predict/runs/predict_plan6_20261212_02/audit/inventory_06/complete.json": "3a8a575ae6515ab22f98d50f037c9cc0ae34ec69d5389ecb9fd8ea2a21b760cb",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_01.json": "642dc5536017fbe4883f0b9c3dc1881d7f1b3b7ee0d4b03d08c0e2e03f885936",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_02.json": "e483d91c493d2ab8449050a1d8472b32561ec2b31884a19d2c17fc2ad6e871a2",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_03.json": "c71e635b89905f3ba93c78d4f5d15dad78cbdc55719335a17ff70b67405ee0cd"
+  },
+  "prior_verified_groups": 32,
+  "new_verified_groups": {
+    "69c62ab0da45424b4800b240": {
+      "family": "extra_trees",
+      "symbol": "IM",
+      "receipt_sha256": "d1ab3cce7ef1ec8bd572ead0a84dff6b7d6a0215636d6e8948418c406912dc17"
+    },
+    "722d4a56c1e5b60d3acf6baa": {
+      "family": "mlp",
+      "symbol": "ETF",
+      "receipt_sha256": "bf6ea213d1907f99512c65aa36222191168f36f53781cece26f8aea501f0b437"
+    }
+  },
+  "total_verified_groups": 34,
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "all_experiments_complete": false
+}

@@ -1,0 +1,44 @@
+{
+  "controller": {
+    "pid": 1288456,
+    "start_ticks": 449723505,
+    "command": [
+      "python",
+      "-u",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/continuation_02/source/continue_plan6_final.py",
+      "--run",
+      "development/predict/runs/predict_plan6_20261212_02",
+      "--core-scope",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+      "--final-scope",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01",
+      "--attempt",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final14_01/continuation_02",
+      "--reference-cache-tools",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/reference_cache_tools_01"
+    ]
+  },
+  "upstream": {
+    "pid": 3276174,
+    "start_ticks": 448751533,
+    "command": [
+      "python",
+      "-u",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/continuation_01/source/continue_plan6_core.py",
+      "--run",
+      "development/predict/runs/predict_plan6_20261212_02",
+      "--scope",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01",
+      "--attempt",
+      "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/continuation_01"
+    ]
+  },
+  "upstream_identity_sha256": "8d7c2b90178522d912bf34e77362bf31d7a56b812d73f3f7f213ed4825b4516f",
+  "source_manifest_sha256": "d35817c13fb38f2fab579ceb2ff4a8478f12d8eb7ecc4c9735177c046312df35",
+  "required_development": 186,
+  "final_groups": 14,
+  "source_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "controller_source_sha256": "ebeac55d2ea9fb82aa4425bb11cf3b5941b2622e6105a952c8a381c94f740c8c",
+  "reference_cache_tools": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/reference_cache_tools_01",
+  "reference_cache_manifest_sha256": "1957f8be3f0bf82e97e364ec837597ecb3a287ea9930edda0ac1a218501e7213"
+}

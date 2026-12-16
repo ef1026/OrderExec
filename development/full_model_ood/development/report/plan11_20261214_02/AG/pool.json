@@ -1,0 +1,1640 @@
+[
+  {
+    "execution": "自适应 TWAP（16，1）",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 16,
+          "xi_scale": 1
+        },
+        "variant": "g16_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（8，1）",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 8,
+          "xi_scale": 1
+        },
+        "variant": "g8_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "带价格预测的 Almgren–Chriss",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "E2",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "首步枚举与后续模拟",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "E6",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（16，1）",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 16,
+          "xi_scale": 1
+        },
+        "variant": "g16_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（8，1）",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 8,
+          "xi_scale": 1
+        },
+        "variant": "g8_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "带价格预测的 Almgren–Chriss",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "E2",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "首步枚举与后续模拟",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "E6",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（16，1）",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 16,
+          "xi_scale": 1
+        },
+        "variant": "g16_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（8，1）",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 8,
+          "xi_scale": 1
+        },
+        "variant": "g8_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "带价格预测的 Almgren–Chriss",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "E2",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "首步枚举与后续模拟",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "E6",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（16，1）",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 16,
+          "xi_scale": 1
+        },
+        "variant": "g16_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（8，1）",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 8,
+          "xi_scale": 1
+        },
+        "variant": "g8_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "带价格预测的 Almgren–Chriss",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "E2",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "首步枚举与后续模拟",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "E6",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（16，1）",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 16,
+          "xi_scale": 1
+        },
+        "variant": "g16_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（8，1）",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 8,
+          "xi_scale": 1
+        },
+        "variant": "g8_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "带价格预测的 Almgren–Chriss",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "E2",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "首步枚举与后续模拟",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "E6",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（16，1）",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 16,
+          "xi_scale": 1
+        },
+        "variant": "g16_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（8，1）",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 8,
+          "xi_scale": 1
+        },
+        "variant": "g8_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "带价格预测的 Almgren–Chriss",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "E2",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "首步枚举与后续模拟",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "E6",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（16，1）",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 16,
+          "xi_scale": 1
+        },
+        "variant": "g16_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "自适应 TWAP（8，1）",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "E1",
+        "parameters": {
+          "gamma": 8,
+          "xi_scale": 1
+        },
+        "variant": "g8_b1"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "带价格预测的 Almgren–Chriss",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "E2",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "首步枚举与后续模拟",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "E6",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": null
+  },
+  {
+    "execution": "最优停止",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "E3",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "离散动态规划",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "E4",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "挂单与吃单成本回归",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "E7",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 终局奖励",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 分段奖励",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "matched"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 调整 TWAP 补单量",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-01",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 等待或交易一手",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-02",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 先择时再定量",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-03",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 动态选择 TWAP 参数",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-04",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 选择执行规则",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-05",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 挂单、吃单或等待",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-08",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 循环网络定量",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-09",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 完成约束",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-10",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 尾部风险控制",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-11",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 分层目标与下单",
+    "prediction": "岭回归",
+    "specs": [
+      {
+        "method_id": "PPO-12",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "最优停止",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "E3",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "离散动态规划",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "E4",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "挂单与吃单成本回归",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "E7",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 终局奖励",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 分段奖励",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "matched"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 调整 TWAP 补单量",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-01",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 等待或交易一手",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-02",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 先择时再定量",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-03",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 动态选择 TWAP 参数",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-04",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 选择执行规则",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-05",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 挂单、吃单或等待",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-08",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 循环网络定量",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-09",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 完成约束",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-10",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 尾部风险控制",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-11",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 分层目标与下单",
+    "prediction": "Transformer",
+    "specs": [
+      {
+        "method_id": "PPO-12",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "最优停止",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "E3",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "离散动态规划",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "E4",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "挂单与吃单成本回归",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "E7",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 终局奖励",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 分段奖励",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "matched"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 调整 TWAP 补单量",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-01",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 等待或交易一手",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-02",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 先择时再定量",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-03",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 动态选择 TWAP 参数",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-04",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 选择执行规则",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-05",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 挂单、吃单或等待",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-08",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 循环网络定量",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-09",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 完成约束",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-10",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 尾部风险控制",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-11",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 分层目标与下单",
+    "prediction": "GRU 循环网络",
+    "specs": [
+      {
+        "method_id": "PPO-12",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "最优停止",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "E3",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "离散动态规划",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "E4",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "挂单与吃单成本回归",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "E7",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 终局奖励",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 分段奖励",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "matched"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 调整 TWAP 补单量",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-01",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 等待或交易一手",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-02",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 先择时再定量",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-03",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 动态选择 TWAP 参数",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-04",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 选择执行规则",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-05",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 挂单、吃单或等待",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-08",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 循环网络定量",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-09",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 完成约束",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-10",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 尾部风险控制",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-11",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 分层目标与下单",
+    "prediction": "多层感知机",
+    "specs": [
+      {
+        "method_id": "PPO-12",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "最优停止",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "E3",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "离散动态规划",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "E4",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "挂单与吃单成本回归",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "E7",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 终局奖励",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 分段奖励",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "matched"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 调整 TWAP 补单量",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-01",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 等待或交易一手",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-02",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 先择时再定量",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-03",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 动态选择 TWAP 参数",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-04",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 选择执行规则",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-05",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 挂单、吃单或等待",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-08",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 循环网络定量",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-09",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 完成约束",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-10",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 尾部风险控制",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-11",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 分层目标与下单",
+    "prediction": "LightGBM 方向与幅度",
+    "specs": [
+      {
+        "method_id": "PPO-12",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "最优停止",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "E3",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "离散动态规划",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "E4",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "挂单与吃单成本回归",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "E7",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 终局奖励",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 分段奖励",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "matched"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 调整 TWAP 补单量",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-01",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 等待或交易一手",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-02",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 先择时再定量",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-03",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 动态选择 TWAP 参数",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-04",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 选择执行规则",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-05",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 挂单、吃单或等待",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-08",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 循环网络定量",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-09",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 完成约束",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-10",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 尾部风险控制",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-11",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 分层目标与下单",
+    "prediction": "分期限选模",
+    "specs": [
+      {
+        "method_id": "PPO-12",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "最优停止",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "E3",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "离散动态规划",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "E4",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "挂单与吃单成本回归",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "E7",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 终局奖励",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 直接定量 · 分段奖励",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-00",
+        "parameters": {},
+        "variant": "matched"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 调整 TWAP 补单量",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-01",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 等待或交易一手",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-02",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 先择时再定量",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-03",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 动态选择 TWAP 参数",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-04",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 选择执行规则",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-05",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 挂单、吃单或等待",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-08",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 循环网络定量",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-09",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 完成约束",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-10",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 尾部风险控制",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-11",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  },
+  {
+    "execution": "PPO · 分层目标与下单",
+    "prediction": "三模型等权集成",
+    "specs": [
+      {
+        "method_id": "PPO-12",
+        "parameters": {},
+        "variant": "main"
+      }
+    ],
+    "window": "D6"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "task_id": "309952a0da09bf3795865d77",
+      "family": "catboost",
+      "mode": "T2",
+      "days": 2,
+      "frozen_calibration_shape": [
+        6,
+        9
+      ],
+      "passed": true
+    },
+    {
+      "task_id": "bc1199ccc48af2a7a16edb9b",
+      "family": "mlp",
+      "mode": "T3",
+      "days": 2,
+      "frozen_calibration_shape": [
+        6,
+        9
+      ],
+      "passed": true
+    }
+  ],
+  "used_for_selection": false,
+  "unchanged_original_IQR_rule": true
+}

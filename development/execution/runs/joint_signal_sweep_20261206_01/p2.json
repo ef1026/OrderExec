@@ -1,0 +1,102 @@
+{
+  "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+  "results": [
+    {
+      "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+      "split": "validation",
+      "symbol": "IM",
+      "day": "2025-07-01",
+      "parents": 92,
+      "rows": 162656,
+      "strategies": 884,
+      "skipped_windows": [],
+      "seconds": 38.666907732374966,
+      "peak_rss_kib": 815716,
+      "reference_rows": {
+        "development/execution/runs/model_signal_twap_20261206_01": 3680,
+        "development/execution/runs/oracle_twap_20261205_02": 9568
+      },
+      "trace_reference_checks": 288,
+      "trace_count": 3536,
+      "independent_fill_modes_equal": true,
+      "files": {
+        "parents.parquet": "2dc26c682383a4437bb471ee0172a4fdc0673dd549f4686486fa802e98a83555",
+        "traces.jsonl.gz": "b15b213a78c9eff53c18a2f72fd6a62f7a06fc0e9d29de8ea248b2fa16d304d9"
+      }
+    },
+    {
+      "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+      "split": "validation",
+      "symbol": "IM",
+      "day": "2025-12-31",
+      "parents": 92,
+      "rows": 162656,
+      "strategies": 884,
+      "skipped_windows": [],
+      "seconds": 39.76066511590034,
+      "peak_rss_kib": 815716,
+      "reference_rows": {
+        "development/execution/runs/model_signal_twap_20261206_01": 3680,
+        "development/execution/runs/oracle_twap_20261205_02": 9568
+      },
+      "trace_reference_checks": 288,
+      "trace_count": 3536,
+      "independent_fill_modes_equal": true,
+      "files": {
+        "parents.parquet": "ac6ca2ff1e7a19b34d558a196d4a0c77914883c4475d05b31f665450975d37b3",
+        "traces.jsonl.gz": "2576776e442a8a8202ada5187bb7b38324b25c4d4fac3b2d69c65faa0dd7b394"
+      }
+    },
+    {
+      "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+      "split": "validation",
+      "symbol": "ETF",
+      "day": "2025-07-01",
+      "parents": 92,
+      "rows": 162656,
+      "strategies": 884,
+      "skipped_windows": [],
+      "seconds": 50.00557202799246,
+      "peak_rss_kib": 815716,
+      "reference_rows": {
+        "development/execution/runs/model_signal_twap_20261206_01": 3680,
+        "development/execution/runs/oracle_twap_20261205_02": 9568
+      },
+      "trace_reference_checks": 288,
+      "trace_count": 3536,
+      "independent_fill_modes_equal": true,
+      "files": {
+        "parents.parquet": "e8b3714c68aef3cc6b99beb8d88e12ba37e018b2a9e779def10d4f6561e1ca2d",
+        "traces.jsonl.gz": "3481ead6e9981485119c4e7bd9fbf8fdae035d5793af8349325dd0e9e3e40a9a"
+      }
+    },
+    {
+      "identity": "edffecd21cd84c5965af6ba44038563e5605aaf8b9f01adf1695f2dfe65d3713",
+      "split": "validation",
+      "symbol": "ETF",
+      "day": "2025-12-31",
+      "parents": 92,
+      "rows": 162656,
+      "strategies": 884,
+      "skipped_windows": [],
+      "seconds": 51.05832883575931,
+      "peak_rss_kib": 815716,
+      "reference_rows": {
+        "development/execution/runs/model_signal_twap_20261206_01": 3680,
+        "development/execution/runs/oracle_twap_20261205_02": 9568
+      },
+      "trace_reference_checks": 288,
+      "trace_count": 3536,
+      "independent_fill_modes_equal": true,
+      "files": {
+        "parents.parquet": "53c35a69af2a413331388ecebb57fe408d6ae80cbb8b5fbcbdc052d1d45521ab",
+        "traces.jsonl.gz": "4d37de933db43480e6ead937a438d5b92091113969ce2f045441e8e354bd9ac3"
+      }
+    }
+  ],
+  "estimated_bytes": 7309171811.25,
+  "free_bytes": 26938208256,
+  "required_margin": 1.2,
+  "workers": 32,
+  "batch_size": 32
+}

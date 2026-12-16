@@ -1,0 +1,10 @@
+{
+  "pid": 2832713,
+  "action": "retire-completed",
+  "arguments": [],
+  "report": null,
+  "policy_sha256": "0ed00c012e396b4db8ab517263f588c43ce1d07851636c4c1c1f2d5ae07e3541",
+  "entrypoint_sha256": "138e766e937eb26456dbe3ab8cfa4b6f16d2b45a322e611dacbfa984ee7fa997",
+  "scientific_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "loadable_models_required_for_inference": true
+}

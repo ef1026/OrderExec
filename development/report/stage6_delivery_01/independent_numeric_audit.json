@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "tasks": 161,
+  "independent_math_fsum_recomputed": "MSE RMSE MAE S from exported daily sufficient statistics",
+  "complete_three_fold_configs": 49,
+  "common_two_fold_configs": 50,
+  "incomplete_forest_excluded_from_three_fold": true,
+  "export_sha256": "33d4f120281fbe04694a8be1bb56e9eabfe1b4c7555250b9e36395004e74de1b"
+}

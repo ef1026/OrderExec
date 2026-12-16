@@ -1,0 +1,43 @@
+{
+  "task": {
+    "symbol": "ETF",
+    "family": "catboost",
+    "pack": "P2",
+    "mode": "T2",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "309952a0da09bf3795865d77",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 124
+  },
+  "members": {
+    "joint": {
+      "manifest_sha256": "767c043c77c272e3f38fc5324905a7b974a7c14dc10ddb4b1611eb44c5f626ef",
+      "selection": {
+        "regression": {
+          "rounds": 20,
+          "actual_fits": 1
+        }
+      },
+      "complexity": {
+        "parameter_count": 0,
+        "tree_nodes": 620
+      }
+    }
+  },
+  "evaluation_std": [
+    0.24224821047723885,
+    0.31537022170140944,
+    0.4500791040796126,
+    0.5984102154456055,
+    0.8054000026743781,
+    1.1064466708344054
+  ]
+}

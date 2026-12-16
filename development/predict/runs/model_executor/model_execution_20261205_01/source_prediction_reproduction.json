@@ -1,0 +1,962 @@
+[
+  {
+    "symbol": "IM",
+    "model_id": "ridge_E3_l0.0_s0",
+    "source_prediction": "development/predict/runs/ridge/E3_lambda_0.0/IM/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "30ad2c3bacd5a495e42a58785e5a43102cde389939ab0833336ea924cb9af2dc",
+    "rows": 22325,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "IM",
+    "model_id": "ridge_E5_l0.0_s0",
+    "source_prediction": "development/predict/runs/ridge/E5_lambda_0.0/IM/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "54e15753e0bf74c9b199fb6680277e1c0c70cb4b4a178aeb628f061f3bc399b2",
+    "rows": 22325,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "IM",
+    "model_id": "mlp_E3_l0.0_s0",
+    "source_prediction": "development/predict/runs/mlp/E3_lambda_0.0/IM/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "9b4ef52a9c7ca533306d977f41b24a891ae3892073f8ca4ae7d4cf0ee0295949",
+    "rows": 22325,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "IM",
+    "model_id": "mlp_E3_l0.0_s1",
+    "source_prediction": "development/predict/runs/mlp/E3_lambda_0.0/IM/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "2491279752c4bcffcda23bff9dfb8b2eb923b06fe8a0d9e8bf370028e3adde00",
+    "rows": 22325,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "IM",
+    "model_id": "mlp_E3_l0.0_s2",
+    "source_prediction": "development/predict/runs/mlp/E3_lambda_0.0/IM/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "891fd35073e0308721b86c6cd132d2d69d0b84a6dfe9d499b66a40782d862e80",
+    "rows": 22325,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "IM",
+    "model_id": "mlp_E5_l0.0_s0",
+    "source_prediction": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "0718022618cdce02dcfc76806442c8bf0f687979d7e4d059763c09ac3e16f1dc",
+    "rows": 22325,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "IM",
+    "model_id": "mlp_E5_l0.0_s1",
+    "source_prediction": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "1bf5d2c3c1fbeb661cf50eb25f3ebc329c9f4f4eb4e67bcaa38a64dd44db7a5c",
+    "rows": 22325,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "IM",
+    "model_id": "mlp_E5_l0.0_s2",
+    "source_prediction": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "b7b11ae78b124d3a3f34058b6285e921519715efbac4eaac0d48b4e55032122a",
+    "rows": 22325,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E1_l0.0_s0",
+    "source_prediction": "development/predict/runs/ridge/E1_lambda_0.0/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "919a6869191fdc735fb847e6e1e56618a2e746e865beb8c5e6552593e8249376",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E1_l0.2_s0",
+    "source_prediction": "development/predict/runs/ridge/E1_lambda_0.2/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "43594c355117908fb89c5f17eb8c205680888a75d1cb3b80a4632b571ccc7f42",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E1_l0.4_s0",
+    "source_prediction": "development/predict/runs/ridge/E1_lambda_0.4/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "9dce54590c13ae978bb8e64542f963b6f99ea04ab93ec861b56b1fa3ade68241",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E1_l0.6_s0",
+    "source_prediction": "development/predict/runs/ridge/E1_lambda_0.6/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "d82f45d27ce15ab2a57148459bd6a96cdc598a74438e710036d2fac382d7131b",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E1_l0.8_s0",
+    "source_prediction": "development/predict/runs/ridge/E1_lambda_0.8/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "55f0963b99cbed88ff1fd3c44c081fdeeb8e6ec5db6fdaefb24f6ba41ea4225d",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E2_l0.0_s0",
+    "source_prediction": "development/predict/runs/ridge/E2_lambda_0.0/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "05779e7169e5354e67ac494083143ee74a13f0e6c2de37d825744b0bb7a58cd0",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E2_l0.2_s0",
+    "source_prediction": "development/predict/runs/ridge/E2_lambda_0.2/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "2973a90693c262680f80e4c95ccdb5afeb4daaaff40acaae7b77f465d3d01218",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E2_l0.4_s0",
+    "source_prediction": "development/predict/runs/ridge/E2_lambda_0.4/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "3dada46af4d948f14eb00b57f65f2b2891120847a6d087e01e5c6dc16e2ce27a",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E2_l0.6_s0",
+    "source_prediction": "development/predict/runs/ridge/E2_lambda_0.6/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "9d9816676ae8a184979cdd45c4659223cfc7e019eb96a73ec371f40e5ee941c7",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E2_l0.8_s0",
+    "source_prediction": "development/predict/runs/ridge/E2_lambda_0.8/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "db10554c5be599aa762e921036d92fb1b14b075367256f893681c4c2fa381617",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E3_l0.0_s0",
+    "source_prediction": "development/predict/runs/ridge/E3_lambda_0.0/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "5f85c2414dd11bd80b5bfef2691b01bcb8026a196402eec9fbd35dd46595f702",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E4_l0.0_s0",
+    "source_prediction": "development/predict/runs/ridge/E4_lambda_0.0/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "e78262002db006f00b63bcbe05ceb8d582070d97bb6c2b2ad63f92320ebc0dc5",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E4_l0.2_s0",
+    "source_prediction": "development/predict/runs/ridge/E4_lambda_0.2/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "ea940dab44e505f7c50057db9d3dabfe60a6d071881f49664141c39049481dc2",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E4_l0.4_s0",
+    "source_prediction": "development/predict/runs/ridge/E4_lambda_0.4/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "4493493ed5b3d0521a0c343e8e7aaac3209e5317ece7b36e6b055cd4ce413764",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E4_l0.6_s0",
+    "source_prediction": "development/predict/runs/ridge/E4_lambda_0.6/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "7aa101df7ecf506edc2f8c1ee88884ab6158279eeab64b3a5a1f12993caac8cc",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E4_l0.8_s0",
+    "source_prediction": "development/predict/runs/ridge/E4_lambda_0.8/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "0443c4ed1ceedacb41db61979f073d7eb25e0911c8f548f7498d201f4a3a0e5a",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E5_l0.0_s0",
+    "source_prediction": "development/predict/runs/ridge/E5_lambda_0.0/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "e3f996bdbb98fbe5d2e2de24d6fafa7d440e9160fb141a3c558872135de7b622",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E6_l0.0_s0",
+    "source_prediction": "development/predict/runs/ridge/E6_lambda_0.0/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "06ac857a3c7ebdd773ff23e822a0c852b825f3b1b94b3bd81c83902dcc4dd7ee",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E6_l0.2_s0",
+    "source_prediction": "development/predict/runs/ridge/E6_lambda_0.2/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "0538f448724bdd6c3052743597621605ebad8b59dc42078d90d13402201e91eb",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E6_l0.4_s0",
+    "source_prediction": "development/predict/runs/ridge/E6_lambda_0.4/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "d77e5dd9fbdbfc6b1474d0324dfcc3cc6dd51c2b68ee0028a326ef40b4973698",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E6_l0.6_s0",
+    "source_prediction": "development/predict/runs/ridge/E6_lambda_0.6/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "8fa81b8af8b9f067337f70f054ec2b6e91cc0916d72b3ae50757b081479006a9",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "ridge_E6_l0.8_s0",
+    "source_prediction": "development/predict/runs/ridge/E6_lambda_0.8/ETF/decoupled_20261205_03/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "3e79437228e336399eb71f9e09ec849000c205473357cf029ce31dbf373fe2f3",
+    "rows": 976,
+    "atol_ticks": 1e-10,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.0_s0",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.0/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "f951c9fee55fc28e2a47a41d5bc8c1537209c0fd1a086f6ff89dbb3490e6a9fd",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.0_s1",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.0/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "67c2a6ce953f01bb4f9b01e15252460506f0dbbbf5d0cb502698cb512bfe6367",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.0_s2",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.0/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "4684cccc707cac115ea5211ae911abefe3519a7051665515a608127d6a9d3e32",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.2_s0",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.2/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "be62f21864e6efc689bc3ceb2f18ebcaefb3dd9df61be9f42a2812ebbcb01665",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.2_s1",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.2/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "edb72f2eea5e28bc1fa36f3108ec52c8b9f854b7a56321c012b33938adb81bf0",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.2_s2",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.2/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "2417da5b22e1d2cd0628f26b7fb6ab4d3e93e6000a697041d4756d622136bc31",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.4_s0",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.4/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "01b2fe1aa0413da2203cdf7670ee360d166fb18b85bbe58c41193f8b4b1be0a9",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.4_s1",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.4/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "59d74af2ba1281f126c6ee00cd58afa67ee4d91e496376fc1fb52ce19e6d4adc",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.4_s2",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.4/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "fbed5f0034d2f271c031920ee9a818b70b5826ae6501da1ae206c7c07aaab0de",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.6_s0",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.6/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "dbc1c7634f62985ad054289ceeee89f17004be3339fadace5df32f7eb609f0e2",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.6_s1",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.6/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "2a815d3e39e3f85c818189d98c717b2f2a45163414d167907102cc4620f9bb77",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.6_s2",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.6/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "187099441797cbd078f432b0952f5312069e4729f71d68f33a315ba7aa892382",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.8_s0",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.8/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "fc8e1c39de232735f4baeb53e7e8ee3b6cce2a10d912b2359389f9285caa96dd",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.8_s1",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.8/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "a4a0b4d2e191e6d59a293f42bf57de55d68ee43f401a96f4dad2123d06a020fb",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E1_l0.8_s2",
+    "source_prediction": "development/predict/runs/mlp/E1_lambda_0.8/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "5b35bdd6726654eb305499af0658a23ebfb4a5f9d8560261b07268ec4c561e81",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.0_s0",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.0/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "fcd05e81b39d560074ba41e6920645775d6a8e1e9595f8152014c633a0ed046b",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.0_s1",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.0/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "fee9a217dda342ca93fafd5242865dbe75d6d3e89ffa75a0da8320e62b67ee78",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.0_s2",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.0/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "7cbcc552081cc345647ee23c683ae39d62d2ccbd8a4ad9ea4555ab22121dcffb",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.2_s0",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.2/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "e35a125accb641217593bc510b7f13a0a50358a9a61139da48997a49da28bc6a",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.2_s1",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.2/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "8beeab0dd8fef42b16b45f6c1cca55c5f98f184aa790d3d1acc03cd80b492b6f",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.2_s2",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.2/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "33685a3bea0020b0b8509a73462c9586e25d3ebe116ab1816e8d8df5d2059701",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.4_s0",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.4/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "b70b5495f0eb308eb0780e930f3d58f526810b0278c44590b3eb402b366864c8",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.4_s1",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.4/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "a57703c434498c109eef5f0c0425c2921e233bdf205b3abfc256a51cc86fa657",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.4_s2",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.4/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "9fafd84ce8bb5efda98719151f2d62e7317025fc78be3829c9546df852283f32",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.6_s0",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.6/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "4fb6e365e1a0180a276b73534dd7ee01e5771df8dccb8eb53b1fa1e58b58fcdd",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.6_s1",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.6/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "d93b1e6cca4abdf8180d16c0303d9ec0f4bf0a0c495a3236ace273dbe9f10c8e",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.6_s2",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.6/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "67498483ba5f45b3f70f0f703cee7bf4810760e6bef62857cc68e63e2376ae07",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.8_s0",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.8/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "77afbc3df643a2f781c0bc5a0f062ac5ae481172cd572f23f0a72a59d2040160",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.8_s1",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.8/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "1d573ed3b1add35823fe2bffe6f7a3ecc3bee402fb8fa4bcb926ce4ed7b18ccb",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E2_l0.8_s2",
+    "source_prediction": "development/predict/runs/mlp/E2_lambda_0.8/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "cc4520cee04401c4dcf37dee77b48b203ca4032e4c3f08afdaeff9c77daa7b75",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E3_l0.0_s0",
+    "source_prediction": "development/predict/runs/mlp/E3_lambda_0.0/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "cdb48ebe65a5b340f45b8084f446793e53af90cc633667159e87b7a22a422804",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E3_l0.0_s1",
+    "source_prediction": "development/predict/runs/mlp/E3_lambda_0.0/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "52439a701a18d8e5215bc3648e7462291284ffa1f58fa67c5363e33211dc9201",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E3_l0.0_s2",
+    "source_prediction": "development/predict/runs/mlp/E3_lambda_0.0/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "e61b1eb81b77fff41c4c9d21f100fa566a32a83dc11d5a4fd7acd60895934714",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.0_s0",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.0/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "eab72a5711b3823431ac58bf6b434d6090b0c8cb5247d57aece0f3e4d530a190",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.0_s1",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.0/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "256007c13c60e1daa4e265c96b2847c6eb7a286ffd19314ddaf140cca83407d9",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.0_s2",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.0/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "0285d3587f5e4ba900d6d470f69d4ba5d6185d931c6e42e1b448280f69a2901f",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.2_s0",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.2/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "7596f0038dfae3bcb98c5e564d53083dcf38e103e7d13057d43f6e43cc063831",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.2_s1",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.2/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "d2f0921dc533c0e03972c25fbe7d270fc19c384c26d7b4d44314ddcfab96743f",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.2_s2",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.2/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "2f42426147010541e7442de4b723349a5ddacce88848d996433563165788e381",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.4_s0",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.4/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "0400cd814630c92119bc69644cea8c579bce7863421620fa5f9649ace3e825c5",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.4_s1",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.4/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "fe9cb53121bd37d1bf9866873a7b378d60773ebc56984ef587bb09b371d02b09",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.4_s2",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.4/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "a6b1868207da9dc96f77101c79619a59389f9b07308e555fd2c181cb921bd0df",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.6_s0",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.6/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "7e7adee07d1bbcc4827bd9199db487022d898f3e6bdd6d02a26129d864d2fe33",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.6_s1",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.6/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "74a3363d7c7aa42e2aa620e293731a31ee3ed5ea0c7fc64901c3cfa7462425f9",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.6_s2",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.6/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "b0b33307ab27a384c847db388ae82dc1eff6f86b2337180b60ccca8e16bda1d9",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.8_s0",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.8/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "bcd6d8082af6c7a1f4b98e5a04852a45cd69ef37fd58536548fadbbebbb28aff",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.8_s1",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.8/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "c06be53eedfe488bd3462f9cf7e8c06906d767d3df8bb0473660822f81093a9b",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E4_l0.8_s2",
+    "source_prediction": "development/predict/runs/mlp/E4_lambda_0.8/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "2177d6f5a648080bb4450bca3721b13921fdde35011574ced96ddae063ba06b3",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E5_l0.0_s0",
+    "source_prediction": "development/predict/runs/mlp/E5_lambda_0.0/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "e04a257d25d6d9d91d7625880ee292b9cc2406ea5f6cedc55d82199bda9c3d92",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E5_l0.0_s1",
+    "source_prediction": "development/predict/runs/mlp/E5_lambda_0.0/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "7ab220b910842f1b64f97dda070a341d851ec34f497fff8536131952c6123bde",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E5_l0.0_s2",
+    "source_prediction": "development/predict/runs/mlp/E5_lambda_0.0/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "4fa5dc87229d272f6505a2a9993fcfdf6d73c0b2c0a96427cc95b635b9c5d086",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.0_s0",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "37eb1eacdb291aa5c7c46ad8cb51273148ce64d80b78cd7701bc072f1dd402f6",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.0_s1",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "f63a6d722b44eb4c9190c80dee441878f777bbc16d55b63c3cbbd0c89a770b5f",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.0_s2",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "a67365c918e3a0af0295832d5b45703f227d3c9db7814275b0440e6c4da27fc5",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.2_s0",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.2/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "b8ee419924564d2910ae2088e4c3b119e778693aaeabe4a9732de5f48b2df247",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.2_s1",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.2/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "606d4892c508ff6d85b8981d379f28e469569b3c6a1f55c52af320573cda62cc",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.2_s2",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.2/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "01bc8f6a6906874252710ce01426c3bc6e8a57027eff9305dcf8c0f1b1f0feba",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.4_s0",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.4/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "b61d0ca20b785f5459135983673d9dd0be5848a356cef20bae05c1238daf644f",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.4_s1",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.4/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "05932ef6587784ad0fe8c5a4a499731cbbef16b300f868ce15907ab8c76d4053",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.4_s2",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.4/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "2ad467de4e0a78a1fcee58110c722e8959d8123f230644729ca6512a85b9349b",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.6_s0",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.6/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "7776e205374f9e212ce44ced40a76c97a0440c487888ced28152d224ac6322d5",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.6_s1",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.6/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "e465bb648a81b63caca83765355242beba876a1f9f7cbd7bb07e8773924c575d",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.6_s2",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.6/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "c0cad8e135ce9a81ad9b9afa75cf18da04041a14e5c0070ffc2b197909a7ba4b",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.8_s0",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.8/ETF/decoupled_20261205_03_seed0/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "28650ef76a2422eb0b9b8ef9006c0fad94c6da1c42ffc69fbc3285525578a79b",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.8_s1",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.8/ETF/decoupled_20261205_03_seed1/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "4de2c9be3941a53a867aac3d2be2462d6f80790cbc6db9b0f45488ec44f0c365",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  },
+  {
+    "symbol": "ETF",
+    "model_id": "mlp_E6_l0.8_s2",
+    "source_prediction": "development/predict/runs/mlp/E6_lambda_0.8/ETF/decoupled_20261205_03_seed2/predictions/model_validation/2025-01-02.parquet",
+    "source_sha256": "89696c34e3c44ce0aaace77793f7756290460e0b0badfe17e8d22855f3fa31d2",
+    "rows": 976,
+    "atol_ticks": 1e-05,
+    "max_absolute_error_ticks": 0.0,
+    "batched_max_absolute_error_ticks": 0.0
+  }
+]

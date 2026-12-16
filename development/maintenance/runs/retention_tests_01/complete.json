@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "exit_code": 0,
+  "source_sha256": {
+    "development/maintenance/plan6_retention.py": "04e900c347c0cb13e58307a019c45aa6f7019d7c9b88805e3c26a3277f863dab",
+    "development/maintenance/test_plan6_retention.py": "e28d339bd4223699d18fa71186c81a37372e256a8498b40915bc2f3262600223"
+  }
+}

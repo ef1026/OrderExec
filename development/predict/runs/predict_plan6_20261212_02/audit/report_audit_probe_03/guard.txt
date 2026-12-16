@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "development/report/audit_report6.py", line 146, in <module>
+    main()
+    ~~~~^^
+  File "development/report/audit_report6.py", line 75, in main
+    _, ancillary, comparison_hash = verified_inputs(run)
+                                    ~~~~~~~~~~~~~~~^^^^^
+  File "development/report/export_plan6_figures.py", line 238, in verified_inputs
+    raise ValueError('Final figures require all 4299 development receipts')
+ValueError: Final figures require all 4299 development receipts

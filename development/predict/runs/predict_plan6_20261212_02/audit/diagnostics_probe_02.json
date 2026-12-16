@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/e1b8f3a625f72f1569b99b32/engineering_evaluation",
+      "source_sha256": "2a72183148b34d0c81b919a63302003872b7042068e801c627a6afc6c9dfe5a3",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/74f8f3d0129537baf7027169/engineering_evaluation",
+      "source_sha256": "6ff9078262279a9b446b1f25f5a53585ad4bfd9f601db66bff6564b5a06fd7d4",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/348d97ee53821a2381280442/engineering_evaluation",
+      "source_sha256": "1b36cfde54c6769f595824f13d52c73b4ea1d6e3c63eaa2f7edb97c28b08f3b6",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/351e7cac71d2330c14364deb/engineering_evaluation",
+      "source_sha256": "be0af0f356996f5510a5964ff4d15f4a5dd399632bab23b3e804238f2bbe1925",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/309952a0da09bf3795865d77/engineering_evaluation",
+      "source_sha256": "7e95b74fb817a578bfade2b5b52651ee8507484bd473e0df190eecba50a80065",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/174f9ba6de1ca97f61f8dd1b/engineering_evaluation",
+      "source_sha256": "e1ce39cc1296712138dd4689c6806ef5712a4b024091a88777382b19d2536e55",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean",
+        "probability"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/8e0a053076d5ad45fb5303eb/engineering_evaluation",
+      "source_sha256": "4d90e41f98f78e42671fb033a21dd5a5d154b6398bf73f96326a20707f54e1dd",
+      "exact_fields": [
+        "zero",
+        "quantile"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/8e2dfdc097038bd03c5d1428/engineering_evaluation",
+      "source_sha256": "2df9784418ed04afa26a640f7a1afe65d30c4c674228a533b8c7730b69b8055b",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean",
+        "probability"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/bc1199ccc48af2a7a16edb9b/engineering_evaluation",
+      "source_sha256": "d47edc9ec26227d586f0e7eb8712058d8315d07612238753751c0649ae9ca77a",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean",
+        "probability"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/816eb1b665752cf9bab74a84/engineering_evaluation",
+      "source_sha256": "ce2f473b8c9775c97cd2ffeada54716dc8ad9ecab5e860a865459f46ff480272",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/d41c0680a0c70c5dfd47019c/engineering_evaluation",
+      "source_sha256": "cf4e3751b30436b35f609ac4ce4ffc407c77a7733c638eecd9953374085101de",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/ce87107eb257fb9f6fd7ff73/engineering_evaluation",
+      "source_sha256": "5aa691d9494fbe46adce59a12b9906fb77a0f9149920cc63126f6dfaf7dc13c7",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/32335b9ac91cedb37e52e407/engineering_evaluation",
+      "source_sha256": "f93fad637dc3f6e6584ab36e7256c05a22062e159cbf396231ccb3c170e90c70",
+      "exact_fields": [
+        "zero",
+        "quantile"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/memory_predictions_01/metrics/8258dcebe4c9ba3548f2f27a/engineering_evaluation",
+      "source_sha256": "2491d124663271999ebc601e98056dfc02d1e7c18ef01e17889abe3e22ccde69",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": false
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/calibration_pipeline_01/metrics/309952a0da09bf3795865d77/engineering_evaluation",
+      "source_sha256": "2575737b1f8e9735b004c39a832425fa38991c41b248b56d645ceab5f172ac47",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean"
+      ],
+      "calibration_checked": true
+    },
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_01/audit/calibration_pipeline_01/metrics/bc1199ccc48af2a7a16edb9b/engineering_evaluation",
+      "source_sha256": "dee577929d9982f18b38951a70880dda3f59e8e878805d4d33cf181fa2c11bdc",
+      "exact_fields": [
+        "zero",
+        "mean",
+        "complete_mean",
+        "probability"
+      ],
+      "calibration_checked": true
+    }
+  ],
+  "incomplete_run_rejected_before_final_reads": true,
+  "final_period_labels_read": false,
+  "new_fits": 0,
+  "exporter_sha256": "97e617712ee68fc5f892d70613ecf73ce89bf5c67c2d6d0ab98841ffeee22c6a"
+}

@@ -1,0 +1,8 @@
+2026-12-13 15:07:59 waiting on D1
+2026-12-13 15:15:27 D1 published, closing admissions, waiting for any active OOF workers
+2026-12-13 15:15:30 working [(724602, 'R', '0'), (724605, 'R', '0'), (724606, 'R', '0'), (724607, 'R', '0')] total 8
+2026-12-13 15:16:00 working [(724602, 'R', '0'), (724605, 'R', '0'), (724606, 'R', '0'), (724607, 'R', '0')] total 8
+2026-12-13 15:16:30 working [(724602, 'R', '0'), (724605, 'R', '0'), (724606, 'R', '0'), (724608, 'R', '0')] total 7
+2026-12-13 15:17:00 working [(724606, 'R', '0'), (724609, 'R', '0'), (724611, 'R', '0')] total 3
+2026-12-13 15:17:30 verified all in-flight writers drained 745 OOF days
+2026-12-13 15:17:33 old leader exited, lock free

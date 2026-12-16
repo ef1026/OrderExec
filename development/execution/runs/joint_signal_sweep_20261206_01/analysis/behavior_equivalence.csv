@@ -1,0 +1,13 @@
+split,unit,seed,behavior_sequence_sha256,grid_points,parameters,strategies
+evaluation,ETF_A_None_oracle,,05ace449ebbd86f0842858f5a8b1ada7b8c7f8b14342c92055a7e67babaf5f5a,2,"[[0.25, 8.0], [0.25, 16.0]]","[""ETF_A_g4_x2_g0_b5"", ""ETF_A_g4_x2_g0_b6""]"
+evaluation,ETF_A_None_oracle,,b6f9977b8fcdd85fc5d6498b2e1e77cd357b35c177dc784c965a73daad2ca366,2,"[[1.0, 8.0], [1.0, 16.0]]","[""ETF_A_g4_x2_g2_b5"", ""ETF_A_g4_x2_g2_b6""]"
+evaluation,ETF_A_None_oracle,,d2cc0f8c13464c83325036921b76d01e3d20bf527130ccc543a652c471aadcb3,2,"[[0.5, 8.0], [0.5, 16.0]]","[""ETF_A_g4_x2_g1_b5"", ""ETF_A_g4_x2_g1_b6""]"
+evaluation,ETF_B_None_oracle,,d9d2318cbfa37e28774d9a88c7ce4fbd450b934117a5497ae1a2dc7c15e5692c,2,"[[0.5, 8.0], [0.5, 16.0]]","[""ETF_B_g4_x1_g1_b5"", ""ETF_B_g4_x1_g1_b6""]"
+evaluation,ETF_B_None_oracle,,e109483e0afcb57ef9066fbbac0f0cc6fa5072efa67adf363ccf3d3d43754fef,2,"[[0.25, 8.0], [0.25, 16.0]]","[""ETF_B_g4_x1_g0_b5"", ""ETF_B_g4_x1_g0_b6""]"
+validation,ETF_A_None_oracle,,7a9d059d457213ed07384aa4bda1e67e441e5a689b5712e1e42587732110d438,2,"[[0.5, 8.0], [0.5, 16.0]]","[""ETF_A_g4_x2_g1_b5"", ""ETF_A_g4_x2_g1_b6""]"
+validation,ETF_A_None_oracle,,a70be456976d46da98e0db9f80036fa2faa8d0707f52551f9a18f6ac352deded,2,"[[0.25, 8.0], [0.25, 16.0]]","[""ETF_A_g4_x2_g0_b5"", ""ETF_A_g4_x2_g0_b6""]"
+validation,ETF_A_None_oracle,,ff3eb87ae26be8024b745e3c0c9131fff0243dae315f2e9441330f7bb581d939,2,"[[1.0, 8.0], [1.0, 16.0]]","[""ETF_A_g4_x2_g2_b5"", ""ETF_A_g4_x2_g2_b6""]"
+validation,ETF_B_None_oracle,,12afbed044f8d98b79b948bcf9ab3c8dbabc71d60939703e4f17092833676eb3,2,"[[0.25, 8.0], [0.25, 16.0]]","[""ETF_B_g4_x1_g0_b5"", ""ETF_B_g4_x1_g0_b6""]"
+validation,ETF_B_None_oracle,,1b7e4d27e3c358e59e6c32d1c5af05fddd1af85689e49baac22d1acea37cac65,2,"[[1.0, 8.0], [1.0, 16.0]]","[""ETF_B_g4_x1_g2_b5"", ""ETF_B_g4_x1_g2_b6""]"
+validation,ETF_B_None_oracle,,6a856416868ede24976b38963f5d58317b8d5919b9cf00a023e6e1c6951e993d,2,"[[0.5, 8.0], [0.5, 16.0]]","[""ETF_B_g4_x1_g1_b5"", ""ETF_B_g4_x1_g1_b6""]"
+validation,IM_B_None_oracle,,0d309ea6ddece2f93868a1e056007519659e4274ce1702bcea7b8da6ae3fd9bd,2,"[[0.25, 16.0], [0.5, 16.0]]","[""IM_B_g4_x1_g0_b6"", ""IM_B_g4_x1_g1_b6""]"

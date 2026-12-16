@@ -1,0 +1,62 @@
+{
+  "best_epoch": 2,
+  "best_validation_loss": 2.023297677362156,
+  "epochs_executed": 2,
+  "early_stopping": true,
+  "history": [
+    {
+      "epoch": 1,
+      "training_online_loss": 2.3572648718514246,
+      "validation_loss": 2.0569293920168974,
+      "seconds": 0.2575772609561682
+    },
+    {
+      "epoch": 2,
+      "training_online_loss": 2.2911599478246787,
+      "validation_loss": 2.023297677362156,
+      "seconds": 0.24792394693940878
+    }
+  ],
+  "parameter_count": 8325,
+  "architecture": "GRU(\n  (recurrent): GRU(12, 32, batch_first=True)\n  (head): Sequential(\n    (0): Linear(in_features=116, out_features=32, bias=True)\n    (1): GELU(approximate='none')\n    (2): Dropout(p=0.1, inplace=False)\n    (3): Linear(in_features=32, out_features=5, bias=True)\n  )\n)",
+  "decay_groups": {
+    "decay": [
+      "recurrent.weight_ih_l0",
+      "recurrent.weight_hh_l0",
+      "head.0.weight",
+      "head.3.weight"
+    ],
+    "exempt": [
+      "recurrent.bias_ih_l0",
+      "recurrent.bias_hh_l0",
+      "head.0.bias",
+      "head.3.bias"
+    ]
+  },
+  "initial_state_sha256": "1c82d6697d7653a9907bc16207b8ce8b6f30cb1c8ad1a272d3d2a8af2f1f0277",
+  "state_sha256": "e4d60bb7e562161e058d073d777160269f89fd28c396afb140ec07ec6646d293",
+  "optimizer": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": false,
+    "capturable": false,
+    "differentiable": false,
+    "fused": false,
+    "decoupled_weight_decay": true
+  },
+  "effective_batch_size": 256,
+  "microbatch_size": 256,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "gradient_clip_norm": 1.0,
+  "gradient_norm_accumulation_dtype": "float64",
+  "peak_cuda_allocated_bytes": 134849024,
+  "peak_cuda_reserved_bytes": 232783872
+}

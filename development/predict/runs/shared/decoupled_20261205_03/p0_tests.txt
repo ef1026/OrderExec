@@ -1,0 +1,14 @@
+test_boundary_does_not_search_next_segment (test_p0.P0Tests.test_boundary_does_not_search_next_segment) ... ok
+test_duplicate_target_is_preserved (test_p0.P0Tests.test_duplicate_target_is_preserved) ... ok
+test_empty (test_p0.P0Tests.test_empty) ... ok
+test_forward_and_tolerance (test_p0.P0Tests.test_forward_and_tolerance) ... ok
+test_gap_invalid_and_contract_reset (test_p0.P0Tests.test_gap_invalid_and_contract_reset) ... ok
+test_levels_not_compacted (test_p0.P0Tests.test_levels_not_compacted) ... ok
+test_nearest_rank (test_p0.P0Tests.test_nearest_rank) ... ok
+test_no_cross_session_or_day (test_p0.P0Tests.test_no_cross_session_or_day) ... ok
+test_prefix_causality (test_p0.P0Tests.test_prefix_causality) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK

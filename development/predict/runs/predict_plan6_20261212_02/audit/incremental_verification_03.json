@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "prior_verified_count": 13,
+  "prior_inventory_sha256": "699794a920d01be5fb915b17d56a52d9c2001576c15700d6cce3d23646a4e179",
+  "prior_receipt_hashes_unchanged": true,
+  "new_verified": [
+    {
+      "task_id": "3c47191ccd40012da45ec369",
+      "family": "lstm",
+      "symbol": "IM",
+      "config": "A",
+      "receipt_sha256": "b288d013769aa80716c68e3bf30f4f64670ee0a91b70e0080ad4d2215e84e7b2"
+    },
+    {
+      "task_id": "a314d5ecb75b6bb1ac0e3766",
+      "family": "xgboost",
+      "symbol": "IM",
+      "config": "A",
+      "receipt_sha256": "ab48ae0fd317a8da2e4f6a70f4eb3d8aa326cee41cc2146a848aa198a233369a"
+    },
+    {
+      "task_id": "b61eb365b8772c90c3a3434e",
+      "family": "catboost",
+      "symbol": "ETF",
+      "config": "B",
+      "receipt_sha256": "0babd951ce53e9c63988d719d2dad3d0f4afbf2e9ebb1a1469260adfb4a3034d"
+    }
+  ],
+  "expected_development": 4299,
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "all_experiments_complete": false,
+  "time_ns": 1797042777794914889
+}

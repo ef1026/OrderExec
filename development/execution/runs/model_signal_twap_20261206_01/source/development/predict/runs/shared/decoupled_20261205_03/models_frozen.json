@@ -1,0 +1,531 @@
+{
+  "models": [
+    {
+      "path": "development/predict/runs/ridge/E3_lambda_0.0/IM/decoupled_20261205_03",
+      "complete_sha256": "9cd4ae297bad727a0ba0e000b5c54f093b47a6ecaed03aa0329e9707baff12bf",
+      "calibration_edges_sha256": "7f70adacd0f9f4a42fbddf4c3b34effc74455603f1d1933bca96e959bceefe78"
+    },
+    {
+      "path": "development/predict/runs/ridge/E5_lambda_0.0/IM/decoupled_20261205_03",
+      "complete_sha256": "bad2dc63cf57388a069d69052126635525435f7e8d1581dc3b29297266e6f3d4",
+      "calibration_edges_sha256": "1a090dba8eaff26e6e8df779170902e2d2f1221d06bd8723138bea9f247b735f"
+    },
+    {
+      "path": "development/predict/runs/mlp/E3_lambda_0.0/IM/decoupled_20261205_03_seed0",
+      "complete_sha256": "46e63207163b1ae6c4d1b014e6585f351af543d6736ea855b27cca23631ca70e",
+      "calibration_edges_sha256": "faa349ba08224f1bf39b8eaccb681445b5b397d612dca92b6de268f7eab11207"
+    },
+    {
+      "path": "development/predict/runs/mlp/E3_lambda_0.0/IM/decoupled_20261205_03_seed1",
+      "complete_sha256": "a8f9156e37f99632b7b9e0cd42311cf26ba3f87e1d26b75d344a7d9040520836",
+      "calibration_edges_sha256": "53c25d4ef6a52ff54b73208abc054fa2f48137d74c63e02bad80c1a6d4f6126e"
+    },
+    {
+      "path": "development/predict/runs/mlp/E3_lambda_0.0/IM/decoupled_20261205_03_seed2",
+      "complete_sha256": "c471b41da73bb41a89ffab9b20e5e77845bf900fb3e2d4942baade7779511a1e",
+      "calibration_edges_sha256": "ebd1d4d11820d49b10ebd881f671a7783a6717836b6ea91ee7796c23452309ed"
+    },
+    {
+      "path": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed0",
+      "complete_sha256": "46b48f7d464e6c4ab2b014cdf12febd64ce0675420f78ab2b80807d2737cdc18",
+      "calibration_edges_sha256": "967d35e06e152db98d397608595985fe23810ac39edc19dc622acd0845ffd4ef"
+    },
+    {
+      "path": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed1",
+      "complete_sha256": "648c12e160381d660a9019d7bc5f919e5ad89fdcd3bf40a0a3f7eb4f3c630d71",
+      "calibration_edges_sha256": "12048f9acc7423bd6855e14d8d4826ce77b6f4ce371054d5e3fa079fbf4b8fb0"
+    },
+    {
+      "path": "development/predict/runs/mlp/E5_lambda_0.0/IM/decoupled_20261205_03_seed2",
+      "complete_sha256": "ca29631c9897ae9529664d4f3b78e5a43b07a89e723a85f9f5d0b1033bf9dbf5",
+      "calibration_edges_sha256": "4bc34f3de076f8a65515b40382e334a1bac2552d29f439b216c9c666ba887b20"
+    },
+    {
+      "path": "development/predict/runs/ridge/E1_lambda_0.0/ETF/decoupled_20261205_03",
+      "complete_sha256": "df1ccc3864b218f60a03a6ce4f3021a4afb13ec62547ef7d485d3cbac7fbff97",
+      "calibration_edges_sha256": "2eec4b43bb7a001b65e75160891e9d2aa693d08277ec663f8c7a53933d84c138"
+    },
+    {
+      "path": "development/predict/runs/ridge/E1_lambda_0.2/ETF/decoupled_20261205_03",
+      "complete_sha256": "de32bbed5ae454d94d569d463454450e5e22ccb33fd066eb34ec7dc72febcfd0",
+      "calibration_edges_sha256": "815ae47e0ab78ee599f86c12473adc42ca43a0e3935bdbc2c95800c7bafa4d51"
+    },
+    {
+      "path": "development/predict/runs/ridge/E1_lambda_0.4/ETF/decoupled_20261205_03",
+      "complete_sha256": "403ccd430432deb04a64f42a53e27f423a15db5ca637a059cdc83bcb9f988219",
+      "calibration_edges_sha256": "2f0f7063755c7b8cb41c594e915ba3f843f323c31e0ee40b06d9fdc254d7ca15"
+    },
+    {
+      "path": "development/predict/runs/ridge/E1_lambda_0.6/ETF/decoupled_20261205_03",
+      "complete_sha256": "da92584e1173db182a97184c44fe94c10d582828d8290f17fc5f82e205d14441",
+      "calibration_edges_sha256": "007ec8fdea5eb6c94a95355eeed4edca0691a09bfe51f11bfa22152e22ad7dca"
+    },
+    {
+      "path": "development/predict/runs/ridge/E1_lambda_0.8/ETF/decoupled_20261205_03",
+      "complete_sha256": "b1a0c60fd81e17ea145918f0730a2140cb8ec511597a2871418b1b1308c4fb65",
+      "calibration_edges_sha256": "9b512814bedc8bad8ea85ce99103632abad3152801520b0ea2797447f5b48f61"
+    },
+    {
+      "path": "development/predict/runs/ridge/E2_lambda_0.0/ETF/decoupled_20261205_03",
+      "complete_sha256": "5de93fe73fc3d6468622670f337639c8fb7c5b79e605ff1d075b3360f4ea21f5",
+      "calibration_edges_sha256": "d645ead52b3748e5ee9a6bd6855c4f342dc064de7ed2f51fdf02a01b4356f970"
+    },
+    {
+      "path": "development/predict/runs/ridge/E2_lambda_0.2/ETF/decoupled_20261205_03",
+      "complete_sha256": "841801fc9b384ab731176e0d7e86a869c982c6bd6d84825c0e89f0b77ae648c3",
+      "calibration_edges_sha256": "6c2bf1bf1a15dabb0da3a263e4079ed554bd927b2e54af02d5d5ed6326b4ba9d"
+    },
+    {
+      "path": "development/predict/runs/ridge/E2_lambda_0.4/ETF/decoupled_20261205_03",
+      "complete_sha256": "d2871008fbe946aa666b79d3cb58feb5c2e9f5a1e1cd8922b85f16d2989c0839",
+      "calibration_edges_sha256": "03fdcaa0937785d3f08fcad2f96bdc62d0fde0f556f94bccb87d1968216297c7"
+    },
+    {
+      "path": "development/predict/runs/ridge/E2_lambda_0.6/ETF/decoupled_20261205_03",
+      "complete_sha256": "97998f3a71f86580bc437a31866bb7b125798a2f592a70211c6d773f5e4f657d",
+      "calibration_edges_sha256": "cfa2a1a31de328791cdab61c29d3539480ffe9a4b00347193bae30bb3fc6a4cd"
+    },
+    {
+      "path": "development/predict/runs/ridge/E2_lambda_0.8/ETF/decoupled_20261205_03",
+      "complete_sha256": "2192ae8099a0088b9814a217ddaa5ae145744fd8cbf90d01faf59a25cc47e081",
+      "calibration_edges_sha256": "dcb1d5a2ca1c67b3ecbb747c35113a146ae4372223c8d11ae54e410cb593bbc8"
+    },
+    {
+      "path": "development/predict/runs/ridge/E3_lambda_0.0/ETF/decoupled_20261205_03",
+      "complete_sha256": "6e3dc9822418f09dbce1d406a9a5a6a4ec12de69058f1f81fc32f4d0b71c0679",
+      "calibration_edges_sha256": "843f6d7bd10e933a63f84b48f61f2a7e922322b98c5687dd73f3cf2a29d8c95d"
+    },
+    {
+      "path": "development/predict/runs/ridge/E4_lambda_0.0/ETF/decoupled_20261205_03",
+      "complete_sha256": "4287b946963250472f0ddf6b3b41d38f0faebece234bb036e5c2901e87c16ff6",
+      "calibration_edges_sha256": "e7e0782c13334d73c4add4d4a18bc778fdb41b45be44bee94fd5eb41b24dc6d7"
+    },
+    {
+      "path": "development/predict/runs/ridge/E4_lambda_0.2/ETF/decoupled_20261205_03",
+      "complete_sha256": "c7a4a1849f4cfb1f6e066b9a33611a8d9431d005d416feaa0daded91ee7e3f41",
+      "calibration_edges_sha256": "3ec84052bd9c83bca6769369f4893f3488f594cb6ec08b613daed7292714bc94"
+    },
+    {
+      "path": "development/predict/runs/ridge/E4_lambda_0.4/ETF/decoupled_20261205_03",
+      "complete_sha256": "763660906303bda12d5167a5873fd39318db1c6c3db70bdd39ac93ddaf290e58",
+      "calibration_edges_sha256": "7d97a4b675df888c70e493cf959ce245c2da7801aa26eba6b6a09e9e06384049"
+    },
+    {
+      "path": "development/predict/runs/ridge/E4_lambda_0.6/ETF/decoupled_20261205_03",
+      "complete_sha256": "3fe4c3eb58f1945b8cfe312a95ebd8d4cd8a66af903dd501753eb88571b70c08",
+      "calibration_edges_sha256": "1e03d7a331d7a572a2dfce0c621b6f88ecb00df0be6372691863246672f102c5"
+    },
+    {
+      "path": "development/predict/runs/ridge/E4_lambda_0.8/ETF/decoupled_20261205_03",
+      "complete_sha256": "925c0bf8f1e2600fd285cc85db6475a2aef948ed9f512caf53e8f619831f26e3",
+      "calibration_edges_sha256": "6f47f22e97d7588a05a84d97de7306df0078ef16d6b114b7e6306d8b919bbe13"
+    },
+    {
+      "path": "development/predict/runs/ridge/E5_lambda_0.0/ETF/decoupled_20261205_03",
+      "complete_sha256": "9f2c91becdbf535ee00b1f45213178e3819a008e91b16e2601f1b77532d69bb4",
+      "calibration_edges_sha256": "2420ee2bf7afea64b6223b94ef953317d23e84bb65e2048c35422f71f2945d97"
+    },
+    {
+      "path": "development/predict/runs/ridge/E6_lambda_0.0/ETF/decoupled_20261205_03",
+      "complete_sha256": "8787ab2aefb8c916268d34ae94cea84b79bbc0f5ef9e966bb3290c4601702ee9",
+      "calibration_edges_sha256": "051202bdf7f39c4d34ac7ab33363664c59b0138c32e6aeb054d4a166526af3be"
+    },
+    {
+      "path": "development/predict/runs/ridge/E6_lambda_0.2/ETF/decoupled_20261205_03",
+      "complete_sha256": "740e3bc8da9005cf205ec2c2f0f791d02d6c00ac68e10cbd4e581b30bfd019a6",
+      "calibration_edges_sha256": "17dfbb9805ce9d127c7866398462235dc710dbc1895ba25c0d241c2aadaf733b"
+    },
+    {
+      "path": "development/predict/runs/ridge/E6_lambda_0.4/ETF/decoupled_20261205_03",
+      "complete_sha256": "a944ef9e1a1228d835e6ad9f183bf3d73f02698840549aa5ca2b86ceac363e0c",
+      "calibration_edges_sha256": "7e0e2d7897f62a0efb010d2c0d5435fa47daea8590160c51e9ef65d09a591de9"
+    },
+    {
+      "path": "development/predict/runs/ridge/E6_lambda_0.6/ETF/decoupled_20261205_03",
+      "complete_sha256": "57bab019d1626cf79acf5d156311196951273237da91929c3b7e12961d27d560",
+      "calibration_edges_sha256": "d952c1aee6ad78cd67eb1f685b6bf5de6fafd9947a95f99eac58300fb0ea6b5e"
+    },
+    {
+      "path": "development/predict/runs/ridge/E6_lambda_0.8/ETF/decoupled_20261205_03",
+      "complete_sha256": "f6c04276d83e152cfe8f792478639e9daf4e77dcfdfccbb1e5f6875bb144c6a2",
+      "calibration_edges_sha256": "60d16cfd50cce0bb474f2f9b74dca34c6c554d32ae8e336681694145d87d3245"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.0/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "733a6aaf68b7ba616807dd70eacff2c548070cfedfe7633d2a953cd3e00c9944",
+      "calibration_edges_sha256": "86ff2a2d8262c8811ff301d709c6efff153b117cdf356e00bf8e56fe84360d91"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.0/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "a97cd2537714be92a816db96095705b01dc2f8324d6b5e5e2e9b97f3150f4548",
+      "calibration_edges_sha256": "832f8dcab2f34b3f35722febcefd691e0eaa5394e82bb37fb699b214cc69c7d9"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.0/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "baf29466aeed8a7780099fd4c0ac004a82f2bc7eb239019882d47f55ac4266a7",
+      "calibration_edges_sha256": "c8a569cbbbcf7748da7a731c62469a61020163118066e14cdb6c14c193598188"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.2/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "51745bbcef5d9c035d62caf9864ce8403488fc5b848670cdc21648d338e90c86",
+      "calibration_edges_sha256": "41d77364b45941d75febdc4ea07b6a395a74a35cfba0ec2ee77e4b5c25ffb6d3"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.2/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "de22a6fcddc5c580d8aaf2548e3dfd314f4307c691bd5fd3c9be6e4479c74f09",
+      "calibration_edges_sha256": "da88993adf19548af64c473880218470575bb1fb61b9b246dd005508dc8003a1"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.2/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "457ac66360e7878b7300be465087b906556b807f285f2f36ad245cfe8911bccf",
+      "calibration_edges_sha256": "08294ee9468be162233e74886089a6aff647867ebad6266ea4f1fc04aaba2435"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.4/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "601cba4047ad6a5620ddc8834c8a5521351ba9a0f12ecfbd1305f235a93a3f5c",
+      "calibration_edges_sha256": "f09a00f9486ce918034e633994ef448a62d31f8676f9b75c93aa924f00de98d6"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.4/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "72e6885f16be2ad4360fe6d248d6391082b8da4d098416ec4970fc2b5d5e4d7b",
+      "calibration_edges_sha256": "fd97afef1e44b2c20a4abb4a6f254779ef0b9a662f99dd8f8475ea22bdadec69"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.4/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "15ac09e8e190ca064262d37db2fce65d9c5170e4feecb374ee363ecf4e240fe7",
+      "calibration_edges_sha256": "63391fcd4e33e3c49e337d5660b85c6e606707518058f26f49ece3288cd918f8"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.6/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "e8a112852989e32a0bbd41ef28d114061bf328fedfbbf255389dc1f644a29629",
+      "calibration_edges_sha256": "a2cf6b70cda1375bdbe37f21c124ad5d55883675d55a7ad385f22d504bf1ff39"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.6/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "ea87a990039a1ae60466e4b01a409d5b1181f1675d27fece601339e75dd77929",
+      "calibration_edges_sha256": "de8f63108228bb962b01f2bcb9a83c845dd7f2c377bd240c0d2714f08a198ab5"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.6/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "d374e86f4fc74e274363334d88574c8f7b1e77f5d85259babde389199c98ceb5",
+      "calibration_edges_sha256": "1d6b467d9311b27f33f6f951210e40ef6e632086b3e29ea2a3cc444fb73b1e28"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.8/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "c5d348b4ec35e80a399908ecdc5fb88ed465c87c61e48f4a8543bc4e5b335a65",
+      "calibration_edges_sha256": "4cb371cfdd19a005480fb351764f6e96970754e2d0b5b4e45a20e17d0cb04930"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.8/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "dca75755fd18a83832892bf24803b153ea880f61cf18cd1a8abae9608c2f7cc4",
+      "calibration_edges_sha256": "7ba9bef96c3fb7941b70bb9c7f819fc977514f3eb9005f325c21d2faeb26b475"
+    },
+    {
+      "path": "development/predict/runs/mlp/E1_lambda_0.8/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "905f0c97d08864af781cd109adb8137d91063bad1765e9a18d80563c0b49756b",
+      "calibration_edges_sha256": "8153812a1fc47757e9117f1a6d0e41cdff841f6a8747df45de133c309909cfc1"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.0/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "00188d7b30c13ce42d3deeeaeb65788e5f41990c89cba40a4ed42d439d0d2339",
+      "calibration_edges_sha256": "f6b54003e590277961ddc63e4a753525d15c5b484066c80c03745c651f7d29de"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.0/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "2ee15728888b23786d34e075eb08c2cdf13d77603152d162aae3bc3f63dec1a9",
+      "calibration_edges_sha256": "bf582b4eb40528e46e488251bda550d4dc9d94d7cbf669f685ce08e704dc6b5a"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.0/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "d7839301ceac9a2fe1ae57cec049a06ba8b2465d4126c02952615e82a51f8e93",
+      "calibration_edges_sha256": "d2c1e6d92159eb9fd74dc99e99e95977a0027c24a7fa7609702ce28faba6c5d0"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.2/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "cb09633c2b6f5571d4096e5c84a8efb460dd3e51e8093f0b225fe4e6a3f26b37",
+      "calibration_edges_sha256": "668734d3f2f55a328c1bf62770511d1d659db2d5954becc7f90006c2ffd6b90f"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.2/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "75d5211b846ca64914538d5cf8952dd89ca672e7948a7fb4cbd557bbaa6a6740",
+      "calibration_edges_sha256": "be03d35d98968c2d0b92db240ab358bce714dfafedbf2a5f4224ccf2d75196d3"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.2/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "5e1b989d1bcc19c99208c281ac79025fd06a5ea45da71dd7da5880efaef07999",
+      "calibration_edges_sha256": "3a0dac0236ec31e27b0cffc406fbf26b36a1363a140182aa26e731db5a4db5c2"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.4/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "ddf7866180d04347c25f71199f3e9b1ff1801ba99355f505beb3db450f435e29",
+      "calibration_edges_sha256": "c1f321cdb203c1e9ef11dd096b8738c4ab59753f019e225ad49998d4644d5a2b"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.4/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "d8abf693dbac3b8d29a37007530268f71503373418aeb4adc4939fdc502cddb1",
+      "calibration_edges_sha256": "23e37932709ef0a9da3ef674df494dd04ea848ea5db2d17830750c041201deba"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.4/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "d303f9a6e472261bfb21febe61a808210fa2b60e9e6170294a1c8853200154fb",
+      "calibration_edges_sha256": "37a55ffac5c792078c8d7d25f8cf42a7707f471a93becf2b6968e2b649ce375f"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.6/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "80f0497e4f780685dd3fc57bad2a96b708b0da87776c3ef1311565af3c465fa0",
+      "calibration_edges_sha256": "d388feaa5f2dddb2a857c59333c20edb21a808f267fd3cc6c30490bbb5d3af82"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.6/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "44d7315eebc316dce9312b0c23426629f654fbd0f95537f50ebd568214eb7864",
+      "calibration_edges_sha256": "bedf3666ee2f4a9e6c1bb9980ed40b2780316a8447844696d2709030282f9900"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.6/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "eacf6daa5922dfff520385637fffe550ddb069729b7db1d388a3dc647479154a",
+      "calibration_edges_sha256": "28fd4306668c582ec75d1e0fd273add8879af377523c0a1d1d85af577faba9c9"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.8/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "f134b84f2a59f5dd2854a9c397645b350b99965e31d45272d3ad7c2bbbcc25b6",
+      "calibration_edges_sha256": "03d027c65ddc76bd7ba44da24b47bf5c362fcf864bc494633bc9818f7897483d"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.8/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "6820bb09159bf4772d2eeb55718dc8ecdc9ddbcc098d00a22bd0b64dd102e554",
+      "calibration_edges_sha256": "9aa6ed011af9cd15affc3bedd6e5e01ecc7f29a8292e5d95fafb1275874aa121"
+    },
+    {
+      "path": "development/predict/runs/mlp/E2_lambda_0.8/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "08a415ad742c1f36d97bccd05b72d3435a033fdf3b75657a0a066a897cf2a54c",
+      "calibration_edges_sha256": "fb2c56d92e54fcce51686c6ce668dbe18a3fb7de34c9ec6a5a5866840ea09366"
+    },
+    {
+      "path": "development/predict/runs/mlp/E3_lambda_0.0/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "a1c99ff07625046d700573af46490e6f906011cbcb118bc115cde5bec25f8ec8",
+      "calibration_edges_sha256": "e8f30974296661c307f98d653b18b328b89f82036812df2f4e43e7fd7bc809c9"
+    },
+    {
+      "path": "development/predict/runs/mlp/E3_lambda_0.0/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "00b68d2c7da2ac5604bdae366d3377ef4b086805386138f014f0af9741df1d93",
+      "calibration_edges_sha256": "dae05a655814c23287a1cb8f439909b0362c6a6993f268c7f5a59a5b368cdf3e"
+    },
+    {
+      "path": "development/predict/runs/mlp/E3_lambda_0.0/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "c61bef22b42f05ea802a22898d4c2ad00b02d654389a337425831a625c32ac2b",
+      "calibration_edges_sha256": "7b925b5e3129a3c1e616d03b29fad8dc981c7e1d1ef2367f45d3cad45f74b8f8"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.0/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "c3ec23991f1ae97cdb1f9fb42a38bc9b0c065de4c4d2ba32823309667cae47ca",
+      "calibration_edges_sha256": "acd5e3ded89a84d1bdf89acedc03ef3b7ba95f71dce88b351e983fe936a5effa"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.0/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "fb154638b00644340ec3692827cc3ddd9addd6bc0327d7a1e02c6807abd4c65c",
+      "calibration_edges_sha256": "be0a347bf20ddda99a6544e23fa468d4beed39672e8d5c12f1361fecd4a9a1ff"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.0/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "fcbb555662c694eae91967848503796857d95a612d748c721283518036fd2cc5",
+      "calibration_edges_sha256": "d21a8538e1a738a63b351ba5d54aa11a2b5509ac377af6a8feb4626b1c8b3aeb"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.2/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "af4795479be8b08b2e3957a41996a3575a684af104a05ae330ef3d1dc2dc2ec5",
+      "calibration_edges_sha256": "bb9f08bb7feabe3e32ed0d7e31b8030c199899f9c0f5be3844c8f1d544875a4a"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.2/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "4a173e0f850bdeb7fc27b1ad6a27ab6f86a244be0c9dac367ac788fbddf5be9d",
+      "calibration_edges_sha256": "14af277ce5d833c563cdf7cd8f9d4f0b5e02c53fca225551ac1d2924d51185a0"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.2/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "547373c63d5e2d55a75484eb3baa8c16638a38075a243097755ac1aa54821b5f",
+      "calibration_edges_sha256": "59bca5a8ba311d6093a54b27ab662117d881166b5312b4d6bbc3e73a86bb294a"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.4/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "56310aa31cd8229f62e09a433dafc46f5089145982919d2692fe56dea4d62f7a",
+      "calibration_edges_sha256": "97545cd8bec1f438019da0cd142aeb52c88cc5002706f5b74371bbe9e8b428af"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.4/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "3a152c3d12591fc1171fec96a1c9d4bca936b66003913bd7b683e7ea50746a3c",
+      "calibration_edges_sha256": "304b1f97126d887836946b03ce1add2a7e556cc639cbfa412d76b2485d70166e"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.4/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "e5d3418ef1ece208ab7da725d2a2ce11a46c3c9f38351ee61db118369554251d",
+      "calibration_edges_sha256": "0683a25be258352aaeb9c3520ead20b2bdbb80ef2007755fbc83562295be0d3e"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.6/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "136c3158922fb6cdd9dd60d9578c0c882cf9e5c78c9aab7fb5d72bddc3fe13f6",
+      "calibration_edges_sha256": "3cf9ce388406fc67791d72bd297b1ad3cd6eaa9a9a857f5f001a8b65fc5d5448"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.6/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "ddbf3c050d92cc55c9ff8f15c44e6bcbf8d64a3f7bf63334e720b2d9c6fc9d11",
+      "calibration_edges_sha256": "4c9545493ac53f0459fa98eb78ecb6e7973fd06c9c7b1e5e7978e04a8b8f2457"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.6/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "407fdc9e4cdf94cecc543fe50a91715b187e43bf36173511d06b3f90bc2658ea",
+      "calibration_edges_sha256": "60253f911c11ee46eda73d54b6ccf639696a178a63a4fe82ac40ce5b0e6f5661"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.8/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "562e0af60d22ce296df346f5227e86798341bbd3c48e8b156d742791fe2fec46",
+      "calibration_edges_sha256": "d8eefe09f7c6856436bf93460407739d5118eb76ecabe5713b1560efe240e09d"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.8/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "5ba1b331acae61db45d4784944bb0d0d607c3ecb368d4db34e463e374f6fad7e",
+      "calibration_edges_sha256": "dca741fbb795e5db472ddfe4eb90644214b9757c9b48a37eb2e18780513a649e"
+    },
+    {
+      "path": "development/predict/runs/mlp/E4_lambda_0.8/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "14829b3eb083b22daa791beb642bb950c63aedb0c1d6ffb905de7446cfb23993",
+      "calibration_edges_sha256": "344daa6f86faa54318ad3a82d39eeb2f6ba693a0644fb73a2646f99bd815eca3"
+    },
+    {
+      "path": "development/predict/runs/mlp/E5_lambda_0.0/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "b3b4cd1a8e9beb9e907a2101fb02e11098c53c7ab4be11d2829891705daf8cde",
+      "calibration_edges_sha256": "adbf973720fb20b1153b342abea8bb467dec2ae4632482ac2cb79b4452f8146e"
+    },
+    {
+      "path": "development/predict/runs/mlp/E5_lambda_0.0/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "1a280d78a4f92792f00c90415c9a78f52fb218aa54d44b0603a7558922726cc2",
+      "calibration_edges_sha256": "6c6d0fe6f076fe0f3b80f1f68d4b3e6558e8fae7f300db3bd68e88fd584a31d3"
+    },
+    {
+      "path": "development/predict/runs/mlp/E5_lambda_0.0/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "8176d7c6829fed5823f9849ee72f14392ab21c7a055ca3045f94af436767a356",
+      "calibration_edges_sha256": "56d30619e1b2427a4b356e0533ab6568a6f352cf1276b02c736a367fa0a6c049"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "6b906ce428b4b55724c094bb21917bfd8f640f15c43260b7c18e60f1d7ea9afc",
+      "calibration_edges_sha256": "385a21c15fab40695fa1eb7e052c0049e2b6e6adc7e66d31882528fcb76cb405"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "d1150377c291f23303df71b99eb68d2e3dced8212de850e5dd95f25a54b0e37b",
+      "calibration_edges_sha256": "2f7737e3c0845eb3114ad78ef03d65c8f621a183c54d398fb2e47d81e2f7b280"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.0/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "d5c8ab9e16b811b96c76319eb08a8e81f249d52d8103c841471de28f4e55e9f9",
+      "calibration_edges_sha256": "5b98b71a5dd59306271f6bc02c39efd859b4ea4444175c42f3668cb84da7b389"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.2/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "a6ea2f1173cc8a0ce7aab45100615c59a800c6baf126b7fec150aa01fb4c81d1",
+      "calibration_edges_sha256": "cdaed5ea85262744fe25715e483f33851ae0f00257abcec26e849a2aca83e70e"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.2/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "4ac22d7b51cb257a244f3d2f8fea669e301918f51b3ae2358b2795c59f6a1932",
+      "calibration_edges_sha256": "c245d801ef53c57ed5ef7119b7e5a9cd1a89038b61816c88a2509151d119259b"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.2/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "cdd3f72ed41ae74f679c3fdf98272e650ef66e74884c78623b64d8e0c7797ada",
+      "calibration_edges_sha256": "b05e0ca8af50b23579794381a25f8e8f2881dee76df7a1e461dafdfea1a7af80"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.4/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "d5ecda12883b8afb5a8e80de95d74f26cdf274d8d0958e8b4e055bf89e302244",
+      "calibration_edges_sha256": "dea99476df46464b0af97591d544a0c247bebe91fd380269e59841d07f767c68"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.4/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "c668a64e388589cfb54192944011fd858461258b20f4930209e9f004383ecdce",
+      "calibration_edges_sha256": "96f6920c4fa161cc7cc830253b3896355cd9ee95d7d1ba5adc9b5f83f2c67adf"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.4/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "7ee1c7e77e71a5f169b0d38fe447a200c6940fc69935fa2533b464bdbf0bc616",
+      "calibration_edges_sha256": "5ffc6b072e33781bd87290f9ae1c357b5705899fe66fdd887c4161247d2bdb35"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.6/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "a38a52ed6e883f95ea0519d002d7658ced4048bcfc97af46cae36d465e1ab8e4",
+      "calibration_edges_sha256": "53b7c9c39d3c0392a7ac91c0615aed70eec3a1488eea56f68f3f0da85e7f3b97"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.6/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "9f17c265d7631e1a895e91fce32f52e4f92b2e25c8a053f814560cb165be50d5",
+      "calibration_edges_sha256": "04dd874215629c57ce19cbffaeb948382c7cc6ca2ddd189678f2b323f44fc9b8"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.6/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "50578ac62d390d787b422e2e789f6ab5c33f43fc8c2814b1de09367684a17752",
+      "calibration_edges_sha256": "b8d5be3849bfe5ce596ce1b467a9063778b33ef7387a88518134f42cc316873a"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.8/ETF/decoupled_20261205_03_seed0",
+      "complete_sha256": "7c25b3c41994b0870a03345d14a307c9ca26e326532b41ab36396b9cf8b6955a",
+      "calibration_edges_sha256": "edc3b55ba4a5c378d1e76cd7c2420129067a70f2935c78afbdea02801af2756d"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.8/ETF/decoupled_20261205_03_seed1",
+      "complete_sha256": "961490334f27bba414e479f49a1a33a91bf2a5aebf7c4d9ee8e122a2fedec5b8",
+      "calibration_edges_sha256": "e24274cdad55378764d7fadac033a01eb509c1a4dfa7f4808c49593d32fb97be"
+    },
+    {
+      "path": "development/predict/runs/mlp/E6_lambda_0.8/ETF/decoupled_20261205_03_seed2",
+      "complete_sha256": "28b0e6d9db23b99369e018f7874e75c74f36b39a2d7bd9f896e6839611db001f",
+      "calibration_edges_sha256": "3a8b2acaf2bb4f461309dc31f4a60176c76ccc5e37c8dfa815e9f427e62e3b99"
+    }
+  ],
+  "config_fingerprint": "38f1580bf0d78e18b4d371af48a61443899226354af0b0deec4bd84d5b53e319",
+  "validation_manifest_sha256": "9cce2701bc83c86b6755b291585b936befaadb5f9d9f82198e061874cc4dcb3e",
+  "code_sha256": {
+    "development/predict/run.py": "6402619fd8af7bf00ab587d802ade11b6e7c010cce396f199e03395de7ec7dba",
+    "development/predict/tests/test_p0.py": "3ca3a1f0806d81650e127f3ae53647b908cd0aeedcaba00b98a0e453a34636d4",
+    "development/predict/tests/test_experiments.py": "2ed2a6a7e699de4874d9fb122519cca7bed42e609f3db149b242a6d8fa57a61c",
+    "development/predict/common/dataset.py": "09178f05e827ef92f14ac7f14782e42199d23a4ffc4220bb38f7f3dbc886f45e",
+    "development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/common/market.py": "2b2665209d7d58e0d312bc3d140a28772fa42e2ecca53c8961aa59ebe510da73",
+    "development/predict/common/features.py": "c0dd4fb02524522a9b68868690d2a65c78406335ff5b7a501bcb16eb7842ce96",
+    "development/predict/common/statistics.py": "a7a6cef0d9c5f7062f1d1f2eed4f664f9dc872cdd02945a41d165a00f8d30b2f",
+    "development/predict/common/resources.py": "f2ea2cbcf41fec74ff53c3bc5a9ff89440d6ece8742ce1c31140baa4637887fa",
+    "development/predict/common/artifacts.py": "673d9f5c7679ccc3757a9a8e4f0a863b902371d7571d0236e6886c371bd63f5a",
+    "development/predict/common/metrics.py": "a41228213dc1d931b7f94ede54abecf5c56c83634677934639a2f6641e0aff32",
+    "development/predict/common/labels.py": "e5131d9142e3c51af2bb9823bdf3d8511df5d01b6a58a8bd5aaec7aba3744ec3",
+    "development/predict/common/preprocessing.py": "17005e20232aa9a5020ac4e40a1ac522f1d222dec2322c613b540de148fe9666",
+    "development/predict/common/training.py": "2e67bb40b4e6f1f3d359400a9cc4be2cb96c99f3762946e4f55355254ce481d9",
+    "development/predict/common/recovery.py": "c86c32d2c07d64d188497346af901e2f150c4941756e8680022c3c3e7f34316c",
+    "development/predict/common/p0.py": "922caba3368ba96b4eef036ac3f68652c5396b653b8dab728be618a93086044d",
+    "development/predict/common/validation.py": "f28c03655764d1f8cf8e1f2bf897eacd7dccdbe17197b8865881b09aa48edc58",
+    "development/predict/common/prediction_evaluation.py": "ba52af75f1c7d1570d6d761578cf8f901dcbd3a58cb16fde6b909d5b8e199b0f",
+    "development/predict/method/ridge/model.py": "1ec9b1c0c96b9714b6cb994c31983e30d7db9fd0e9203e02d4fd67c6763c3332",
+    "development/predict/method/oracle_executor/experiment.py": "894702432cb8c9678b152bdb094493d3a4fda34ab859a0b44e5392bc7315265f",
+    "development/predict/method/oracle_executor/report.py": "e8604897642bf86346a40d176ea5515392c3b84533b26edd91a1ba95bce5cd31",
+    "development/predict/method/mlp/model.py": "95f0a21854a078d1169376525c8708add64b3769ba97bd25ae5c9f7a7b04dbd2",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/run.py": "9288dd75309bc4fca789fb80ab5366893f9c9704ab199dd8990e4b051576a86e",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/tests/test_p0.py": "3ca3a1f0806d81650e127f3ae53647b908cd0aeedcaba00b98a0e453a34636d4",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/tests/test_experiments.py": "0e0dbe2a4d4d9c04e80137daefa93d1a95e5f2c9011a32739e334369159c9b9f",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/dataset.py": "0097c9d8d75ed946cccaa81e4a0dd1d8bb307c2f93c9a3e975b827fb8c69c731",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/reporting.py": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/market.py": "2b2665209d7d58e0d312bc3d140a28772fa42e2ecca53c8961aa59ebe510da73",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/features.py": "c0dd4fb02524522a9b68868690d2a65c78406335ff5b7a501bcb16eb7842ce96",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/statistics.py": "a7a6cef0d9c5f7062f1d1f2eed4f664f9dc872cdd02945a41d165a00f8d30b2f",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/resources.py": "f2ea2cbcf41fec74ff53c3bc5a9ff89440d6ece8742ce1c31140baa4637887fa",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/artifacts.py": "673d9f5c7679ccc3757a9a8e4f0a863b902371d7571d0236e6886c371bd63f5a",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/metrics.py": "a41228213dc1d931b7f94ede54abecf5c56c83634677934639a2f6641e0aff32",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/labels.py": "e5131d9142e3c51af2bb9823bdf3d8511df5d01b6a58a8bd5aaec7aba3744ec3",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/preprocessing.py": "17005e20232aa9a5020ac4e40a1ac522f1d222dec2322c613b540de148fe9666",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/training.py": "2e67bb40b4e6f1f3d359400a9cc4be2cb96c99f3762946e4f55355254ce481d9",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/p0.py": "922caba3368ba96b4eef036ac3f68652c5396b653b8dab728be618a93086044d",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/validation.py": "f28c03655764d1f8cf8e1f2bf897eacd7dccdbe17197b8865881b09aa48edc58",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/prediction_evaluation.py": "ba52af75f1c7d1570d6d761578cf8f901dcbd3a58cb16fde6b909d5b8e199b0f",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/method/ridge/model.py": "1ec9b1c0c96b9714b6cb994c31983e30d7db9fd0e9203e02d4fd67c6763c3332",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/method/oracle_executor/experiment.py": "894702432cb8c9678b152bdb094493d3a4fda34ab859a0b44e5392bc7315265f",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/method/oracle_executor/report.py": "e8604897642bf86346a40d176ea5515392c3b84533b26edd91a1ba95bce5cd31",
+    "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/method/mlp/model.py": "95f0a21854a078d1169376525c8708add64b3769ba97bd25ae5c9f7a7b04dbd2"
+  }
+}

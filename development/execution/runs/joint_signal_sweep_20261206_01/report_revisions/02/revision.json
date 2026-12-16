@@ -1,0 +1,15 @@
+{
+  "kind": "editorial_revision",
+  "reason": "Show E3/E5 Ridge and three-seed mean MLP evaluation heatmaps; no single-seed figures",
+  "original_report_sha256": "e3faf229bc88a4be5ef6a184c4ca0393316234e78f0c530d1986b0c2213e9b1c",
+  "revised_report_sha256": "3684827ec234cf367518bfa5872c7ab14864e6652598b5876a96d5e5ac1762c9",
+  "previous_revision_sha256": "b8f8e4e3db970a3f51d99dfbbd15e62b9985696862b881970b97c3f2197c4ffe",
+  "original_completion_sha256": "d7455721bceb272607500004fde385f5b45a24624706951874ab65c1ccba201a",
+  "heatmaps": [
+    "figures/report4_grid_E3_ridge_evaluation_saving_bps_joint_signal_sweep_20261206_01.png",
+    "figures/report4_grid_E3_mlp_evaluation_saving_bps_joint_signal_sweep_20261206_01.png",
+    "figures/report4_grid_E5_ridge_evaluation_saving_bps_joint_signal_sweep_20261206_01.png",
+    "figures/report4_grid_E5_mlp_evaluation_saving_bps_joint_signal_sweep_20261206_01.png"
+  ],
+  "checks": "Four requested aggregate heatmaps, no inline single-seed images, links and original image hashes verified; no experiment or figure changes."
+}

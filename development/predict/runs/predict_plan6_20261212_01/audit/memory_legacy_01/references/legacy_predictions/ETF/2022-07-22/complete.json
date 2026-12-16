@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "symbol": "ETF",
+    "day": "2022-07-22",
+    "code_hash": "5338aa61c95a6955f52d0ace25bb792ddc6b4a6d0cb6230d3fd14f18a20016a8",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "sources": {
+      "legacy_ETF_mlp_seed0": "6b906ce428b4b55724c094bb21917bfd8f640f15c43260b7c18e60f1d7ea9afc",
+      "legacy_ETF_mlp_seed1": "d1150377c291f23303df71b99eb68d2e3dced8212de850e5dd95f25a54b0e37b",
+      "legacy_ETF_mlp_seed2": "d5c8ab9e16b811b96c76319eb08a8e81f249d52d8103c841471de28f4e55e9f9",
+      "legacy_ETF_ridge_seed0": "8787ab2aefb8c916268d34ae94cea84b79bbc0f5ef9e966bb3290c4601702ee9"
+    },
+    "feature_manifest_sha256": "6ecee6b7423ef31b1a68997a7f6fe999dd6a6bda3a3e951a27942969c512d4ec",
+    "smoke": true,
+    "prediction_storage": "memory"
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "availability.npz": {
+      "bytes": 242,
+      "sha256": "49902ef2210d027cc0532c751840e197feb42576771f8309159de512438fdf3d"
+    },
+    "statistics.json": {
+      "bytes": 14682,
+      "sha256": "b13fa4e877622c77c8bdf8ed72c5fd1e8dc58caac6ac5f776d158160423040dc"
+    }
+  },
+  "key_hash": "336b9fd83631e57936f0440bd3095caa044a9aeed4b28038472eb9393be49a15",
+  "common_key_hash": "9f61e0496ce7028108c942cc3e48e4163355d8684e4fb38ecb5cc9b16fce05bd",
+  "reference_ids": [
+    "legacy_ETF_mlp_seed0",
+    "legacy_ETF_mlp_seed1",
+    "legacy_ETF_mlp_seed2",
+    "legacy_ETF_ridge_seed0"
+  ],
+  "label_manifest_sha256": "076df2f24b23ef73b455483e68ee4e0a0ef59d4f277cca61d2b68dd6a7881647",
+  "ready_count": 4222,
+  "available_count": 4222,
+  "missing_input_reason": "original_feature_matrix_not_ready"
+}

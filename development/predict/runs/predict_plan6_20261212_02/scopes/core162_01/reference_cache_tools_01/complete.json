@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "test_count": 8,
+  "source_manifest_sha256": "1957f8be3f0bf82e97e364ec837597ecb3a287ea9930edda0ac1a218501e7213",
+  "log_sha256": "56fc3f9646261b8d5ca9df22ecfa1565ca86ea783bcc5214323bb511ad151fd4",
+  "requires_real_prediction_probe": true,
+  "production_enabled": false
+}

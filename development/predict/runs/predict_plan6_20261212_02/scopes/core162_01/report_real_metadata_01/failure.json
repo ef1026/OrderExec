@@ -1,0 +1,1 @@
+{"expected_probe_assertion_failed": "Dropout substring in ordinary MLP-A architecture", "cause": "MLP-A correctly contains no Dropout according to the frozen plan", "scientific_artifacts_modified": false, "new_training": false, "formal_training_failure": false}

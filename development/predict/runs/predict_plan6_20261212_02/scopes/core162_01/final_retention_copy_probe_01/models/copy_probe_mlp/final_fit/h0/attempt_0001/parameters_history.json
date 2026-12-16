@@ -1,0 +1,114 @@
+{
+  "best_epoch": 6,
+  "best_validation_loss": 1.0285215049940093,
+  "epochs_executed": 11,
+  "early_stopping": true,
+  "history": [
+    {
+      "epoch": 1,
+      "training_online_loss": 0.9855926671100699,
+      "validation_loss": 1.0341700468976642,
+      "seconds": 5.869792468845844
+    },
+    {
+      "epoch": 2,
+      "training_online_loss": 0.9722824733828391,
+      "validation_loss": 1.0305859708859848,
+      "seconds": 5.156425209715962
+    },
+    {
+      "epoch": 3,
+      "training_online_loss": 0.9682498529896489,
+      "validation_loss": 1.0325082224555828,
+      "seconds": 5.079454313032329
+    },
+    {
+      "epoch": 4,
+      "training_online_loss": 0.9639686493676279,
+      "validation_loss": 1.032827080478246,
+      "seconds": 5.071488069370389
+    },
+    {
+      "epoch": 5,
+      "training_online_loss": 0.9606466997798586,
+      "validation_loss": 1.0297878452374756,
+      "seconds": 4.8695261953398585
+    },
+    {
+      "epoch": 6,
+      "training_online_loss": 0.9586684117434224,
+      "validation_loss": 1.0285215049940093,
+      "seconds": 5.467699594795704
+    },
+    {
+      "epoch": 7,
+      "training_online_loss": 0.9551149628720664,
+      "validation_loss": 1.031280068339313,
+      "seconds": 5.300570452585816
+    },
+    {
+      "epoch": 8,
+      "training_online_loss": 0.9525216714480066,
+      "validation_loss": 1.0375433386969777,
+      "seconds": 5.144296256825328
+    },
+    {
+      "epoch": 9,
+      "training_online_loss": 0.9489951509259614,
+      "validation_loss": 1.0326163328722326,
+      "seconds": 5.109319335781038
+    },
+    {
+      "epoch": 10,
+      "training_online_loss": 0.9475109774015266,
+      "validation_loss": 1.033079361740176,
+      "seconds": 5.201936714351177
+    },
+    {
+      "epoch": 11,
+      "training_online_loss": 0.9455542910037217,
+      "validation_loss": 1.0441665728142695,
+      "seconds": 5.181273601949215
+    }
+  ],
+  "parameter_count": 7553,
+  "architecture": "MLP(\n  (network): Sequential(\n    (0): Linear(in_features=84, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=32, bias=True)\n    (3): ReLU()\n    (4): Linear(in_features=32, out_features=1, bias=True)\n  )\n)",
+  "decay_groups": {
+    "decay": [
+      "network.0.weight",
+      "network.2.weight",
+      "network.4.weight"
+    ],
+    "exempt": [
+      "network.0.bias",
+      "network.2.bias",
+      "network.4.bias"
+    ]
+  },
+  "initial_state_sha256": "5eae6afa0d1f5e648e63f350fac9be9cf13c6dc39e898711fb5e859d659efcde",
+  "state_sha256": "950767e2ed97594fe0592a90849748f0be44370ca6fe496bf7f964945ecbced3",
+  "optimizer": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": false,
+    "capturable": false,
+    "differentiable": false,
+    "fused": false,
+    "decoupled_weight_decay": true
+  },
+  "effective_batch_size": 1024,
+  "microbatch_size": 1024,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "gradient_clip_norm": 1.0,
+  "gradient_norm_accumulation_dtype": "float64",
+  "peak_cuda_allocated_bytes": 69468160,
+  "peak_cuda_reserved_bytes": 71303168
+}

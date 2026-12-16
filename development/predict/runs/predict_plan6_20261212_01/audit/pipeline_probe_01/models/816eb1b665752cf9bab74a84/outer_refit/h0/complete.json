@@ -1,0 +1,75 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "IM",
+      "family": "lstm",
+      "pack": "P2",
+      "mode": "T0-I",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": true
+    },
+    "stage": "outer_refit",
+    "horizon_index": 0,
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "91a0f228aa274715d95b8eb689420b69663180f7ed6b7477bc5d32d02cb3e532",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [],
+    "selected": {
+      "network": {
+        "epochs": 2,
+        "actual_fits": 1
+      }
+    },
+    "device": "cuda:0",
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model.pt": {
+      "bytes": 41713,
+      "sha256": "2056e96a4cea7fa67c564df34b7b0cb5c3b65e0b538995b81b878cf6d79af8a4"
+    },
+    "model_contract.json": {
+      "bytes": 307,
+      "sha256": "0247a6e5fa0d4c2a87f05f90aa8b6946354bdfa873f01a4ee0c92a412d00c269"
+    },
+    "parameters_history.json": {
+      "bytes": 1778,
+      "sha256": "9600f45d472b7fa7004dbd89e97c6af84c59ada2867056ddc9469e8d9aa367c8"
+    },
+    "preprocessing.json": {
+      "bytes": 12906,
+      "sha256": "5432c1ac593801896d89b310cfdfd894fa7e2a421d36695fd8625425827806bc"
+    },
+    "reload_probe.npz": {
+      "bytes": 92108,
+      "sha256": "1a4c984e848c106288cc4f809105a4d7de42711f0c4f4543779fcd184914a655"
+    },
+    "selection.json": {
+      "bytes": 61,
+      "sha256": "8d9b0c7a04676221adf1a7e29c32503127337b27093fc8eaf5330563793dc82d"
+    }
+  },
+  "selection": {
+    "network": {
+      "epochs": 2,
+      "actual_fits": 1
+    }
+  },
+  "complexity": {
+    "parameter_count": 9665,
+    "tree_nodes": 0
+  },
+  "fit_rows": 364,
+  "seconds": 0.08911431580781937,
+  "reload_exact": true
+}

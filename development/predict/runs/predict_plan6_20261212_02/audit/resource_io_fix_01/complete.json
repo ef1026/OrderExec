@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "cause": "PermissionError while reading /proc/392038/io during worker exit caused the parent scheduler to abort.",
+  "fix": "IO counters are optional; retain RSS and process identity from stat, record unavailable IO as null and an explicit error.",
+  "frozen_scientific_source_unchanged": true,
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "training_contract_changed": false,
+  "scheduler_source_sha256": "947bbd0745346c26771c225bcb24160e1ce40928d3606409e90a3a735ac2256d",
+  "resource_observer_sha256": "87cfb1a7ccca65799b4908f797945aa62c03e7502230d88373ee98a74d66d2a1",
+  "files": {
+    "test_plan6_resources.py": {
+      "bytes": 2726,
+      "sha256": "9b9e4197cb063b10c0508899a258c6eedb203396fa86e46244d81c8e94231f0b"
+    },
+    "plan6_resources.py": {
+      "bytes": 3197,
+      "sha256": "87cfb1a7ccca65799b4908f797945aa62c03e7502230d88373ee98a74d66d2a1"
+    },
+    "tests.txt": {
+      "bytes": 2156,
+      "sha256": "1e8098cfaf563beef50bd6e6f1975e1dd1e46c0f22f3ad28b5ab01758a062c0f"
+    }
+  }
+}

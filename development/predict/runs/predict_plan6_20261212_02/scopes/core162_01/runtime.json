@@ -1,0 +1,29 @@
+{
+  "original_registry_sha256": "fe1e23a3345721299a008406c91b2e60e9b2fd5ae289995cfa63191820c305cf",
+  "core_registry_sha256": "328b3c5d03c58b4c0d233a88a1e9368f5d479ac985cc55dad8051e2be455cd18",
+  "gpu_slots_per_device": 2,
+  "ram_budget_bytes": 137438953472,
+  "admission_overrides": {
+    "cpu_workers": 8,
+    "task_ram_reservation_bytes": {
+      "table": 8589934592,
+      "sequence_or_flat": 34359738368
+    },
+    "task_write_reservation_bytes": {
+      "forest": 4294967296,
+      "other": 2147483648
+    },
+    "final_preparation_reservation_bytes": 0
+  },
+  "evidence": [
+    {
+      "path": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/scheduler_tests_01/complete.json",
+      "sha256": "e7fd60e0bc4fb495bc4c1078a7a5e59b80e713ab893b410377abaa51ae59b4fd"
+    }
+  ],
+  "staged_expansion_target": {
+    "cpu_workers": 16,
+    "gpu_slots_per_device": 4
+  },
+  "scientific_worker_settings_changed": false
+}

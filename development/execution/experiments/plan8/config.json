@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "simulation": {"scheme": "B", "fills": ["queue", "cross"], "stride_minutes": 5, "skip_open_minutes": 5, "latency_ms": 500, "cancel_ms": 500},
+  "prediction": {"batch": 8192, "unit": "ticks", "ridge_atol": 1e-10, "mlp_atol": 1e-5, "retrain": false},
+  "execution_fit": {"days": 66, "smoke_days": 2, "fill": "queue", "ridge_alpha": 1, "ddof": 0},
+  "E2": {"eta": 1, "rho": 0.01, "unit": "ticks"},
+  "E3_E4": {"trajectories": 4, "seed": 0, "twap_probability": 0.5, "min_parents": 20, "action_caps": [1, 5]},
+  "E5_E6": {"eta": 1, "gamma": 4, "kappa": 1, "unit": "ticks"},
+  "E7": {"ttl_seconds": {"IM": 0.5, "ETF": 3}, "routes": ["TAKE", "MAKE", "WAIT"], "unit": "bp"},
+  "E8": {"epochs": 10, "smoke_epochs": 1, "seeds": [0,1,2], "hidden": [64,64], "activation": "Tanh", "dtype": "float32", "optimizer": "Adam", "betas": [0.9,0.999], "epsilon": 1e-8, "weight_decay": 0, "lr": 0.0003, "max_grad_norm": 0.5, "clip": 0.2, "value": 0.5, "entropy": 0.01, "discount": 1, "parents": 256, "passes": 4, "minibatch": 256, "advantage_floor": 1e-8},
+  "statistics": {"bootstrap_days": 2000, "seed": 0, "tolerance_bps": 1e-10, "validation_days": 60, "review_days": 219}
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "symbol": "ETF",
+    "family": "catboost",
+    "pack": "P2",
+    "mode": "T2",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "309952a0da09bf3795865d77",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 124
+  },
+  {
+    "symbol": "ETF",
+    "family": "mlp",
+    "pack": "P2",
+    "mode": "T3",
+    "window": "W0",
+    "config": "A",
+    "lag_ms": null,
+    "fold": 1,
+    "seed": 0,
+    "sequence": false,
+    "task_id": "bc1199ccc48af2a7a16edb9b",
+    "owner_queue": "C",
+    "queues": [
+      "C"
+    ],
+    "input_dim": 124
+  }
+]

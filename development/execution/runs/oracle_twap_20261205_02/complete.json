@@ -1,0 +1,12 @@
+{
+  "identity": "655e66be6f3fa128d23cf834450310804e3b399efbe2c40c51e0a48597ad29d4",
+  "partitions": 690,
+  "independent_parent_simulations": 6598592,
+  "strategy_fill_period_combinations": 416,
+  "source_and_data_unchanged": true,
+  "all_fill_checks_passed": true,
+  "selected_sha": "873288851fb0722fee30e7226348c3e5428744d28b3c72d602b77c40c7fce526",
+  "report_sha": "d63338da0162ab9e07b25829d576e0b6f5afb5d0357c56b0cd17fbfa1a56393d",
+  "training_runs": 0,
+  "model_inference_runs": 0
+}

@@ -1,0 +1,6 @@
+development/report/render_report4.py:253: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  chosen=model[model.selected];passing=chosen[chosen.passes.fillna(False).astype(bool)]
+Report4 rendered with 61 figures.
+Report4 rendered with 61 figures.
+Report4 rendered with 61 figures.
+Report4 rendered with 61 figures.

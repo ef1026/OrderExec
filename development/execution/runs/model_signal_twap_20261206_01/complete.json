@@ -1,0 +1,21 @@
+{
+  "identity": "79aefd7c29f5ed8f3a75893499ab0cb006630904a594b793f0048aa02a7d5ff8",
+  "run_id": "model_signal_twap_20261206_01",
+  "status": "complete",
+  "completed_utc": "2026-12-06T03:30:41.271042+00:00",
+  "partitions": 690,
+  "combinations": 160,
+  "independent_parent_simulations": 2537920,
+  "models_reused": 16,
+  "training_runs": 0,
+  "report": "development/report/report3.md",
+  "report_sha256": "ea56e53e3427c924b2cd1f7432e145ed76c949383bf6a6782e15ad8b251e510f",
+  "checklist_sha256": "de6f2fdabd2b76a34e353130f37237aa28b742599354638daca8490b0cec2883",
+  "audit_sha256": "fce731c12a67fa6181dc2add8898afd56aee913da55576d550f5e911a8e5ec81",
+  "postprocessing": {
+    "audit_report3.py": "5f8d90c0a4d91be03b0ab1f4082a16a95f8b1ca568273a5f98247fbfac2c6c07",
+    "render_report3.py": "0d1aac88a24a5aa4f23f4299215011d39cd03ddbacb70af567253889c730988c",
+    "analyze_report3.py": "4baa1f24859380c48e5bc6741632e66f1d28c0ec525e85118b72ee7cc5760fbe",
+    "finalize_report3.py": "5cb1a0a711d35e2496b75dadd7adb5caf93222a42e4a7ee2d6e59c29060a6bcb"
+  }
+}

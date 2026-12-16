@@ -1,0 +1,20 @@
+{
+  "task_id": "c9bc059def5720cca8a6b8b2",
+  "symbol": "ETF",
+  "family": "extra_trees",
+  "config": "A",
+  "mode": "T4",
+  "horizon_index": 0,
+  "training_days": 469,
+  "fit_rows": 460071,
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 700036
+  },
+  "model_bytes": 41357428,
+  "artifact_bytes": 41536964,
+  "seconds": 361.82382623292506,
+  "peak_worker_rss_bytes": 3674198016,
+  "used_for_model_selection": false,
+  "model_manifest_sha256": "b6111ac2c951034070d1a058e2a5a7db98837d1643d13ca436d8084e012680f8"
+}

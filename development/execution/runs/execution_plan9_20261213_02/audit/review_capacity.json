@@ -1,0 +1,19 @@
+{
+  "fits": 3567513600,
+  "io_margin": 1.25,
+  "minimum_free": 10737418240,
+  "overhead": {
+    "ETF/execution_validation": 232980480,
+    "ETF/historical_test": 850378752,
+    "IM/execution_validation": 224133120,
+    "IM/historical_test": 818085888
+  },
+  "replay": {
+    "ETF/execution_validation": 1726099200,
+    "ETF/historical_test": 2378445120,
+    "IM/execution_validation": 1672704000,
+    "IM/historical_test": 2071284480
+  },
+  "shared": 2147483648,
+  "statistics": 1073741824
+}

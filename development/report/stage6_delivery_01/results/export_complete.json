@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "snapshot_sha256": "db8515ff3e6b75f69c0732e7d1765993489861d8e0951f785cf7cad91a5978fb",
+  "verified_tasks": 161,
+  "model_members": 1692,
+  "day_statistics_recomputed": true,
+  "exact_paired_populations": true,
+  "csv_roundtrip_verified": true,
+  "all_experiments_complete": false,
+  "files": {
+    "memory_audit.json": {
+      "bytes": 18265,
+      "sha256": "218fd7a13350d88e27f31c2b8002d0e274f0f8212f2f7169a726e41680184e0a"
+    },
+    "horizon_errors.csv": {
+      "bytes": 289389,
+      "sha256": "3be32770691b84a2251f588e7d68b8ebaeee159eead54da1d6ffa4bef8a6d3ba"
+    },
+    "horizon_errors.json": {
+      "bytes": 702158,
+      "sha256": "0a9f343a76cf5437d571ec1cbea89ed7f8d21bd40dd034920957c40b951d29f2"
+    },
+    "failed_and_interrupted_attempts.json": {
+      "bytes": 7877,
+      "sha256": "9fbc6756c383f5ca945ffa8199aa8a471e6433de33cb38a89c9f418efea2bd80"
+    },
+    "fold_scores.json": {
+      "bytes": 54972,
+      "sha256": "4b37729d9d2a7ed318130d75a534cfc76160a5fd721a5153b5d9c452fcb0ac45"
+    },
+    "provenance.json": {
+      "bytes": 44478,
+      "sha256": "c70ee9900be03282cdc7dcf68ad8f3f809637d7b05753d62a481d0e003a25976"
+    },
+    "complete_three_fold.csv": {
+      "bytes": 7335,
+      "sha256": "9910adcf2eb85a20681ecdd290222913befc580b282c72b7954984005babe90e"
+    },
+    "daily_statistics.jsonl": {
+      "bytes": 144452674,
+      "sha256": "2a0e93699f5808227e72d58f0be147caa8eb917336245901d35059587ba81a8f"
+    },
+    "raw_results.json": {
+      "bytes": 1482025,
+      "sha256": "a6a726b5c959432ff24a8ce05390e5389c14983d7d752aa2dbe9aafa530be8e2"
+    },
+    "fold_scores.csv": {
+      "bytes": 21261,
+      "sha256": "b035e4e8b8d0c3166c867104e36b372fe6793caec82a3c454bba20bb126ea56e"
+    },
+    "snapshot.json": {
+      "bytes": 16887,
+      "sha256": "db8515ff3e6b75f69c0732e7d1765993489861d8e0951f785cf7cad91a5978fb"
+    },
+    "common_fold_1_2.json": {
+      "bytes": 22400,
+      "sha256": "78a1eb4b6b3004746b900e0c37a1197f338d3662449f53d937290d46c345a3be"
+    },
+    "complete_three_fold.json": {
+      "bytes": 22056,
+      "sha256": "771ce4a68390f5781319585a27b53369502d5d484ee9e91852d48994cb62997c"
+    },
+    "coverage.json": {
+      "bytes": 62754,
+      "sha256": "03f6a6d090ac7aaa1a08e21b7e5adfc2d8311c81abc0b5c57982f39a89319a23"
+    },
+    "common_fold_1_2.csv": {
+      "bytes": 7375,
+      "sha256": "4e2a24dfe3cc88b60288e20dd3eac395d89310a28b1d3e5ec1d90d64d892af63"
+    },
+    "model_parameters.jsonl": {
+      "bytes": 129035066,
+      "sha256": "d1fe0bd02e80ce7672d6c2bd6919b8034dab93640d2e2846f3ac3eb5b7b4f82e"
+    },
+    "quantile_results.json": {
+      "bytes": 25538,
+      "sha256": "7798a8fc633e68bd768bb4babadced412096eac1327b67d086fa457867fe648b"
+    },
+    "plan6_at_delivery.md": {
+      "bytes": 117808,
+      "sha256": "ba9326a8fdb38999530ff63fe1a64726ddf5d599f8545cf5048f64ca6fc2417f"
+    }
+  }
+}

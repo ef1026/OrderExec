@@ -1,0 +1,20 @@
+{
+  "pid": 4083622,
+  "command": [
+    "python",
+    "-u",
+    "development/maintenance/runs/legacy_prediction_retirement_launch_01/source/retire_legacy_predictions.py",
+    "--root",
+    ".",
+    "--audit",
+    "development/maintenance/runs/legacy_prediction_audit_01",
+    "--probe",
+    "development/maintenance/runs/legacy_reconstruction_01",
+    "--review",
+    "development/maintenance/runs/legacy_prediction_dependency_01/review.json",
+    "--output",
+    "development/maintenance/runs/legacy_prediction_retirement_01"
+  ],
+  "source_manifest_sha256": "0f368f2a40b22160d7029667371e54210d7100557723776aa9fa04e4a27a8acd",
+  "free_before_bytes": 77776322560
+}

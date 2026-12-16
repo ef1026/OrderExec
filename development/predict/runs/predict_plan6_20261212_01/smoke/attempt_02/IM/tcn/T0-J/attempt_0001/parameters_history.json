@@ -1,0 +1,100 @@
+{
+  "best_epoch": 2,
+  "best_validation_loss": 1.0047478015808509,
+  "epochs_executed": 2,
+  "early_stopping": true,
+  "history": [
+    {
+      "epoch": 1,
+      "training_online_loss": 1.0891830050028286,
+      "validation_loss": 1.0187903627120674,
+      "seconds": 0.19259178452193737
+    },
+    {
+      "epoch": 2,
+      "training_online_loss": 1.0328764882716504,
+      "validation_loss": 1.0047478015808509,
+      "seconds": 0.18181005120277405
+    }
+  ],
+  "parameter_count": 36038,
+  "architecture": "TCN(\n  (projection): Linear(in_features=12, out_features=32, bias=True)\n  (blocks): Sequential(\n    (0): CausalBlock(\n      (branch): Sequential(\n        (0): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n        (1): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n      )\n    )\n    (1): CausalBlock(\n      (branch): Sequential(\n        (0): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,), dilation=(2,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n        (1): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,), dilation=(2,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n      )\n    )\n    (2): CausalBlock(\n      (branch): Sequential(\n        (0): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,), dilation=(4,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n        (1): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,), dilation=(4,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n      )\n    )\n    (3): CausalBlock(\n      (branch): Sequential(\n        (0): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,), dilation=(8,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n        (1): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,), dilation=(8,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n      )\n    )\n    (4): CausalBlock(\n      (branch): Sequential(\n        (0): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,), dilation=(16,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n        (1): CausalLayer(\n          (conv): Conv1d(32, 32, kernel_size=(3,), stride=(1,), dilation=(16,))\n          (norm): LayerNorm((32,), eps=1e-05, elementwise_affine=True)\n          (dropout): Dropout(p=0.1, inplace=False)\n        )\n      )\n    )\n  )\n  (head): Sequential(\n    (0): Linear(in_features=116, out_features=32, bias=True)\n    (1): GELU(approximate='none')\n    (2): Dropout(p=0.1, inplace=False)\n    (3): Linear(in_features=32, out_features=6, bias=True)\n  )\n)",
+  "decay_groups": {
+    "decay": [
+      "projection.weight",
+      "blocks.0.branch.0.conv.weight",
+      "blocks.0.branch.1.conv.weight",
+      "blocks.1.branch.0.conv.weight",
+      "blocks.1.branch.1.conv.weight",
+      "blocks.2.branch.0.conv.weight",
+      "blocks.2.branch.1.conv.weight",
+      "blocks.3.branch.0.conv.weight",
+      "blocks.3.branch.1.conv.weight",
+      "blocks.4.branch.0.conv.weight",
+      "blocks.4.branch.1.conv.weight",
+      "head.0.weight",
+      "head.3.weight"
+    ],
+    "exempt": [
+      "projection.bias",
+      "blocks.0.branch.0.conv.bias",
+      "blocks.0.branch.0.norm.weight",
+      "blocks.0.branch.0.norm.bias",
+      "blocks.0.branch.1.conv.bias",
+      "blocks.0.branch.1.norm.weight",
+      "blocks.0.branch.1.norm.bias",
+      "blocks.1.branch.0.conv.bias",
+      "blocks.1.branch.0.norm.weight",
+      "blocks.1.branch.0.norm.bias",
+      "blocks.1.branch.1.conv.bias",
+      "blocks.1.branch.1.norm.weight",
+      "blocks.1.branch.1.norm.bias",
+      "blocks.2.branch.0.conv.bias",
+      "blocks.2.branch.0.norm.weight",
+      "blocks.2.branch.0.norm.bias",
+      "blocks.2.branch.1.conv.bias",
+      "blocks.2.branch.1.norm.weight",
+      "blocks.2.branch.1.norm.bias",
+      "blocks.3.branch.0.conv.bias",
+      "blocks.3.branch.0.norm.weight",
+      "blocks.3.branch.0.norm.bias",
+      "blocks.3.branch.1.conv.bias",
+      "blocks.3.branch.1.norm.weight",
+      "blocks.3.branch.1.norm.bias",
+      "blocks.4.branch.0.conv.bias",
+      "blocks.4.branch.0.norm.weight",
+      "blocks.4.branch.0.norm.bias",
+      "blocks.4.branch.1.conv.bias",
+      "blocks.4.branch.1.norm.weight",
+      "blocks.4.branch.1.norm.bias",
+      "head.0.bias",
+      "head.3.bias"
+    ]
+  },
+  "initial_state_sha256": "56bf02ee7d81f98945ce62149977574667847ba80401b2894c9c34a2a61d2878",
+  "state_sha256": "0568d77e7316e2848ff8ff3e6b4e0e4f50f53f96b3b8cd40a8ffe7efadf8feb6",
+  "optimizer": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": false,
+    "capturable": false,
+    "differentiable": false,
+    "fused": false,
+    "decoupled_weight_decay": true
+  },
+  "effective_batch_size": 256,
+  "microbatch_size": 256,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "gradient_clip_norm": 1.0,
+  "gradient_norm_accumulation_dtype": "float64",
+  "peak_cuda_allocated_bytes": 151680000,
+  "peak_cuda_reserved_bytes": 186646528
+}

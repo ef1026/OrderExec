@@ -1,0 +1,9 @@
+{
+  "stage": "report_export_only",
+  "error": "TypeError: list indices must be integers or slices, not dict",
+  "cause": "Daily quantile statistics contain a list of six horizon dicts; exporter initially passed this directly to aggregate_quantile.",
+  "fix": "Use the frozen evaluation transformation to dict of six horizon values before aggregation.",
+  "training_changed": false,
+  "scientific_metrics_changed": false,
+  "successful_replacement": "../results"
+}

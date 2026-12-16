@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "rendering_tests": 3,
+  "synthetic_plot_fixtures_only": true,
+  "formal_result_figures_created": 0,
+  "final_period_metrics_read": false,
+  "incomplete_run_guard": "Final figures require all 4299 development receipts",
+  "exporter_sha256": "7383186a54e68000c16665b10a528335f7a60dad758dccff227dc6d95218115c",
+  "test_sha256": "03eb5c9d0e8632ab9e92c78ce2637d55d5bb36a272e1c81006e67c7673484296",
+  "test_log_sha256": "acd2ce6803e8b5e01d8846837582fc44872640e89f0f10c17a521faaeae38ac4",
+  "initial_probe_failure": {
+    "reason": "Test inspected shared-axis tick labels on top subplot; Matplotlib displays them on bottom subplot. Test corrected.",
+    "model_or_metric_change": false
+  },
+  "all_experiments_complete": false
+}

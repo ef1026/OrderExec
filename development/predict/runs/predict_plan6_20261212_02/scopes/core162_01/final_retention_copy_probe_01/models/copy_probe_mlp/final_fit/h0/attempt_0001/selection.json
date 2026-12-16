@@ -1,0 +1,6 @@
+{
+  "network": {
+    "epochs": 6,
+    "actual_fits": 1
+  }
+}

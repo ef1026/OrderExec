@@ -1,0 +1,11 @@
+{
+  "identity": "2cf8c18520b02240d2d4fbb18a7777b654ab3fb646b653ea5c7da3bb1842cf97",
+  "selection_sha256": "0afef9330b8ef3e5594550a861f30db64ca6159341e26e455178c5d476eb0942",
+  "inputs": {
+    "analysis/validation/complete.json": "b9e4f38bd6322ed6d634526fc5d8c42790dc32cee1412b72d922d0cdbdc11e25",
+    "analysis/validation/summary.csv": "eeefb7ca579a796f6407a715ddb502984a0446eecdf0efd1ac2ed2003658b8b5",
+    "analysis/validation/grid.csv": "ba0ec1c61a73c2fddc120a61dd246cd2bf3f7d40efb95ea666b0b050a026228c",
+    "selection_grid.csv": "a36806cf99f6fc2b70c799253f033476e8f6dc2dcff1b412ed7bf81d171cf4e9"
+  },
+  "created_utc": "2026-12-11T15:23:26.580413+00:00"
+}

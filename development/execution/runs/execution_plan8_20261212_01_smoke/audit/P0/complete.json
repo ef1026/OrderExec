@@ -1,0 +1,56 @@
+{
+  "attempt": "attempt_001",
+  "files": {
+    "inference.json": {
+      "bytes": 73920,
+      "sha256": "bdc684c110bd2b3ac7333e90562c283df25d98fbd2975657f7afbfbd814636c2"
+    },
+    "models.json": {
+      "bytes": 40342,
+      "sha256": "6c1e199e8c113ef955337eff4be518b007db5fabe6760a4d06c4ec8752403792"
+    },
+    "rounding.json": {
+      "bytes": 82,
+      "sha256": "2bbac3c173e30be286a4eb50a1ce83d3a2ee53c6e07b80be44a3189d1e19c6fd"
+    }
+  },
+  "finished_at": "2026-12-12T08:06:45.136320+00:00",
+  "host": "compute-host",
+  "input_sha256": "7a150f268300ccca0e59ea5ea1cc3a460cf0b43b94035062c64c42d5b20a85e3",
+  "inputs": {
+    "identity": "3aed81f80c9bbab88fcfa462ff908a18eabc4c2e2fe98dd59d4a673d8d63b2bb",
+    "upstream": {}
+  },
+  "pid": 3477840,
+  "process_started": "Sat Dec 12 16:06:33 2026",
+  "relative": "audit/P0",
+  "result": {
+    "data": 690,
+    "fits": 60,
+    "models": 16,
+    "peak_rss_kib": 882980,
+    "price_training": 0,
+    "resources": {
+      "available": 362922270720,
+      "disk": 78308298752,
+      "pid": 3477840,
+      "plan6": {
+        "active": 18,
+        "age_s": 7.5,
+        "cpu": 11,
+        "disk": 55834574848,
+        "pending": 85,
+        "policy": "4c3c32529c30022272090e99d3a0a2016496671bd64782fb31de9a49588a0c4a",
+        "ram": 208305913856,
+        "scheduler_pid": 3014083
+      },
+      "time_ns": 1797062805038690276,
+      "total": 797795262464
+    },
+    "seconds": 8.677398522384465,
+    "strategies": 195
+  },
+  "run_id": "execution_plan8_20261212_01_smoke",
+  "started_at": "2026-12-12T08:06:36.382580+00:00",
+  "task_id": "51a8a9d70523c72b747e615b"
+}

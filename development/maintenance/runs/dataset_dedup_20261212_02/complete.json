@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "arrays_verified": 60,
+  "released_allocated_bytes": 6191403008,
+  "intent_sha256": "103d4ab9d44bf5862c260c4e11ea754e261faf017da25ae5e09b77dd81dbbff3",
+  "operations_sha256": "a3bcbb167cd37fadb4228811cd7046728c7691e8428cebad550092337eba9e45",
+  "logical_paths_preserved": true
+}

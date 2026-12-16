@@ -1,0 +1,21 @@
+{
+  "config_sha256": "5a3698993ed9805d11f5bc923da3eb16bdd3bd9719f4bfeee9f5618b9f749343",
+  "decay": null,
+  "epochs": 10,
+  "fit_id": "ETF_B_E8_main_oracle_s2_9647ef8d3d46077c",
+  "folder": "fit/signal_rl/ETF/ETF_B_E8_main_oracle_s2_9647ef8d3d46077c",
+  "historical": false,
+  "input_group": "E6",
+  "method": "signal_rl",
+  "method_id": "E8",
+  "parameters": {},
+  "policy_seed": 2,
+  "predictor_id": null,
+  "predictor_seed": null,
+  "registered_decay": null,
+  "scheme": "B",
+  "source": "oracle",
+  "source_kind": "oracle",
+  "symbol": "ETF",
+  "variant": "main"
+}

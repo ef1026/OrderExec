@@ -1,0 +1,6 @@
+{
+  "path": "development/predict/runs/predict_plan6_20261212_02/scopes/core162_01/final_retention_copy_probe_01/models/copy_probe_mlp/final_fit/h0/attempt_0001/model.pt",
+  "bytes": 32893,
+  "sha256": "c5400d897f2226559834736b9f44e0c62ffb3792e0eca0da9103c53b97900205",
+  "authorization_sha256": "74eabf3d0d36a679bf608405419ae9b45f8067b5307fb338be60f863fae3b583"
+}

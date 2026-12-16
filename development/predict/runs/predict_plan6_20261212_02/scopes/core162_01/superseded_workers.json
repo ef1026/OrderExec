@@ -1,0 +1,149 @@
+{
+  "workers": [
+    {
+      "pid": 1785509,
+      "start_ticks": 447838193,
+      "state": "S",
+      "command": [
+        "python",
+        "-m",
+        "development.predict.run_plan6",
+        "worker",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--phase",
+        "development",
+        "--task",
+        "3751f8bdcbe8b4d2ba144bd8"
+      ],
+      "task_id": "3751f8bdcbe8b4d2ba144bd8"
+    },
+    {
+      "pid": 2635180,
+      "start_ticks": 448375666,
+      "state": "S",
+      "command": [
+        "python",
+        "-m",
+        "development.predict.run_plan6",
+        "worker",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--phase",
+        "development",
+        "--task",
+        "1aeb762c1c8b15361920f9b6"
+      ],
+      "task_id": "1aeb762c1c8b15361920f9b6"
+    },
+    {
+      "pid": 2683882,
+      "start_ticks": 448394275,
+      "state": "S",
+      "command": [
+        "python",
+        "-m",
+        "development.predict.run_plan6",
+        "worker",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--phase",
+        "development",
+        "--task",
+        "b334a472307cc358630e5316"
+      ],
+      "task_id": "b334a472307cc358630e5316"
+    },
+    {
+      "pid": 2804287,
+      "start_ticks": 448456722,
+      "state": "R",
+      "command": [
+        "python",
+        "-m",
+        "development.predict.run_plan6",
+        "worker",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--phase",
+        "development",
+        "--task",
+        "f23c3afd04b42a71e63d5dfe"
+      ],
+      "task_id": "f23c3afd04b42a71e63d5dfe"
+    },
+    {
+      "pid": 2894010,
+      "start_ticks": 448499844,
+      "state": "R",
+      "command": [
+        "python",
+        "-m",
+        "development.predict.run_plan6",
+        "worker",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--phase",
+        "development",
+        "--task",
+        "0ea425b2b2d046322b0a841a"
+      ],
+      "task_id": "0ea425b2b2d046322b0a841a"
+    },
+    {
+      "pid": 2917736,
+      "start_ticks": 448523096,
+      "state": "R",
+      "command": [
+        "python",
+        "-m",
+        "development.predict.run_plan6",
+        "worker",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--phase",
+        "development",
+        "--task",
+        "571aa15238c121dd19208a0b"
+      ],
+      "task_id": "571aa15238c121dd19208a0b"
+    },
+    {
+      "pid": 2949905,
+      "start_ticks": 448550954,
+      "state": "R",
+      "command": [
+        "python",
+        "-m",
+        "development.predict.run_plan6",
+        "worker",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--phase",
+        "development",
+        "--task",
+        "75ee92f9d8f746d3e8a7b296"
+      ],
+      "task_id": "75ee92f9d8f746d3e8a7b296"
+    },
+    {
+      "pid": 2964709,
+      "start_ticks": 448553733,
+      "state": "R",
+      "command": [
+        "python",
+        "-m",
+        "development.predict.run_plan6",
+        "worker",
+        "--run",
+        "development/predict/runs/predict_plan6_20261212_02",
+        "--phase",
+        "development",
+        "--task",
+        "d73015b4c98af8c9d85b4268"
+      ],
+      "task_id": "d73015b4c98af8c9d85b4268"
+    }
+  ],
+  "reason": "All active tasks are outside the newly authorized core scope"
+}

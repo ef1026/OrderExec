@@ -1,0 +1,26 @@
+{
+  "source": "development/execution/runs/model_signal_twap_20261206_01/cache/IM/2026-05-18",
+  "source_complete_sha256": "f6ab16bed315d944caaaa17af677a3b61fde17541bc1847e1f53e39c6d0c1c7f",
+  "files": {
+    "IM_E5_mlp_s1.npz": "ed9807d7ec8e8acfd557f76f20d4e93bbe155c50cfd6a132455e8e30bcd39993",
+    "index.npz": "3c086d50c49b2b32037343ca6d3cc27603e35c780399cebfbbea0ceac3227321",
+    "IM_E3_ridge_s0.npz": "e719cdef70c3e1e8211688eedb0f000efd5e83d64fce6968e9854f084cdf476b",
+    "IM_E3_mlp_s1.npz": "fc47bd2522f7f3a1f622c5702030d94adabf10ca3b0c887fa566c4c9349cbfba",
+    "IM_E5_mlp_s2.npz": "4a30a41dee704a584c6628cf057b540bb7cf112ef029d7c92cc6d83f1d776b21",
+    "IM_E3_mlp_s2.npz": "4cfde7667e053a32a73bb49a808d1e8f8ae1e4c27f2027f2f0b48852ac5c2c7a",
+    "IM_E5_ridge_s0.npz": "28fbbd041849e3d1f4431f3f0369ee2d364433e638a4162da0666452b1411c06",
+    "IM_E3_mlp_s0.npz": "87d3523e9f0355c3deb15c044df5fe64d515c07380908123be98c88b54ca9868",
+    "IM_E5_mlp_s0.npz": "756377165031b79b52308226befa148787a513d0c70761fcdef1b62d6f1bbbbd"
+  },
+  "data_sha256": "f81be52054d157ffac4e3888ea9a00f2aee7ceba490f82e3e888ea2020055088",
+  "models": {
+    "IM_E3_ridge_s0": "9cd4ae297bad727a0ba0e000b5c54f093b47a6ecaed03aa0329e9707baff12bf",
+    "IM_E5_ridge_s0": "bad2dc63cf57388a069d69052126635525435f7e8d1581dc3b29297266e6f3d4",
+    "IM_E3_mlp_s0": "46e63207163b1ae6c4d1b014e6585f351af543d6736ea855b27cca23631ca70e",
+    "IM_E3_mlp_s1": "a8f9156e37f99632b7b9e0cd42311cf26ba3f87e1d26b75d344a7d9040520836",
+    "IM_E3_mlp_s2": "c471b41da73bb41a89ffab9b20e5e77845bf900fb3e2d4942baade7779511a1e",
+    "IM_E5_mlp_s0": "46b48f7d464e6c4ab2b014cdf12febd64ce0675420f78ab2b80807d2737cdc18",
+    "IM_E5_mlp_s1": "648c12e160381d660a9019d7bc5f919e5ad89fdcd3bf40a0a3f7eb4f3c630d71",
+    "IM_E5_mlp_s2": "ca29631c9897ae9529664d4f3b78e5a43b07a89e723a85f9f5d0b1033bf9dbf5"
+  }
+}

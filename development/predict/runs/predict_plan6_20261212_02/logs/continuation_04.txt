@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "development/predict/runs/predict_plan6_20261212_02/retention/source/continue_formal_04.py", line 165, in <module>
+    main()
+    ~~~~^^
+  File "development/predict/runs/predict_plan6_20261212_02/retention/source/continue_formal_04.py", line 59, in main
+    folder.mkdir(exist_ok=False)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: 'development/predict/runs/predict_plan6_20261212_02/scheduling/continuation_03'

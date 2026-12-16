@@ -1,0 +1,9 @@
+{
+  "script_sha256": "4baa1f24859380c48e5bc6741632e66f1d28c0ec525e85118b72ee7cc5760fbe",
+  "bootstrap_implementation_sha256": "5bfa2735614cc45c8239e57242412da0809185b60ca6a001bd8ee491193311ea",
+  "expanded_sample_bootstrap_test": "passed",
+  "repeats": 2000,
+  "seed": 0,
+  "comparison_sign": "strategy minus reference; AB is B minus A",
+  "tail": "cost >= numpy linear empirical P95; all ties retained"
+}

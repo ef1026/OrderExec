@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "synthetic_tests": 2,
+  "checks": [
+    "exact CSV rows and undefined cells",
+    "96-model coverage",
+    "changed model 96 rejected",
+    "changed raw bytes rejected",
+    "incomplete formal run rejected"
+  ],
+  "real_source_protection_audit_executed": false,
+  "final_server_delivery_audit_created": false,
+  "final_period_metrics_read": false,
+  "all_experiments_complete": false,
+  "initial_probe_failure_preserved": "../report_audit_probe_01/failure.json",
+  "files": {
+    "audit_report6.py": {
+      "sha256": "107777fab9a44c94b16348555f264c8ea25968b256f1af91b6327c0f94294f80",
+      "bytes": 8268
+    },
+    "test_plan6_report_audit.py": {
+      "sha256": "a321088ab1162f3ff0d02b052cf0622d7e4bfbc31dc55522e0dc0ab8488463f7",
+      "bytes": 3490
+    },
+    "tests.txt": {
+      "sha256": "3ee623e37b295c42653c315c05dc64072fefcaf5ee860496aef4b8a996059f12",
+      "bytes": 472
+    },
+    "guard.txt": {
+      "sha256": "f3fb59a60c1b8340991867e2bd0c062167a3ed6ca36a583ac190093221689df6",
+      "bytes": 565
+    }
+  }
+}

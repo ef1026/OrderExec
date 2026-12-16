@@ -1,0 +1,22 @@
+{
+  "time_ns": 1797046802805426671,
+  "passed": true,
+  "prior_evidence_sha256": {
+    "development/predict/runs/predict_plan6_20261212_02/audit/inventory_06/complete.json": "3a8a575ae6515ab22f98d50f037c9cc0ae34ec69d5389ecb9fd8ea2a21b760cb",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_01.json": "642dc5536017fbe4883f0b9c3dc1881d7f1b3b7ee0d4b03d08c0e2e03f885936",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_02.json": "e483d91c493d2ab8449050a1d8472b32561ec2b31884a19d2c17fc2ad6e871a2",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_03.json": "c71e635b89905f3ba93c78d4f5d15dad78cbdc55719335a17ff70b67405ee0cd",
+    "development/predict/runs/predict_plan6_20261212_02/audit/recovery_progress_04.json": "fabcc3ef0ee79232b90475a9a42f5349cc43b2ab735e215100dcdd838afcbf78"
+  },
+  "prior_verified_groups": 34,
+  "new_verified_groups": {
+    "14c3d02867bf1354e8038ea5": {
+      "family": "mlp",
+      "symbol": "IM",
+      "receipt_sha256": "a1b8bcaff579c15a58596766ea656048839313c7e77d2d2a354140d02b58f856"
+    }
+  },
+  "total_verified_groups": 35,
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "all_experiments_complete": false
+}

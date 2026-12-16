@@ -1,0 +1,30 @@
+{
+  "adopting": {
+    "models/ETF/EVAL/P1_s0": 3944610,
+    "models/ETF/EVAL/P1_s1": 3944609,
+    "models/ETF/EVAL/P1_s2": 3944612,
+    "models/IM/EVAL/P4_s0": 3974456,
+    "models/IM/EVAL/P4_s1": 3980802,
+    "models/IM/EVAL/P4_s2": 4013500,
+    "models/IM/F5/LSTM_s0": 286154,
+    "models/IM/F5/LSTM_s1": 310969,
+    "models/IM/F5/P1_s0": 259078,
+    "models/IM/F5/P1_s1": 262515,
+    "models/IM/F5/P1_s2": 263783,
+    "models/IM/F6/P2_s0": 184978,
+    "models/IM/F6/P2_s1": 186188,
+    "models/IM/F6/P2_s2": 233541
+  },
+  "controller": 345770,
+  "gpu_limit": 5,
+  "manifest": "4b45a48774cbe5112b4cb8baa36063c9d1af36dbab6faea0a264f7d8a42000ff",
+  "previous": [
+    3939000
+  ],
+  "prior": "b88a55d8a64b667a540c9fed00749c26c452a47ce4148c3292986e91a49e66ce",
+  "ram_gib": [
+    256,
+    384
+  ],
+  "source": "02ee96c18b77d5ba4ba876822d39a1dae585212653f402d504a1a3cf542dfcc3"
+}

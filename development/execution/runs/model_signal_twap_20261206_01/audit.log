@@ -1,0 +1,1 @@
+{"partitions": 690, "simulations": 2537920, "skipped_arrival_windows": 16, "control_rows_reproduced": 507584, "traces": 55200, "decisions": 579600, "integer_optimality_checks": 508848, "model_signal_checks": 463680}

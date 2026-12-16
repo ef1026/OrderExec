@@ -1,0 +1,47 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "IM",
+      "family": "lightgbm",
+      "pack": "P2",
+      "mode": "T1",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "inner_fit",
+    "code_hash": "91a0f228aa274715d95b8eb689420b69663180f7ed6b7477bc5d32d02cb3e532",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "members": {
+      "h0": "e3d7f505c63d6bf50f7875956d7615c50f1f544d80bf15aac8c8a15eeafec3e5",
+      "h1": "e03fdadad22816e17692898da438cd2d48490c4f3f38492fc4d57869a154f179",
+      "h2": "d0b703b22ed8911c58fbbba939be3c11548005cdca507ca5c478203bdb3342db",
+      "h3": "c6a546a02de941442b413259628ba3b53a6bdc498f8ee98d66a8633786a406c4",
+      "h4": "0fe7d5ae999c900ff4d53c7ca72e22f0011bcda51013633c87acec76b422b1a7",
+      "h5": "2d8f37a825d44a5df60320dae361c4ab9084a56f4cd0fc7bce65032b2221e0d6"
+    },
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "members.json": {
+      "bytes": 2414,
+      "sha256": "cc49107b4784f2d0ad3a0b7f2882ddef4ff8527fd7bae21a0794171fc51b52bc"
+    }
+  },
+  "model_members": 6,
+  "actual_fit_count": 6
+}

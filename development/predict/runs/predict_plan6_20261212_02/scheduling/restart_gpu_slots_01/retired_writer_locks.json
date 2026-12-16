@@ -1,0 +1,10 @@
+{
+  "moved": [
+    {
+      "source": "development/predict/runs/predict_plan6_20261212_02/models/a314d5ecb75b6bb1ac0e3766/inner_fit/h1/writer.json",
+      "preserved_as": "development/predict/runs/predict_plan6_20261212_02/models/a314d5ecb75b6bb1ac0e3766/inner_fit/h1/abandoned_writer_1797041705730475865.json",
+      "reason": "Known owned worker was deliberately interrupted for the recorded scheduler upgrade; retire stale PID ownership before PID reuse."
+    }
+  ],
+  "no_completed_artifacts_changed": true
+}

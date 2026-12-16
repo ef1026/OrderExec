@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "development/execution/runs/execution_plan9_20261213_02/scheduling/dispatch96.py",
+    "execution_plan9_20261213_02",
+    "--predict",
+    "predict_plan9_20261213_01",
+    "--smoke",
+    "execution_plan9_20261213_07_smoke",
+    "--rolling",
+    "--batch",
+    "128",
+    "--workers",
+    "96",
+    "--writers",
+    "1",
+    "--preparation",
+    "execution_plan9_20261213_01",
+    "--resume"
+  ],
+  "cut": "312c1ba9df7e1ca248efb742be656867cfa1173b1b1090dcdd10f6874527b6e1",
+  "fit_only": true,
+  "increment": 16,
+  "initial": 48,
+  "manifest": "405306926f2aa3059b0f7285dde45ac7f26959149755b2a5529e7aaed1afb8a7",
+  "maximum": 96,
+  "pid": 728615,
+  "previous": 4096716,
+  "sha256": "cbd73ccdc66c607c4e4671981c6f086b989a6b123cf8c878107de6fc9ad7f3a0",
+  "start": 1797146256.6246428,
+  "writers": 1
+}

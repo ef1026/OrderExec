@@ -1,0 +1,14 @@
+{
+  "development_registry_groups": 4299,
+  "states": {
+    "pending": 4288,
+    "verified_completed": 11
+  },
+  "completed_model_members_observed": 132,
+  "actual_completed_fits_by_stage": {
+    "inner_fit": 78,
+    "outer_refit": 78
+  },
+  "failed_attempts_observed": 0,
+  "all_experiments_complete": false
+}

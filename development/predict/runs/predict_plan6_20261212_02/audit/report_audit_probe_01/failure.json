@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "reason": "SSH rsync transfer timed out; test module was absent on server. No model-training failure.",
+  "recovery": "Resent the test file; rerun recorded separately as report_audit_probe_02.",
+  "formal_results_modified": false
+}

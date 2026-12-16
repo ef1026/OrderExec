@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "actual_copied_members": 2,
+  "formats": [
+    "model.pt",
+    "models.joblib"
+  ],
+  "formal_tasks_trained_or_deleted": 0,
+  "source_models_unchanged": true,
+  "strict_missing_checkpoint_rejected": true,
+  "metadata_and_repeat_verified": true,
+  "tools_manifest_sha256": "020ac01457d657a3aa2687490e42491738d54ac8a673369e14ff4aa84533c478",
+  "copy_retirement_sha256": "0e5fff47f8d709097ac169aed7ae95cdb004344094caf9802aafc669d477791d",
+  "production_final_retirement_enabled": false
+}

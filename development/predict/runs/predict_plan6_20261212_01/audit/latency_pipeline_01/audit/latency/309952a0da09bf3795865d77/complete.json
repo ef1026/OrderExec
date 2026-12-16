@@ -1,0 +1,28 @@
+{
+  "identity": {
+    "task_id": "309952a0da09bf3795865d77",
+    "model_manifest_sha256": "014ae48c942ab0d53df85db09f71eac051f3a11d45860693776f08106263d2b2",
+    "code_hash": "ce5d9683cec7fe7d8c17ef7b0fc8a96e40abed7d563349fb394d0512185e9f26",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "day": "2022-07-22",
+    "feature_manifest_sha256": "6ecee6b7423ef31b1a68997a7f6fe999dd6a6bda3a3e951a27942969c512d4ec",
+    "device": "cpu",
+    "physical_gpu": null,
+    "warmup": 3,
+    "repetitions": 20,
+    "batch_sizes": [
+      1,
+      128
+    ],
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "timings.json": {
+      "bytes": 7388,
+      "sha256": "833934f98fb5bb71b2fab0e3036c1efd7d18878d2bd9302df1c003539bd12491"
+    }
+  },
+  "measurements": 2,
+  "all_repeat_predictions_exact": true
+}

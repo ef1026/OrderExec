@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "report_sha256": "ce9c67ee205d7c4956ff9da5aa0f09757e89ff0f34847147b599f1e0436739bf",
+  "inspected_figures": {
+    "report5_grid_E3_ridge_evaluation_saving_bps_local_signal_sweep_20261211_01.png": "965a7a80b0df58a51da88498b05e3c90f4097d3d255f494b68a92ee9b8edbd7b",
+    "report5_grid_E3_mlp_evaluation_saving_bps_local_signal_sweep_20261211_01.png": "603f1cec99f20f097ec294b91e7609df9b28805beddc3abc7c943b0331e97dc1",
+    "report5_grid_E5_ridge_evaluation_saving_bps_local_signal_sweep_20261211_01.png": "e1b1b197872fc2a48605d5bf29bea5ff271e377957b7dab1996cf7c97214e1c8",
+    "report5_grid_E5_mlp_evaluation_saving_bps_local_signal_sweep_20261211_01.png": "c1173486a45985c221439a7202ae91f7a45791267983b6de7dd9e08ad5fa060a",
+    "report5_grid_oracle_oracle_evaluation_saving_bps_local_signal_sweep_20261211_01.png": "7fba34a862c2a0c4348b657a09d26df8d968e1bf7def0f8f11438fda20d4157a",
+    "report5_compare_saving_bps_local_signal_sweep_20261211_01.png": "595b4c9d6073910bf539c6b3d6e8475269654c4f701f2ed544b391131121a439",
+    "report5_compare_cvar_saving_bps_local_signal_sweep_20261211_01.png": "4a8042cde60e350a6771384d9e0354743a3f2e8b5ea7950c0a5020e56a774fa6",
+    "report5_compare_completion_delta_pp_local_signal_sweep_20261211_01.png": "a429ed093e197b54bc0a4a7133d095b5a532391aa3debe278c6fab48cb9542dc",
+    "report5_compare_unfilled_reduction_local_signal_sweep_20261211_01.png": "b60d19df70d84718f518b6d16f8e184abacf710d33033f24f6322f62ef7947d0",
+    "report5_oracle_union_local_signal_sweep_20261211_01.png": "4fc522593d7186b7d9d901a44dde62c5b51a5c06de473d8f10b79ae0612529b2"
+  },
+  "visual_scope": "All six main PNGs, three additional quality comparison PNGs, and Oracle union PNG visually inspected; labels, legends, selection/failure marks and layout readable. Remaining PNGs decoded and SVGs XML-parsed.",
+  "files_verified": {
+    ".png": 45,
+    ".svg": 85,
+    ".md": 1
+  },
+  "local_sync_verified": true,
+  "plot_values_checked": 18000,
+  "mlp_mean_and_all_seed_gate_groups_checked": 1800,
+  "report_and_index_links_verified": true,
+  "old_report_hashes_unchanged": true
+}

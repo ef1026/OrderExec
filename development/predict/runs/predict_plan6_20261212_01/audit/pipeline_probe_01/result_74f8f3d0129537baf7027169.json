@@ -1,0 +1,11 @@
+{
+  "task_id": "74f8f3d0129537baf7027169",
+  "family": "random_forest",
+  "mode": "T0-J",
+  "symbol": "IM",
+  "seconds": 0.4973518932238221,
+  "worker_peak_rss_bytes": 908279808,
+  "metric_days": 2,
+  "reload_exact": true,
+  "future_input_rejected": true
+}

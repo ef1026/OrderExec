@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "protocol": "legacy_prediction_statistics_archive_v1",
+  "intent_sha256": "3e7afd3bb6c5ce675de3a362f93c75074c7f5fd2a6ebb864508ce778972d4ad3",
+  "retired_tables": 32064,
+  "retired_logical_bytes": 16749158877,
+  "observed_released_allocated_bytes": 16818294784,
+  "unobserved_release_after_interruption": 0,
+  "statistics_and_protected_sources_verified": 3705,
+  "original_manifests_unchanged": true,
+  "all_per_row_tables_available": false,
+  "explicit_reconstruction_required": true,
+  "journal_sha256": {
+    "operations_1797064773722840030.jsonl": "07011d69df44831fa91f04fb3a5ee849d4a1756f1b8ba9c576b5575714b59b62"
+  }
+}

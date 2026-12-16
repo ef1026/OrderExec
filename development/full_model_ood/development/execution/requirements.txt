@@ -1,0 +1,2 @@
+# Existing orderexec environment supplies numpy, polars, pyarrow and matplotlib.
+pandas==2.3.3

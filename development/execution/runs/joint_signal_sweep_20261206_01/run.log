@@ -1,0 +1,88 @@
+validation: 10/252; IM 2025-07-15; 40.8s
+validation: 20/252; IM 2025-07-16; 41.3s
+validation: 30/252; IM 2025-07-31; 42.4s
+validation: 40/252; IM 2025-08-27; 41.7s
+validation: 50/252; IM 2025-09-04; 42.3s
+validation: 60/252; IM 2025-09-19; 41.9s
+validation: 70/252; IM 2025-10-13; 41.7s
+validation: 80/252; IM 2025-10-27; 41.7s
+validation: 90/252; IM 2025-11-11; 42.0s
+validation: 100/252; IM 2025-11-24; 41.9s
+validation: 110/252; IM 2025-12-04; 42.0s
+validation: 120/252; IM 2025-12-17; 42.1s
+validation: 130/252; ETF 2025-07-07; 55.5s
+validation: 140/252; ETF 2025-08-11; 49.9s
+validation: 150/252; ETF 2025-07-23; 53.6s
+validation: 160/252; ETF 2025-08-15; 51.2s
+validation: 170/252; ETF 2025-08-27; 54.4s
+validation: 180/252; ETF 2025-09-02; 56.5s
+validation: 190/252; ETF 2025-09-19; 58.1s
+validation: 200/252; ETF 2025-10-16; 56.1s
+validation: 210/252; ETF 2025-11-05; 53.9s
+validation: 220/252; ETF 2025-11-13; 54.4s
+validation: 230/252; ETF 2025-12-01; 53.1s
+validation: 240/252; ETF 2025-12-12; 53.5s
+validation: 250/252; ETF 2025-12-29; 52.6s
+validation: 252/252; ETF 2025-12-23; 55.4s
+validation summary 20/142
+validation summary 40/142
+validation summary 60/142
+validation summary 80/142
+validation summary 100/142
+validation summary 120/142
+validation summary 140/142
+validation summary 142/142
+P3 complete: development choices locked.
+evaluation: 10/438; IM 2026-02-10; 41.0s
+evaluation: 20/438; IM 2026-01-16; 42.0s
+evaluation: 30/438; IM 2026-02-11; 42.2s
+evaluation: 40/438; IM 2026-02-27; 42.3s
+evaluation: 50/438; IM 2026-03-09; 42.5s
+evaluation: 60/438; IM 2026-03-18; 42.3s
+evaluation: 70/438; IM 2026-04-28; 40.0s
+evaluation: 80/438; IM 2026-05-08; 42.3s
+evaluation: 90/438; IM 2026-05-27; 42.5s
+evaluation: 100/438; IM 2026-06-04; 42.6s
+evaluation: 110/438; IM 2026-06-23; 41.8s
+evaluation: 120/438; IM 2026-06-26; 42.7s
+evaluation: 130/438; IM 2026-07-21; 41.7s
+evaluation: 140/438; IM 2026-08-03; 42.2s
+evaluation: 150/438; IM 2026-08-06; 42.9s
+evaluation: 160/438; IM 2026-08-31; 44.4s
+evaluation: 170/438; IM 2026-09-15; 42.2s
+evaluation: 180/438; IM 2026-09-22; 42.4s
+evaluation: 190/438; IM 2026-10-19; 42.6s
+evaluation: 200/438; IM 2026-11-02; 42.5s
+evaluation: 210/438; IM 2026-11-10; 42.9s
+evaluation: 220/438; ETF 2026-01-06; 52.9s
+evaluation: 230/438; ETF 2026-01-23; 52.7s
+evaluation: 240/438; ETF 2026-02-04; 53.4s
+evaluation: 250/438; ETF 2026-02-24; 52.9s
+evaluation: 260/438; ETF 2026-03-18; 51.1s
+evaluation: 270/438; ETF 2026-04-03; 52.5s
+evaluation: 280/438; ETF 2026-03-27; 55.0s
+evaluation: 290/438; ETF 2026-04-22; 50.3s
+evaluation: 300/438; ETF 2026-05-08; 51.0s
+evaluation: 310/438; ETF 2026-05-28; 53.5s
+evaluation: 320/438; ETF 2026-06-05; 55.7s
+evaluation: 330/438; ETF 2026-06-22; 55.8s
+evaluation: 340/438; ETF 2026-07-02; 54.7s
+evaluation: 350/438; ETF 2026-07-20; 52.5s
+evaluation: 360/438; ETF 2026-08-05; 49.9s
+evaluation: 370/438; ETF 2026-08-17; 52.0s
+evaluation: 380/438; ETF 2026-09-01; 51.1s
+evaluation: 390/438; ETF 2026-09-17; 50.2s
+evaluation: 400/438; ETF 2026-09-30; 50.9s
+evaluation: 410/438; ETF 2026-10-20; 51.6s
+evaluation: 420/438; ETF 2026-11-04; 50.5s
+evaluation: 430/438; ETF 2026-11-18; 51.0s
+evaluation: 438/438; ETF 2026-11-26; 52.9s
+evaluation summary 20/142
+evaluation summary 40/142
+evaluation summary 60/142
+evaluation summary 80/142
+evaluation summary 100/142
+evaluation summary 120/142
+evaluation summary 140/142
+evaluation summary 142/142
+P4 complete: all independent replays; P5 statistics/report pending.

@@ -1,0 +1,37 @@
+{
+  "source_run": "decoupled_20261205_03",
+  "executor": {
+    "interval": 15.0,
+    "ttl": 15.0,
+    "urgent": 0.2,
+    "cooldown_seconds": 3.0,
+    "spread_cap_ticks": {
+      "IM": 5.0,
+      "ETF": 3.0
+    },
+    "take": 1,
+    "signal_reduction": "mean_signed_available_horizons",
+    "threshold": "half_current_spread",
+    "twap": {
+      "interval": 5.0,
+      "ttl": 5.0,
+      "urgent": 0.2
+    },
+    "minutes": 2.0,
+    "stride": 5.0,
+    "skip_open": 5.0,
+    "latency_ms": 500,
+    "cancel_ms": 500
+  },
+  "inference_device": "cpu",
+  "inference_batch": 8192,
+  "bootstrap_repeats": 2000,
+  "bootstrap_seed": 0,
+  "maximum_workers": 32,
+  "cpu_max_percent": 90,
+  "gpu_min_free_mib": 15360,
+  "threads_per_worker": 1,
+  "oracle_gate": "common_causal_feature_ready",
+  "normal_prediction_cache_contains_labels": false,
+  "new_training_runs": 0
+}

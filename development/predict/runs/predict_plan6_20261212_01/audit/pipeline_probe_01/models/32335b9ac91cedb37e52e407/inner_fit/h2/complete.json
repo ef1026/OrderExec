@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "IM",
+      "family": "extra_trees",
+      "pack": "P2",
+      "mode": "T4",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "inner_fit",
+    "horizon_index": 2,
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "91a0f228aa274715d95b8eb689420b69663180f7ed6b7477bc5d32d02cb3e532",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "selected": null,
+    "device": "cpu",
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model_contract.json": {
+      "bytes": 310,
+      "sha256": "0837f274549f345205ad5f3eb8f4afe48c814e7130e401250a287a35a167bc3e"
+    },
+    "models.joblib": {
+      "bytes": 16716,
+      "sha256": "324ff513e91fbbd10c03e4d1aec32b5bacc18268ed8b0c17767b5fb5bab7bcf1"
+    },
+    "parameters_history.json": {
+      "bytes": 1275,
+      "sha256": "8e9e13349fe035b3ece402e3ed82397d80fa43c47866c935c0ca2ccab7bcb0f4"
+    },
+    "preprocessing.json": {
+      "bytes": 3418,
+      "sha256": "3f04b622613855913301f2d48633fa43e96269ed27f17e65d5d46adfe83a278d"
+    },
+    "reload_probe.npz": {
+      "bytes": 47931,
+      "sha256": "f2786f573446fdecae05657ca09e82cfebc5bad4332b5255f7623aa68ffc82d8"
+    },
+    "selection.json": {
+      "bytes": 65,
+      "sha256": "5336978e234d17003dc6e6b5e229bc6b0db125815bd64b430d4fe033093d4fcb"
+    }
+  },
+  "selection": {
+    "regression": {
+      "rounds": 20,
+      "actual_fits": 1
+    }
+  },
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 78
+  },
+  "fit_rows": 692,
+  "seconds": 0.14192949142307043,
+  "reload_exact": true
+}

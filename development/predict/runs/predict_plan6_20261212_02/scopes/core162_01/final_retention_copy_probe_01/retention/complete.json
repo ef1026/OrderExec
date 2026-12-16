@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "protocol": "plan6_delivered_final_weights_v1",
+  "authorization_sha256": "74eabf3d0d36a679bf608405419ae9b45f8067b5307fb338be60f863fae3b583",
+  "final_groups": 2,
+  "members": 2,
+  "checkpoint_loadable": false,
+  "released_logical_bytes": 1881198,
+  "retained_evaluation_evidence_verified": true,
+  "prior_report_artifact_index_is_a_pre_retirement_snapshot": true
+}

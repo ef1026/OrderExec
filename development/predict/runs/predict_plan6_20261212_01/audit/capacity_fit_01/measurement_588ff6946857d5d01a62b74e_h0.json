@@ -1,0 +1,20 @@
+{
+  "task_id": "588ff6946857d5d01a62b74e",
+  "symbol": "IM",
+  "family": "random_forest",
+  "config": "C",
+  "mode": "T1",
+  "horizon_index": 0,
+  "training_days": 469,
+  "fit_rows": 445015,
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 636386
+  },
+  "model_bytes": 18449159,
+  "artifact_bytes": 18590625,
+  "seconds": 787.2558360518888,
+  "peak_worker_rss_bytes": 1981952000,
+  "used_for_model_selection": false,
+  "model_manifest_sha256": "3bd3efda384e8fb08b565e9dc931f41d0d4da123925109cb20af942a129050a9"
+}

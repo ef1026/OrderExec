@@ -1,0 +1,16 @@
+{
+  "identity": "79aefd7c29f5ed8f3a75893499ab0cb006630904a594b793f0048aa02a7d5ff8",
+  "parents": 20116,
+  "strategies": 20,
+  "repeats": 2000,
+  "seed": 0,
+  "files": {
+    "seed_comparisons.csv": "250e0b88896e8027a7d093651f7792880c4f0f0f2f94db198704dfcfaf85738a",
+    "daily.csv": "deb5210db2ca37738b918226ebe0b55caf2bfec2e81705527f149d8835ca0308",
+    "seed_summary.csv": "8c073ffa94f66361b581be3ccfcaca512a070d9d3057cf7a53d3dea2e8d6977b",
+    "comparisons.csv": "c78c418d9a559dd028ea93f4146c518e6e7faf302b77d8bb28a884e514ad6b2e",
+    "ab_comparisons.csv": "477b813152c181fed7dd436fe64cc8d59c2ad066c39b7d3a936d4bd3ddae6b85",
+    "summary.csv": "56a29d8807258f33822589883cc13057727d42ba1a248ec9ed218b36ea438b5b",
+    "slices.csv": "e880c9aa70aeb2ef5046d4658ef5da589af205ca41670c509e81435a5460a656"
+  }
+}

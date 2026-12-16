@@ -1,0 +1,579 @@
+{
+  "base": "run",
+  "files": {
+    "report_revisions/v001/analysis/execution_validation/attribution.csv": {
+      "bytes": 39167,
+      "sha256": "05d729f765f62774403bfc2a1397b8ea80e4059db4b294153dfe0f1af43bdbea"
+    },
+    "report_revisions/v001/analysis/execution_validation/comparisons.csv": {
+      "bytes": 540349,
+      "sha256": "3da6d04a655818bb8c423f7d2e6a870527234ff12bc1fa29715ac9198f833ca2"
+    },
+    "report_revisions/v001/analysis/execution_validation/diagnostics_summary.csv": {
+      "bytes": 172995,
+      "sha256": "a1aa69a95475e6fd89ee4634a874c8a6f5b9431f3fd2f73110b6da98ef803386"
+    },
+    "report_revisions/v001/analysis/execution_validation/e0_coverage.csv": {
+      "bytes": 7096,
+      "sha256": "815497a20ec505535a4fe39490aec3b5431372178d4276e8b7d0011278515098"
+    },
+    "report_revisions/v001/analysis/execution_validation/history.csv": {
+      "bytes": 14991,
+      "sha256": "ae598cd69e678e2c04158320e9e948406245f3917ef43b722e0db33238bdf39e"
+    },
+    "report_revisions/v001/analysis/execution_validation/im_decisions.csv": {
+      "bytes": 305293,
+      "sha256": "24ef34547e713cb835efa2a56cf645c7c89e1bbd020bed287bcd5e0e7c7efb59"
+    },
+    "report_revisions/v001/analysis/execution_validation/qualification.csv": {
+      "bytes": 59630,
+      "sha256": "686f395071a09aa77717bd42045cae580045e46917c1804d9a5d55790220b108"
+    },
+    "report_revisions/v001/analysis/execution_validation/seed_summary.csv": {
+      "bytes": 380883,
+      "sha256": "28b7d20d3a5271138fc777f7e4b28c11c0500b39e7a8d6597018946aed941f0b"
+    },
+    "report_revisions/v001/analysis/execution_validation/summary.csv": {
+      "bytes": 204994,
+      "sha256": "70f912dae505d76600bb82c1dad5d16edbe152e4cf0dc122d2065f64b7ac62e3"
+    },
+    "report_revisions/v001/analysis/historical_review/attribution.csv": {
+      "bytes": 38688,
+      "sha256": "d32a4ffd9fb0b3708ce69cea060d3c085aeb07939963629f828bf5f8cafb23c0"
+    },
+    "report_revisions/v001/analysis/historical_review/comparisons.csv": {
+      "bytes": 582993,
+      "sha256": "73e5654c57436f3975111b2ca36d4646f8a847810bff4acc2f6f3b0872518a42"
+    },
+    "report_revisions/v001/analysis/historical_review/diagnostics_summary.csv": {
+      "bytes": 176518,
+      "sha256": "863e42e4c0e1974b472c0f8406968eeef4501b1d5d1f2443bb8f6c49d046fae6"
+    },
+    "report_revisions/v001/analysis/historical_review/e0_coverage.csv": {
+      "bytes": 7318,
+      "sha256": "f15fa3d80c2e5222bcde29c613439fcede58c501486ed410fb540c7d4037a9b7"
+    },
+    "report_revisions/v001/analysis/historical_review/history.csv": {
+      "bytes": 16371,
+      "sha256": "f5bbc16260a573701163507657f0ae3b1494c5bdc4079aa4bbc1f7c118308e16"
+    },
+    "report_revisions/v001/analysis/historical_review/im_decisions.csv": {
+      "bytes": 323375,
+      "sha256": "ab4cceb3c3c94c5b7cc9e558c07ac7032dcd3711177ead514a68ccf6e9e9c5be"
+    },
+    "report_revisions/v001/analysis/historical_review/qualification.csv": {
+      "bytes": 69292,
+      "sha256": "3cf7973ad3968eb95642ec286b78754713174b52dfe7bcf8b9d11b5d151f8812"
+    },
+    "report_revisions/v001/analysis/historical_review/seed_summary.csv": {
+      "bytes": 414860,
+      "sha256": "cb4a6b713f75b6c978352dc211e581bf335165ccca0fb3f220120f2910410f90"
+    },
+    "report_revisions/v001/analysis/historical_review/summary.csv": {
+      "bytes": 222022,
+      "sha256": "0ca12493e81153071871622d45495abe0064b8b6bd6e056bdad9137c7214a32f"
+    },
+    "report_revisions/v001/complete.json": {
+      "bytes": 25006,
+      "sha256": "498d210bda4d8954206c0f5feeff34695ffda623e2af10f4d09b42a40e70fe39"
+    },
+    "report_revisions/v001/figures/report8_ETF_execution_validation_cross_execution_plan8_20261212_02.png": {
+      "bytes": 382771,
+      "sha256": "62583971254735d6cef9c8aa889ebc48ac3836132917960b60bb501589edc5ce"
+    },
+    "report_revisions/v001/figures/report8_ETF_execution_validation_queue_execution_plan8_20261212_02.png": {
+      "bytes": 381352,
+      "sha256": "0797e908ea56525b3e3db9462b347bbb3c7a91d6b45a60482792f87ef824ad91"
+    },
+    "report_revisions/v001/figures/report8_ETF_historical_review_cross_execution_plan8_20261212_02.png": {
+      "bytes": 415824,
+      "sha256": "63cd522769f681daa62eb316a86ade709f57a14ae0357c4ececaf7e1f7b41e79"
+    },
+    "report_revisions/v001/figures/report8_ETF_historical_review_queue_execution_plan8_20261212_02.png": {
+      "bytes": 416421,
+      "sha256": "0a9e815634690abe335c95cbd07c53c08e701dbea3407065e4733fc9415773b2"
+    },
+    "report_revisions/v001/figures/report8_IM_execution_validation_cross_execution_plan8_20261212_02.png": {
+      "bytes": 343020,
+      "sha256": "b7b763a7a23af50a3a2449ed5b4033d361b790baa4b11120ed62c7e07c2d9903"
+    },
+    "report_revisions/v001/figures/report8_IM_execution_validation_queue_execution_plan8_20261212_02.png": {
+      "bytes": 341981,
+      "sha256": "493674ffbc781651ecd15c91bc9dab44a0419230780bb5d30e496b7bacd81ef9"
+    },
+    "report_revisions/v001/figures/report8_IM_historical_review_cross_execution_plan8_20261212_02.png": {
+      "bytes": 350745,
+      "sha256": "0bcfc3f1cde4bf0119f6d65243dbe1d39284fa573482c6323b77c996af059747"
+    },
+    "report_revisions/v001/figures/report8_IM_historical_review_queue_execution_plan8_20261212_02.png": {
+      "bytes": 351564,
+      "sha256": "bdd7c1e2492d69f28f43883e37117575d90fa5746a24f7418d4bb8a2daf12ada"
+    },
+    "report_revisions/v001/figures/report8_contribution_execution_validation_execution_plan8_20261212_02.png": {
+      "bytes": 183865,
+      "sha256": "aa749ba3732471cf3af646a6331418cb59eef00cd205624ef771f21213a983ec"
+    },
+    "report_revisions/v001/figures/report8_contribution_historical_review_execution_plan8_20261212_02.png": {
+      "bytes": 186035,
+      "sha256": "e08c03da5dad2cdb902496204ef61f174ffc43fb182114048d49bde85b0faf71"
+    },
+    "report_revisions/v001/figures/report8_etf_plans_execution_plan8_20261212_02.png": {
+      "bytes": 104911,
+      "sha256": "785302974e009abe1f494ba5a51f7d9a57122e9799756368a1eaa6892fcf6ee8"
+    },
+    "report_revisions/v001/figures/report8_im_actions_execution_plan8_20261212_02.png": {
+      "bytes": 89008,
+      "sha256": "0a2c48c8d4c9f05db4d90a889529ecaae21ade43cfdbea9272c6e5183a9bc30a"
+    },
+    "report_revisions/v001/figures/report8_ppo_seeds_execution_validation_execution_plan8_20261212_02.png": {
+      "bytes": 130047,
+      "sha256": "25d0ff84e6b0d8bba268bf77ad9930a7d1428fcb28a955c8d29fd2ec378163f1"
+    },
+    "report_revisions/v001/figures/report8_ppo_seeds_historical_review_execution_plan8_20261212_02.png": {
+      "bytes": 134960,
+      "sha256": "31f89a34eed47af36ccfdb1cccd2a1799cffdd1bf52027400a7c460383d6380d"
+    },
+    "report_revisions/v001/figures/report8_ppo_training_execution_plan8_20261212_02.png": {
+      "bytes": 340617,
+      "sha256": "bb9257f44a5bdebcaa09535576f458f7a460a96e9713899aae129b9bf26d41cd"
+    },
+    "report_revisions/v001/report8.md": {
+      "bytes": 14230,
+      "sha256": "c637d433b2e21e937b23e52284a197ddec03e7512a9c61a4f20e0f0e6ac1e82c"
+    }
+  },
+  "report": {
+    "figures": [
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "historical": false,
+          "level": "pooled",
+          "signal_mode": "normal",
+          "symbol": "IM"
+        },
+        "path": "figures/report8_IM_execution_validation_queue_execution_plan8_20261212_02.png",
+        "sha256": "493674ffbc781651ecd15c91bc9dab44a0419230780bb5d30e496b7bacd81ef9",
+        "sources": [
+          {
+            "path": "analysis/execution_validation/seed_summary.csv",
+            "sha256": "28b7d20d3a5271138fc777f7e4b28c11c0500b39e7a8d6597018946aed941f0b"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "cross",
+          "historical": false,
+          "level": "pooled",
+          "signal_mode": "normal",
+          "symbol": "IM"
+        },
+        "path": "figures/report8_IM_execution_validation_cross_execution_plan8_20261212_02.png",
+        "sha256": "b7b763a7a23af50a3a2449ed5b4033d361b790baa4b11120ed62c7e07c2d9903",
+        "sources": [
+          {
+            "path": "analysis/execution_validation/seed_summary.csv",
+            "sha256": "28b7d20d3a5271138fc777f7e4b28c11c0500b39e7a8d6597018946aed941f0b"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "historical": false,
+          "level": "pooled",
+          "signal_mode": "normal",
+          "symbol": "ETF"
+        },
+        "path": "figures/report8_ETF_execution_validation_queue_execution_plan8_20261212_02.png",
+        "sha256": "0797e908ea56525b3e3db9462b347bbb3c7a91d6b45a60482792f87ef824ad91",
+        "sources": [
+          {
+            "path": "analysis/execution_validation/seed_summary.csv",
+            "sha256": "28b7d20d3a5271138fc777f7e4b28c11c0500b39e7a8d6597018946aed941f0b"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "cross",
+          "historical": false,
+          "level": "pooled",
+          "signal_mode": "normal",
+          "symbol": "ETF"
+        },
+        "path": "figures/report8_ETF_execution_validation_cross_execution_plan8_20261212_02.png",
+        "sha256": "62583971254735d6cef9c8aa889ebc48ac3836132917960b60bb501589edc5ce",
+        "sources": [
+          {
+            "path": "analysis/execution_validation/seed_summary.csv",
+            "sha256": "28b7d20d3a5271138fc777f7e4b28c11c0500b39e7a8d6597018946aed941f0b"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "historical": false,
+          "level": "pooled",
+          "signal_mode": "normal",
+          "symbol": "IM"
+        },
+        "path": "figures/report8_IM_historical_review_queue_execution_plan8_20261212_02.png",
+        "sha256": "bdd7c1e2492d69f28f43883e37117575d90fa5746a24f7418d4bb8a2daf12ada",
+        "sources": [
+          {
+            "path": "analysis/historical_review/seed_summary.csv",
+            "sha256": "cb4a6b713f75b6c978352dc211e581bf335165ccca0fb3f220120f2910410f90"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "cross",
+          "historical": false,
+          "level": "pooled",
+          "signal_mode": "normal",
+          "symbol": "IM"
+        },
+        "path": "figures/report8_IM_historical_review_cross_execution_plan8_20261212_02.png",
+        "sha256": "0bcfc3f1cde4bf0119f6d65243dbe1d39284fa573482c6323b77c996af059747",
+        "sources": [
+          {
+            "path": "analysis/historical_review/seed_summary.csv",
+            "sha256": "cb4a6b713f75b6c978352dc211e581bf335165ccca0fb3f220120f2910410f90"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "historical": false,
+          "level": "pooled",
+          "signal_mode": "normal",
+          "symbol": "ETF"
+        },
+        "path": "figures/report8_ETF_historical_review_queue_execution_plan8_20261212_02.png",
+        "sha256": "0a9e815634690abe335c95cbd07c53c08e701dbea3407065e4733fc9415773b2",
+        "sources": [
+          {
+            "path": "analysis/historical_review/seed_summary.csv",
+            "sha256": "cb4a6b713f75b6c978352dc211e581bf335165ccca0fb3f220120f2910410f90"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "cross",
+          "historical": false,
+          "level": "pooled",
+          "signal_mode": "normal",
+          "symbol": "ETF"
+        },
+        "path": "figures/report8_ETF_historical_review_cross_execution_plan8_20261212_02.png",
+        "sha256": "63cd522769f681daa62eb316a86ade709f57a14ae0357c4ececaf7e1f7b41e79",
+        "sources": [
+          {
+            "path": "analysis/historical_review/seed_summary.csv",
+            "sha256": "cb4a6b713f75b6c978352dc211e581bf335165ccca0fb3f220120f2910410f90"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "methods": [
+            "E3",
+            "E4"
+          ],
+          "source": "ridge"
+        },
+        "path": "figures/report8_im_actions_execution_plan8_20261212_02.png",
+        "sha256": "0a2c48c8d4c9f05db4d90a889529ecaae21ade43cfdbea9272c6e5183a9bc30a",
+        "sources": [
+          {
+            "path": "analysis/execution_validation/im_decisions.csv",
+            "sha256": "24ef34547e713cb835efa2a56cf645c7c89e1bbd020bed287bcd5e0e7c7efb59"
+          },
+          {
+            "path": "registry.json",
+            "sha256": "7b9edbe7cdd327e677509ab78eca0ebdcbdadd6e4123cd1197fdd49d1dc44c69"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "filled": 0,
+          "parent_id": "ETF_2025-10-09_34500_BUY",
+          "source": "ridge",
+          "ts": 1760002501813000000
+        },
+        "path": "figures/report8_etf_plans_execution_plan8_20261212_02.png",
+        "sha256": "785302974e009abe1f494ba5a51f7d9a57122e9799756368a1eaa6892fcf6ee8",
+        "sources": [
+          {
+            "path": "daily/execution_validation/ETF/2025-10-09/batch_0001/traces.jsonl.gz",
+            "sha256": "79c796d697423053f300bdba4d88079eac3e3f948faf1c5f3554e75a88e3843c"
+          },
+          {
+            "path": "registry.json",
+            "sha256": "7b9edbe7cdd327e677509ab78eca0ebdcbdadd6e4123cd1197fdd49d1dc44c69"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "source_kind": [
+            "ridge",
+            "mlp"
+          ]
+        },
+        "path": "figures/report8_contribution_execution_validation_execution_plan8_20261212_02.png",
+        "sha256": "aa749ba3732471cf3af646a6331418cb59eef00cd205624ef771f21213a983ec",
+        "sources": [
+          {
+            "path": "analysis/execution_validation/attribution.csv",
+            "sha256": "05d729f765f62774403bfc2a1397b8ea80e4059db4b294153dfe0f1af43bdbea"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "source_kind": [
+            "ridge",
+            "mlp"
+          ]
+        },
+        "path": "figures/report8_contribution_historical_review_execution_plan8_20261212_02.png",
+        "sha256": "e08c03da5dad2cdb902496204ef61f174ffc43fb182114048d49bde85b0faf71",
+        "sources": [
+          {
+            "path": "analysis/historical_review/attribution.csv",
+            "sha256": "d32a4ffd9fb0b3708ce69cea060d3c085aeb07939963629f828bf5f8cafb23c0"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "aggregate": "policy_seed_mean",
+          "method": "E8"
+        },
+        "path": "figures/report8_ppo_training_execution_plan8_20261212_02.png",
+        "sha256": "bb9257f44a5bdebcaa09535576f458f7a460a96e9713899aae129b9bf26d41cd",
+        "sources": [
+          {
+            "path": "registry.json",
+            "sha256": "7b9edbe7cdd327e677509ab78eca0ebdcbdadd6e4123cd1197fdd49d1dc44c69"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_blind_s0_3a0ca94a9c324971/training.json",
+            "sha256": "74724203753a9eab2eb58e585ec8e892b82351839bd4846c411d151e9def7fdd"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_blind_s1_5a3f6d275c3c73b3/training.json",
+            "sha256": "63ae9aecb7209767107ce67e38290eaa81ff3675c915ff94b6e0317f59d412d1"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_blind_s2_274ebe1cdce6775a/training.json",
+            "sha256": "021753b0fa4b41ae786ea408cd352b04808952582319b74e4b607011c1589ab3"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s0_s0_5a2ea76cdd676d8b/training.json",
+            "sha256": "1ab79a417f0e0b20079d9724ddfb94c97e20e978a0be7c80aaca13f477e8db34"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s0_s1_2850331b098e35e6/training.json",
+            "sha256": "327fb826d259aa7ea7922f122857ffa186d719ea15eeb362daf95997f7eb6412"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s0_s2_aaba562b15fdb0df/training.json",
+            "sha256": "540a30b2b6286d036b946ad8d8f446ee9e75f1b2c26230b7f93a374d83f6c224"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s1_s0_99e7bcee1e98c718/training.json",
+            "sha256": "c3a036511551b906ca59c49aaf626658e4539ea6f9780ef88d9aed688d402130"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s1_s1_ad603ac31b1c9f6c/training.json",
+            "sha256": "c1c09089fc7e080f9cc2861b5e2a2cb97be5b0e64eafa74fac2010d8077b1a35"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s1_s2_3af7d8a5792b0527/training.json",
+            "sha256": "813a8e548361c279198c251b9cdfe298307c89c96594771a3291ffc53515fdf0"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s2_s0_8eada99dd28d9751/training.json",
+            "sha256": "c64370ec244300eb0191b7721e0c06a6c92c30c0e6a988780fea9c7269947066"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s2_s1_fa78ad470263646f/training.json",
+            "sha256": "7cf03c9668c34a4d7d4dc01173d0059e5d3e3766fcb685b00eb3634141fac3d4"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_mlp_s2_s2_e27753b6730d1135/training.json",
+            "sha256": "b406280de8af062d66afa0cbdd37e009ac120ff30a07831ccca01e60a6c6ec95"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_oracle_s0_83adb826c2e76f48/training.json",
+            "sha256": "7d82c6266bc35fa250c9968b7022e644883ed20d9c2c67899200cb53f5f02280"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_oracle_s1_81654035755c1455/training.json",
+            "sha256": "c02566ba60421f467adcb755aa84dec3dac0fa87bfaabf9e819d7de71945479b"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_oracle_s2_9647ef8d3d46077c/training.json",
+            "sha256": "14ba36be2e64ec1780100c62dfaaae6acac3649ad8cd48f76bd0e2ac481f650f"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_ridge_s0_de7e72f2f1613a0f/training.json",
+            "sha256": "71c191f1fbbdb3a23413215d979ea364a7da646076e904198067cc7554030bc5"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_ridge_s1_49a90ad105fb3e4c/training.json",
+            "sha256": "2a699632291867c575150d1d5045b47519ec1397f69201de7ef83001c200e3ad"
+          },
+          {
+            "path": "fit/signal_rl/ETF/ETF_B_E8_main_ridge_s2_8562cebc6f9833f2/training.json",
+            "sha256": "360d372e40d4d7db30f1b16dc268e8c7f1bf0a7540ad5272c8fa83bfa7996078"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_blind_s0_abddc7d9cd6f6db4/training.json",
+            "sha256": "c646434c6d66462ef288793b004e3d0b1b2a597ef14a8aa74b1f1d752b1f891d"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_blind_s1_3b2a7345f676bb05/training.json",
+            "sha256": "097f9a3ad7b2aa0d6c7f40fe6abb31a9ba8bfce1fe3fcb4c05b74237e614db2a"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_blind_s2_cd4d469b63ead1f0/training.json",
+            "sha256": "8a6b1888f7303e62b04405507bd163b5a3a67fe6172f65210095c382550f2470"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_mlp_s0_s0_44f642f40d1eb3a0/training.json",
+            "sha256": "082eb2fdc7bdc987f6fb4db3cadf61537e23440373d2da3978a8d846abf9e8e7"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_mlp_s0_s1_87539a4950b2a677/training.json",
+            "sha256": "39fb11c14a1b1a4ed62046a33818627c8660dc5bb24291a88aa6afd2d0cc3c85"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_mlp_s0_s2_e85075d7eb0222cf/training.json",
+            "sha256": "13db8f80b7af230af6f67b372fe060459302fde043c3fdae42813f51b7c72f2c"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_mlp_s1_s0_e44d509337ad534e/training.json",
+            "sha256": "adb901aa3d415beb26de6345585dc87a78dc8ef30f9579d60430b73147d34ad6"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_mlp_s1_s1_2bc28dfef3dbc604/training.json",
+            "sha256": "4f8e7c55c7f31474ef628011123554a7f4fbc5814fe0ccddf0d94e306888d559"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_mlp_s1_s2_12de09f1ac9fe685/training.json",
+            "sha256": "6adc29f89f78d6fd8452eb58ce551732707dffc1c4f1a64983898f5bdd00d6b2"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_mlp_s2_s0_33b03b9d02a2c1ce/training.json",
+            "sha256": "18a18e6c8da183c6b53272de540e676b46d17c42ace12a72eddbe3f2026bfa31"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_mlp_s2_s1_6a2a6c2c5f5a84d3/training.json",
+            "sha256": "d825c2aca7c63c99da127d0989aca5a6d410b2101795b0cbb9080aa228ff7854"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_mlp_s2_s2_8bb0451935687689/training.json",
+            "sha256": "c86a5d504669c8d0c38c896bd54283770202a2a2e455811b36d1d83504e4d142"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_oracle_s0_89d3fbda2cc323d0/training.json",
+            "sha256": "fb1fd9cbb21301eff1424f0c04c307b78f88af5224967916737e4b6f45cadb55"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_oracle_s1_327a3e7ff40113e1/training.json",
+            "sha256": "40ff6eb222a9ecd5fb25a6649f179ae864bf0029b8c35e440093415d512b6613"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_oracle_s2_813b3699b5bc56f9/training.json",
+            "sha256": "1e24e324525096bfe8a4a3d804d720732be029f7e056f7acb8e4a77f2289a53d"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_ridge_s0_df4df57d4a8fc3e6/training.json",
+            "sha256": "0c65fb6c230619f122349793488d19bbc9944bba0fc6a0e8b05bd092c62e676c"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_ridge_s1_b61934ee9c2bb47c/training.json",
+            "sha256": "9907d00e5763b7ea26fb19a13bce1d0c2c1322e2d8f41edc1b2a5de31604434d"
+          },
+          {
+            "path": "fit/signal_rl/IM/IM_B_E8_main_ridge_s2_a6ea4d033f66f247/training.json",
+            "sha256": "f735539ecea6e9283846e8ec46e70a1bcd4baf398839d610a02495ebb33ad14f"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "method": "E8",
+          "signal_mode": "normal",
+          "source_kind": "mlp"
+        },
+        "path": "figures/report8_ppo_seeds_execution_validation_execution_plan8_20261212_02.png",
+        "sha256": "25d0ff84e6b0d8bba268bf77ad9930a7d1428fcb28a955c8d29fd2ec378163f1",
+        "sources": [
+          {
+            "path": "analysis/execution_validation/summary.csv",
+            "sha256": "70f912dae505d76600bb82c1dad5d16edbe152e4cf0dc122d2065f64b7ac62e3"
+          }
+        ]
+      },
+      {
+        "code_sha256": "404870ac5660072d293e49e74e2066d5a75e52600b211097a219c7358d1fa5db",
+        "filters": {
+          "fill": "queue",
+          "method": "E8",
+          "signal_mode": "normal",
+          "source_kind": "mlp"
+        },
+        "path": "figures/report8_ppo_seeds_historical_review_execution_plan8_20261212_02.png",
+        "sha256": "31f89a34eed47af36ccfdb1cccd2a1799cffdd1bf52027400a7c460383d6380d",
+        "sources": [
+          {
+            "path": "analysis/historical_review/summary.csv",
+            "sha256": "0ca12493e81153071871622d45495abe0064b8b6bd6e056bdad9137c7214a32f"
+          }
+        ]
+      }
+    ],
+    "peak_rss_kib": 3001024,
+    "report": "report8.md",
+    "seconds": 5.063405888155103,
+    "sha256": "c637d433b2e21e937b23e52284a197ddec03e7512a9c61a4f20e0f0e6ac1e82c"
+  },
+  "revision": "report_revisions/v001",
+  "run_id": "execution_plan8_20261212_02",
+  "totals": {
+    "combinations": 780,
+    "overlap": 872328,
+    "rows": 10004312,
+    "strategy_days": 108810
+  }
+}

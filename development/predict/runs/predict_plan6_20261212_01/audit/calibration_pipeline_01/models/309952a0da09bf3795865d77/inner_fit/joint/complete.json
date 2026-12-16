@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "task": {
+      "symbol": "ETF",
+      "family": "catboost",
+      "pack": "P2",
+      "mode": "T2",
+      "window": "W0",
+      "config": "A",
+      "lag_ms": null,
+      "fold": 1,
+      "seed": 0,
+      "sequence": false
+    },
+    "stage": "inner_fit",
+    "horizon_index": null,
+    "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+    "code_hash": "438b45735e91a9a27503eff534aca71a10bb56ec3023f272fb7d13f7c223e95e",
+    "environment_hash": "4e342db56269a798d4c7a055b2ced38778245779568cb01b0ff9aa56cb9752c5",
+    "data_hash": "fc5fc315345aab7cb4be4a7af27ad1c553b8826088d65d56855c268136ef4892",
+    "training_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "validation_dates": [
+      "2022-07-22",
+      "2022-07-25"
+    ],
+    "selected": null,
+    "device": "cpu",
+    "smoke": true
+  },
+  "attempt": "attempt_0001",
+  "files": {
+    "model_contract.json": {
+      "bytes": 311,
+      "sha256": "b2d39bf3a3a1919ddfd5271f08986ddc02cb0b386139d72ebfed0ecd22a9103d"
+    },
+    "models.joblib": {
+      "bytes": 397341,
+      "sha256": "aaf27cc22f75cc23172e6724bce5fe17af47fc584ca16db13e5b988505b19a31"
+    },
+    "parameters_history.json": {
+      "bytes": 3574,
+      "sha256": "1db18d3ae430ea28cfb1774b5d0ad0dafff8dfbfffe995820c5cef8499a52a84"
+    },
+    "preprocessing.json": {
+      "bytes": 4621,
+      "sha256": "305fdfdbb527a2df82c6936863ce1fceb3d0451d90174217c4e712942f8484ab"
+    },
+    "reload_probe.npz": {
+      "bytes": 89723,
+      "sha256": "0e6f2a99fb4fd4b5897fe866b10d31cf05849e08bb7935bf610eb288017004f1"
+    },
+    "selection.json": {
+      "bytes": 65,
+      "sha256": "5336978e234d17003dc6e6b5e229bc6b0db125815bd64b430d4fe033093d4fcb"
+    }
+  },
+  "selection": {
+    "regression": {
+      "rounds": 20,
+      "actual_fits": 1
+    }
+  },
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 620
+  },
+  "fit_rows": 3266,
+  "seconds": 0.5690406756475568,
+  "reload_exact": true
+}

@@ -1,0 +1,13 @@
+{
+  "family": "xgboost",
+  "mode": "T3",
+  "present_classes": null,
+  "output_units": "ticks",
+  "prediction_dtype": "float64",
+  "horizon_index": 5,
+  "schema_hash": "6fdf5a06461952b2c80caed46564fd64a51705847a2623aea8ead6b8fd6b58e6",
+  "complexity": {
+    "parameter_count": 0,
+    "tree_nodes": 584
+  }
+}

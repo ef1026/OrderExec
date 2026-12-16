@@ -1,0 +1,11 @@
+{
+  "attempt": "attempt_001",
+  "host": "compute-host",
+  "input_sha256": "208167e5170384dc5e20d33c3065c7e3f8f68661b6ff7ef6a99ce776c49b9ceb",
+  "pid": 4100360,
+  "process_started": "Mon Dec 14 11:59:44 2026",
+  "relative": "analysis/historical_test/ETF",
+  "run_id": "execution_plan10_20261214_01",
+  "started_at": "2026-12-14T04:43:37.078299+00:00",
+  "task_id": "e1ea60bd6ff90e9e6a6b2786"
+}

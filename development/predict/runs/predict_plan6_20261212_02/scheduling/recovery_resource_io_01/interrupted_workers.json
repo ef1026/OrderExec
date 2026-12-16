@@ -1,0 +1,110 @@
+{
+  "reason": "unhandled optional IO telemetry PermissionError",
+  "termination_origin": "old scheduler finally block",
+  "workers": [
+    {
+      "task_id": "d438c8f00ca1f292d98a5236",
+      "pid": 139854,
+      "start_ticks": 446707305,
+      "completed_before_recovery": false
+    },
+    {
+      "task_id": "50a989b417ff39de0e8ae8f9",
+      "pid": 342725,
+      "start_ticks": 446836599,
+      "completed_before_recovery": false
+    },
+    {
+      "task_id": "e8c1103d90ff5986517c0a69",
+      "pid": 376231,
+      "start_ticks": 446871860,
+      "completed_before_recovery": false
+    },
+    {
+      "task_id": "7b5b3ecd17ff60f0a350fb7e",
+      "pid": 392038,
+      "start_ticks": 446888355,
+      "completed_before_recovery": true
+    },
+    {
+      "task_id": "69c62ab0da45424b4800b240",
+      "pid": 502545,
+      "start_ticks": 446936066,
+      "completed_before_recovery": false
+    },
+    {
+      "task_id": "385a551c25f6c19fd2065392",
+      "pid": 658601,
+      "start_ticks": 447029060,
+      "completed_before_recovery": false
+    },
+    {
+      "task_id": "6c599ac9e6b77de143a8a5d7",
+      "pid": 675531,
+      "start_ticks": 447048282,
+      "completed_before_recovery": false
+    }
+  ],
+  "retired_writers": [
+    {
+      "original_path": "development/predict/runs/predict_plan6_20261212_02/models/69c62ab0da45424b4800b240/outer_refit/h3/writer.json",
+      "retained_path": "development/predict/runs/predict_plan6_20261212_02/models/69c62ab0da45424b4800b240/outer_refit/h3/abandoned_writer_1797045531524473634.json",
+      "sha256": "2d3154b62d1f79e0845378511498cc41db2225ea6b97f38120059a0a045549d0",
+      "owner": {
+        "pid": 502545,
+        "hostname": "compute-host",
+        "started_ns": 1797044991051402032
+      }
+    },
+    {
+      "original_path": "development/predict/runs/predict_plan6_20261212_02/models/e8c1103d90ff5986517c0a69/outer_refit/h0/writer.json",
+      "retained_path": "development/predict/runs/predict_plan6_20261212_02/models/e8c1103d90ff5986517c0a69/outer_refit/h0/abandoned_writer_1797045531524812254.json",
+      "sha256": "1b14b9113477a73ec3c47c936ea6f2406dabd9ae5e197e63e364ec36f1ab100f",
+      "owner": {
+        "pid": 376231,
+        "hostname": "compute-host",
+        "started_ns": 1797045068930269451
+      }
+    },
+    {
+      "original_path": "development/predict/runs/predict_plan6_20261212_02/models/d438c8f00ca1f292d98a5236/inner_fit/h5/writer.json",
+      "retained_path": "development/predict/runs/predict_plan6_20261212_02/models/d438c8f00ca1f292d98a5236/inner_fit/h5/abandoned_writer_1797045531525426535.json",
+      "sha256": "ff10b9e75464d714ba53385205231f349033fbf4926c3491a311ba187f3e1876",
+      "owner": {
+        "pid": 139854,
+        "hostname": "compute-host",
+        "started_ns": 1797043926635590697
+      }
+    },
+    {
+      "original_path": "development/predict/runs/predict_plan6_20261212_02/models/385a551c25f6c19fd2065392/inner_fit/h0/writer.json",
+      "retained_path": "development/predict/runs/predict_plan6_20261212_02/models/385a551c25f6c19fd2065392/inner_fit/h0/abandoned_writer_1797045531527010796.json",
+      "sha256": "49512c8d4c8514f39057df31751d1a80fbc72f6ef647f0252f1f8beeddc48fcb",
+      "owner": {
+        "pid": 658601,
+        "hostname": "compute-host",
+        "started_ns": 1797044728412527232
+      }
+    },
+    {
+      "original_path": "development/predict/runs/predict_plan6_20261212_02/models/50a989b417ff39de0e8ae8f9/outer_refit/h1/writer.json",
+      "retained_path": "development/predict/runs/predict_plan6_20261212_02/models/50a989b417ff39de0e8ae8f9/outer_refit/h1/abandoned_writer_1797045531527238256.json",
+      "sha256": "fa0180966b6e91341e81068ac59b139e2c293205265616a884a9895ddb319b19",
+      "owner": {
+        "pid": 342725,
+        "hostname": "compute-host",
+        "started_ns": 1797044853992788771
+      }
+    },
+    {
+      "original_path": "development/predict/runs/predict_plan6_20261212_02/models/6c599ac9e6b77de143a8a5d7/inner_fit/h2/writer.json",
+      "retained_path": "development/predict/runs/predict_plan6_20261212_02/models/6c599ac9e6b77de143a8a5d7/inner_fit/h2/abandoned_writer_1797045531531034078.json",
+      "sha256": "93c1da37b1ed348cee2aa41b7836d8de3b32fd5a7f2c466806ae6f652856ef54",
+      "owner": {
+        "pid": 675531,
+        "hostname": "compute-host",
+        "started_ns": 1797045073792137132
+      }
+    }
+  ]
+}

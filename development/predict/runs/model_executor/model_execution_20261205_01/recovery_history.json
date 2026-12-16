@@ -1,0 +1,10 @@
+[
+  {
+    "date": "2026-12-05",
+    "stage": "execution_validation",
+    "event": "local SSH channel returned exit 255 after server-side work",
+    "resolution": "Confirmed all 756 remote worker exits were zero and full validation audit was committed before freezing",
+    "worker_retries": 0,
+    "model_or_parameter_changes": false
+  }
+]

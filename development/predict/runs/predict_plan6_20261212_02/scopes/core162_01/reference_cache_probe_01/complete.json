@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "source_manifest_sha256": "1957f8be3f0bf82e97e364ec837597ecb3a287ea9930edda0ac1a218501e7213",
+  "probe_source_sha256": "b82c1b5ef8228bf5084ac8cf62fa30d9c5e8000d2cd12cdedf6a2e36dfe91ac6",
+  "scientific_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "new_training": 0,
+  "historical_review_dates_read": false,
+  "model_groups": 14,
+  "prediction_checks": [
+    {
+      "task_id": "ce87107eb257fb9f6fd7ff73",
+      "family": "lightgbm",
+      "symbol": "IM",
+      "mode": "T1",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "8258dcebe4c9ba3548f2f27a",
+      "family": "mlp",
+      "symbol": "IM",
+      "mode": "T1",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "351e7cac71d2330c14364deb",
+      "family": "catboost",
+      "symbol": "IM",
+      "mode": "T2",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "174f9ba6de1ca97f61f8dd1b",
+      "family": "xgboost",
+      "symbol": "IM",
+      "mode": "T3",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "32335b9ac91cedb37e52e407",
+      "family": "extra_trees",
+      "symbol": "IM",
+      "mode": "T4",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "74f8f3d0129537baf7027169",
+      "family": "random_forest",
+      "symbol": "IM",
+      "mode": "T0-J",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "e1b8f3a625f72f1569b99b32",
+      "family": "residual_mlp",
+      "symbol": "IM",
+      "mode": "T0-J",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "8e2dfdc097038bd03c5d1428",
+      "family": "tcn",
+      "symbol": "IM",
+      "mode": "T3",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "8e0a053076d5ad45fb5303eb",
+      "family": "gru",
+      "symbol": "IM",
+      "mode": "T4",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "816eb1b665752cf9bab74a84",
+      "family": "lstm",
+      "symbol": "IM",
+      "mode": "T0-I",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "d41c0680a0c70c5dfd47019c",
+      "family": "transformer",
+      "symbol": "IM",
+      "mode": "T2",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "348d97ee53821a2381280442",
+      "family": "ridge",
+      "symbol": "IM",
+      "mode": "T1",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "309952a0da09bf3795865d77",
+      "family": "catboost",
+      "symbol": "ETF",
+      "mode": "T2",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    },
+    {
+      "task_id": "bc1199ccc48af2a7a16edb9b",
+      "family": "mlp",
+      "symbol": "ETF",
+      "mode": "T3",
+      "days": [
+        "2022-07-22",
+        "2022-07-25"
+      ],
+      "calls": 4,
+      "hashes_exact": true
+    }
+  ],
+  "group_cache_counts": {
+    "constructor_calls": 14,
+    "cache_hits": 42,
+    "evictions": 7
+  },
+  "common_sample_pipeline": [
+    {
+      "kind": "fresh",
+      "loads": 8,
+      "hits": 0,
+      "elapsed_seconds": 1.333168582059443,
+      "comparisons": 16
+    },
+    {
+      "kind": "cached",
+      "loads": 4,
+      "hits": 4,
+      "elapsed_seconds": 1.2900176979601383,
+      "comparisons": 16
+    }
+  ],
+  "common_sample_comparisons_and_summaries_exact": true,
+  "original_models_reverified": true,
+  "peak_rss_bytes": 1827299328,
+  "formal_coverage_credit": 0
+}

@@ -1,0 +1,13 @@
+{
+  "jobs": 8,
+  "combinations": 160,
+  "files": {
+    "seed_comparisons.csv": "02b8d90f672e67909c57e7f28ac5c8e72d9c4051ae287b4a8cc44070a2d9e546",
+    "daily.csv": "ab844d147282f74426a05fbdb9d597a27cb89ccea1346a5ca97267ae791e9a37",
+    "seed_summary.csv": "9706dfc24511b236c473951fb3786a062b3a6f50f5e6a204dd6d4c41c66619d4",
+    "comparisons.csv": "5b0890e7663387e50ca6d3a6e2bcc13d7881d2c33f22fb0999f21f3fceda2ab1",
+    "ab_comparisons.csv": "daffbf09084307004ccff51758137f3c583ba77927eb590e6504d6e2f702fea9",
+    "summary.csv": "6f1e833a92a09bacd481d53bb6b0c44a4de35d8d838b70a2d7b1f92816ba334b",
+    "slices.csv": "31f55c0e427a26b60a34770e8de4f5cbc60f08463a110ea1bd3a00abd4bf7673"
+  }
+}

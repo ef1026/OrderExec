@@ -1,0 +1,6 @@
+{
+  "regression": {
+    "rounds": 20,
+    "actual_fits": 1
+  }
+}

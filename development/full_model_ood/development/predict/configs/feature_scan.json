@@ -1,0 +1,22 @@
+{
+  "feature_blocks_seconds": [0, 5, 15, 30, 60],
+  "base_features": ["spread_ticks", "log1p_bid1_lots", "log1p_ask1_lots"],
+  "level_decay_values": [0.0, 0.2, 0.4, 0.6, 0.8],
+  "symbols": {
+    "IM": {"tick_size": 0.2, "horizons_seconds": [1, 2, 4, 8, 16, 32]},
+    "ETF": {"tick_size": 0.001, "horizons_seconds": [3, 6, 12, 24, 48, 96]}
+  },
+  "representations": {
+    "E1": {"features": ["weighted_imbalance_level_1_to_5"], "symbols": ["ETF"], "input_dim": 20},
+    "E2": {"features": ["imbalance_1", "imbalance_2", "imbalance_3", "imbalance_4", "imbalance_5"], "symbols": ["ETF"], "input_dim": 40},
+    "E3": {"features": ["ofi_1"], "symbols": ["IM", "ETF"], "input_dim": 20},
+    "E4": {"features": ["ofi_1", "ofi_2", "ofi_3", "ofi_4", "ofi_5"], "symbols": ["ETF"], "input_dim": 40},
+    "E5": {"features": ["imbalance_1", "ofi_1"], "symbols": ["IM", "ETF"], "input_dim": 25},
+    "E6": {"features": ["imbalance_1", "imbalance_2", "imbalance_3", "imbalance_4", "imbalance_5", "ofi_1", "ofi_2", "ofi_3", "ofi_4", "ofi_5"], "symbols": ["ETF"], "input_dim": 65}
+  },
+  "models": {
+    "ridge": {"output_dim": 6},
+    "mlp": {"hidden_layer_sizes": [64, 32], "hidden_activation": "relu", "output_dim": 6, "output_activation": "linear"}
+  },
+  "oracle_executor": {"symbols": ["IM", "ETF"], "output_dim": 6}
+}

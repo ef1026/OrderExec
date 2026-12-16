@@ -1,0 +1,16 @@
+{
+  "identity": "83ec25f871b12f0b40788bb6a27e1845e38600360a95fb3e9aadd0e01705a6da",
+  "files": {
+    "seed_comparisons.csv": "4315f31ebe97937cf4bfd702ac9bd16377886b9cb77b3e5f31cf80d6a632cc41",
+    "paired_manifest.json": "d81c34cb6d61021d1700b329674c2fb73bb0ce820e4712eb1da132c23d4c3817",
+    "daily.csv": "171ad60d553784b44ffb82c9cdbcb06b8f239e1312bab3c45d8af60212623b2b",
+    "seed_summary.csv": "a0f4c437388cc0337179468912ab2622f17fc1510f683174406842b830183187",
+    "comparisons.csv": "c886226224e72a423599f2fab683892815c71d50dba52b7d09efee457ef9f8d1",
+    "feature_coverage.csv": "25beda1419966b6fad65574e5710ce37965c8d2dad5c22ff3603d8a684d8e8e6",
+    "signal_coverage.csv": "8bb33adc7ad552005f5f197c176381fe3ce8d3795ba4a019b7d924e446b6ce1e",
+    "paired_parent_index.parquet": "654b6ae79b71cd0cca184d323e1e76d8d15b965ccbadfe9e3234c495d8fdfc6d",
+    "summary.csv": "69bc30d8e93f5286f0717d34e37155fbf44fcb0725c4c03e35dd4aa1440b31aa"
+  },
+  "parents": 20148,
+  "registered_strategies": 123
+}

@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "task_id": "ce87107eb257fb9f6fd7ff73",
+      "family": "lightgbm",
+      "symbol": "IM",
+      "mode": "T1",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 826273792,
+      "peak_gpu_allocated_bytes": 0
+    },
+    {
+      "task_id": "8258dcebe4c9ba3548f2f27a",
+      "family": "mlp",
+      "symbol": "IM",
+      "mode": "T1",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1199083520,
+      "peak_gpu_allocated_bytes": 35661824
+    },
+    {
+      "task_id": "351e7cac71d2330c14364deb",
+      "family": "catboost",
+      "symbol": "IM",
+      "mode": "T2",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1252573184,
+      "peak_gpu_allocated_bytes": 34603008
+    },
+    {
+      "task_id": "174f9ba6de1ca97f61f8dd1b",
+      "family": "xgboost",
+      "symbol": "IM",
+      "mode": "T3",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1267879936,
+      "peak_gpu_allocated_bytes": 34603008
+    },
+    {
+      "task_id": "32335b9ac91cedb37e52e407",
+      "family": "extra_trees",
+      "symbol": "IM",
+      "mode": "T4",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1278353408,
+      "peak_gpu_allocated_bytes": 34603008
+    },
+    {
+      "task_id": "74f8f3d0129537baf7027169",
+      "family": "random_forest",
+      "symbol": "IM",
+      "mode": "T0-J",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1280032768,
+      "peak_gpu_allocated_bytes": 34603008
+    },
+    {
+      "task_id": "e1b8f3a625f72f1569b99b32",
+      "family": "residual_mlp",
+      "symbol": "IM",
+      "mode": "T0-J",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1329889280,
+      "peak_gpu_allocated_bytes": 36418048
+    },
+    {
+      "task_id": "8e2dfdc097038bd03c5d1428",
+      "family": "tcn",
+      "symbol": "IM",
+      "mode": "T3",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1724059648,
+      "peak_gpu_allocated_bytes": 88146944
+    },
+    {
+      "task_id": "8e0a053076d5ad45fb5303eb",
+      "family": "gru",
+      "symbol": "IM",
+      "mode": "T4",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1766178816,
+      "peak_gpu_allocated_bytes": 189916160
+    },
+    {
+      "task_id": "816eb1b665752cf9bab74a84",
+      "family": "lstm",
+      "symbol": "IM",
+      "mode": "T0-I",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1770254336,
+      "peak_gpu_allocated_bytes": 230072832
+    },
+    {
+      "task_id": "d41c0680a0c70c5dfd47019c",
+      "family": "transformer",
+      "symbol": "IM",
+      "mode": "T2",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1824681984,
+      "peak_gpu_allocated_bytes": 296060416
+    },
+    {
+      "task_id": "348d97ee53821a2381280442",
+      "family": "ridge",
+      "symbol": "IM",
+      "mode": "T1",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1824681984,
+      "peak_gpu_allocated_bytes": 34603008
+    },
+    {
+      "task_id": "309952a0da09bf3795865d77",
+      "family": "catboost",
+      "symbol": "ETF",
+      "mode": "T2",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1824681984,
+      "peak_gpu_allocated_bytes": 34603008
+    },
+    {
+      "task_id": "bc1199ccc48af2a7a16edb9b",
+      "family": "mlp",
+      "symbol": "ETF",
+      "mode": "T3",
+      "prediction_hashes_exact": true,
+      "daily_statistics_exact": true,
+      "peak_process_rss_bytes": 1824681984,
+      "peak_gpu_allocated_bytes": 35890176
+    }
+  ],
+  "prediction_npz_count": 0,
+  "stored_prediction_statistics_bytes": 292213,
+  "formal_coverage_credit": false
+}

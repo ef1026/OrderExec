@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "task_id": "8258dcebe4c9ba3548f2f27a",
+      "family": "mlp",
+      "mode": "T1",
+      "new_summary_field": "day_equal_mean",
+      "all_output_arrays_exact": true,
+      "metric_manifest_sha256": "a31532dfc9085725fac4733d33e9e1c4d7dc117fa870a0fc47ed0639b4062fde"
+    },
+    {
+      "task_id": "32335b9ac91cedb37e52e407",
+      "family": "extra_trees",
+      "mode": "T4",
+      "new_summary_field": "quantile",
+      "all_output_arrays_exact": true,
+      "metric_manifest_sha256": "b5978e9252ff97dbed1dc41e9c1cf862dda713bdc880c0c65bd455587b7ccde8"
+    },
+    {
+      "task_id": "8e2dfdc097038bd03c5d1428",
+      "family": "tcn",
+      "mode": "T3",
+      "new_summary_field": "probability",
+      "all_output_arrays_exact": true,
+      "metric_manifest_sha256": "f9712c813c70c78e191227f456bef94de8921893ba3df27b3c12a59b0481211b"
+    }
+  ]
+}

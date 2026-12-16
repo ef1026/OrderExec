@@ -1,0 +1,10 @@
+{
+  "model": "development/predict/runs/ridge/E3_lambda_0.0/IM/decoupled_20261205_03",
+  "split": "model_validation",
+  "day": "2025-01-03",
+  "rows": 22860,
+  "sha256": "0ba53f502a9cb95e0b4403ea439d215fe8e66339c32b0aff533d73a9a6ee0637",
+  "exact_original_parquet_bytes": true,
+  "chunk_rows": 65536,
+  "bytes": 3879057
+}

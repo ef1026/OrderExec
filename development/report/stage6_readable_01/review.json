@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "horizon_rows_recomputed": 12,
+  "both_candidates_better_S_all_three_folds": true,
+  "IM_32s_worse_MSE_than_ridge_all_three_folds": true,
+  "ETF_worse_MAE_than_zero_horizons": 5,
+  "local_links_checked": 13,
+  "figures_visually_reviewed": true,
+  "report_sha256": "8cc1eef0ab74443b52a22c86b0a07459c6ba0a41f93b483b2da656ba6a5d4f13"
+}

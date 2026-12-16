@@ -1,0 +1,4545 @@
+{
+  "identity": "83ec25f871b12f0b40788bb6a27e1845e38600360a95fb3e9aadd0e01705a6da",
+  "partitions": [
+    {
+      "symbol": "IM",
+      "day": "2025-07-01",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "43200cb55e6a2ddc0b1cc271adf1c553a17db57503c4e1c1a65cf44dbd63044a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-02",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "8d31a792ae721196005e6d02bef16aab350006ddd0bf1c0304aae168d066e058",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-03",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "8f9fbe2b0771ae413429049a8589aadf7aad6f760f90ccdb8a3255015e263f8e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "727f728c1fa748965e0e84c2a10bc7052f485c3ecdce6d35fd0b68820e4ef618",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-07",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "350321ce61d429e8d24cc1326a73a9221e845efd13c53365e4f07512be473401",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-08",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "50cf98922fb12737a06d697aae985c332056fa51d8c9df3f23633c5c9b9c67aa",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-09",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3d22334e52826cefedeac4afec8cb8f085d9e5081b2baae018a8d0ce4fb7a070",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "8c9b245eb521de90b9345a7ef6012e8f3757e482bf5bafd81c29453271415046",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "e1cf65361cb2ee85d99ef534d86bf9c9f60ad6e9f89546f841a08e84bb194cc8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-14",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "db92e4a55061ef300e0d1209ffa79ed5f3a6ce7c326e3b25cbbbe24ee10f5ff1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "58a4d1044c56b61f93fe360b3cc530fb7a0ef35781a5cef2f89b91140571e11e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-16",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "192311692b6948449858c380def526799fe8cc4693acecbb0c4955867b66effe",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "c4d6fcd3ff05c8ef11146dc1a6326a723f14d9e35349c7e18f92a9d23f2c38f9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "08da76e6c12264c02ffa3ce857e1f6d3b45b46320187c48795a912ca893a213f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-21",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7531699727737a76329643e2badaeab900e1c3e8ada547f60da28ba62bc33177",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "ceb0070c301d4878f0a779a992d99c7f1ca64d80529ad9f56f2ae1ca95f34504",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-23",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3ccd4858573c4c9ba2c409dba57311262fce1e089ef66bcdec9cd2b9e3c1886b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "845a089e8e5500fbb7306235731b5ad72b052a520be3a35b1622e8572a82ea12",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "fae4c0b95af6900a548b08c58cda7e9b57889821230b2f929085e708d9698c38",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-28",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "36f119287381fcfb8ddcab49b06a653bcd1f1889c48740b7b21d6ca62e140cba",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "bf422449615e22c07fab96b841b12952a749b60ba575775dd3ce046aa7fdc489",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-30",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "785a2d33a8737dc4039f768499b4e93e9e363c0a34365aee9128deb86451eddc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-31",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7b0cd2095901a0f2f0f37d2ce9a08cfbf1b41f8373a8519d43d91ac3326595d2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-01",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2dcbdad9baee6ee76d38814348bd493888e090e82be353250c0c1b206961877f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "f29222a8e87dd5a11ad77cf5f2406fb48c724216b5eddc94b8fe7359826144ee",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-05",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2604e6eb2a92fe3f2eaff5af7452612e5273d0c919ab30f9aae1e2048758d159",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-06",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "6cc705932470103087b3048272f0828018664e8805857b23fd122c4fa7fbb405",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-07",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "048cacd6398524646d079ed5c4cc920cee97cbedecacb02d880f5de13977e5d0",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-08",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "9a73fb2a71ade58ccadb93060786c5f5ad886ee34182ef7983de06cd38ae4aad",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "295855c8c89f215f575fc3c2b6c8bdc2c8dbd9bb0e0d46026a37a5e541877f40",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-12",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b2db7abc73921f6bda4bf540712debfaef8d7f96e6e44695d711e5239aff6350",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-13",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a66f9821627d0f5df94bd03547e35b1b64c93d3f2d45273eb0192c1ccd6c074c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-14",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "c6522a5ff535b3228ec2b32a0668cb78b01048868391313050429c7d43025406",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "49ffea26dc9d0da4768f1b7ecab5a6557e51454d0983bd6b4f3bd149b8a03cd4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3d47e0f933093e198eda4947270f0ee14e09ce5f9d677c29f3863ee8052bc902",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-19",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "8b0c28c68ecfd9001e9af2f81eab4b15e139da09c53a5bacfe6db833e3bd40cf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-20",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "774501ba03713ba2b4aa6dabd540b748dcb457c46436b84cb1e8185712d83af9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-21",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b29f008792716a8fca4bfe2297d80636097456e7658977496e7f2c1a309e598b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "8bf1d86450f94bcf85df792b6bfd9b0e7affee7f8e9d71b320488c121639db1f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "015e35687b3c0ded8fc3426d34f7702236b7f37eae7a98b531e6457fbe7c49a4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-26",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "be0d9f6939dbfa511b3ad5ecadec952a6d3842fbb6520e3ec7066d53d8c852d7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-27",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b09d96e9dbd2016675d16f55b95aff5175a32475ae00b75ac123add95bec9a83",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-28",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4b653785a8cacbc6ca79759c3910e93f392785f25a00cdd8f01fce4f2f1020b9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a92bdf1da665e16aa6dcddd889a15737ed45150a8bb8210bca94c1851290b895",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-01",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "1af5626bec6ee3b5b8786ef5d23e0ad9743be1200bca7652620c45d98a4655b4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-02",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b6d0a8644e53ce9e55576ff0b75f5d53e33eb033b9acb12678240d6ac5e403c3",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-03",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "1296d0c885a0fcaca357098221ec7e344e7efe83fbfc728667edc59bb48eee0f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "0a69fc02133387f694fd3ec568af684e4844aa246de36db3d08fb2140ebc9e2f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-05",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "630269dbe395942dc7a381ed634ee44593fbeb924a6369c4946970b2be601349",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-08",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "52a1341869f305d01efc8b022aad0a51e2a958f85910b2740018976531117486",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-09",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "e716897d002a1a7439d6c7670131c967dbb13955e5ae10579e665b6db44d17d5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a8547c2946e423eb248d9cd325a5d13ebbab1036734efb91b196956aeeb7365f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "c73f643f071b9e9f274ed3b9c5660a7eeb5405801f7d09c8ce38d886d8464345",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-12",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "11628b1663f2a4872a50604f10c6f1c3bc132fb9319d175d680b92ad198a7ff6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b45cb513ead0e9bf409c1f8b182cf8bf55ed35f42f0663c8c54feac3007d7157",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-16",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "98b66ed93576fe8ce7a1b6e92922a8d181aed9df92afd343c8601fac1008eac2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "831265ad1926aa48caadecf1b4ede1c00cce9af4b064663b10f8dd5aa9191676",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "e918dd61aedcd248b80a1fb38090bd8851ac51692fdad66ac5b647a94e67419f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-19",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "736c343cfdcca389cc37057e576e804417bcd3776365cce34d8ceb299e4a3d5d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "e0c017e429ee59fb3fed5d9d3542f01abf8e484f81c4dad87c9c3e9f6ae053f5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-23",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "680b127401851d817b094ea8c09f01a1bea91ca14eed80f8b0359a742cf6089e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b3481488590952f65530967f1c7eb4827a546e5048afec6ffc86af530556106a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "ac834651c9c1b5800281ff461b3e0f0f00a314b33169bc9e2198b3c387640a28",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-26",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "84d5338f77a98db41da4c4968829f48b6fbd9563cc260c8d72aafa9367a231b5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a5e567a8428f9bfbef31329d423fbf763d36d718b6829126cd210abf2f53594e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-30",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2e8162b8a6b59977df55dc1616f3d8a18d1a86ecbb5759fec711cd8fe035086e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-09",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2f47e8f4a67561ee7b8b69e02425b4e82da114cea878b5e63d7b6de03f0be1e9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "5705e3e1b88752ceb349687d3bec9de82842328f1f5b011a1714cf05c06b4da5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-13",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "6403497c21997212e745327815dbbaba8b18ff820e12973c5a80857d99018e9a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-14",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "03d8c08c15ab9d1e83a52e24d5ff1a7b418fe7a05a5bf31559ff2d73dca2aa3d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "f0c4ea0a4b722a17dd5bcd725e9b8c20fb0b8a775b521fa5fc68e007a905b2fd",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-16",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "de941212b86156876ffeda15bf91a2b6aa1d46298f82a51a965f41e3845add1a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "0981a8b36c74387f3ce740155c9369720fccbcbe74ceaad7c670ec37ec43f43e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-20",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b7088dfe11d715296795b1d2f1ae81455f48c7c031d3c01b05d985a10441dce8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-21",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "1e9c95283be1c0a74dc830f0e91a2749cc3b1b20339269aa0f7d0a65318065e7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "73e7652b59a9c50c53ac481b8c4175c88cd34a15313b05d42101720320be0bfb",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-23",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "5619fb1784eea67401091f42f9fcb3cb1e9a8a4ebff7200be03e7be5e9d6c6c1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "76a5d923ea96705be187aa10376836f0c2d9fe5c6274b6033100ba7b95f02178",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-27",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "d92f3b4cbb2a6af536bdf26ae700c475bc93f37b09ec3e7d88933dfe4fac6b1a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-28",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "32c137b19f37fdfae98546687831c4235498e0f58166a758e55552df02bd2da5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "638bce83fcd20a20b5c60372cd15afe08eca562266bb37a07dec1ca078b61403",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-30",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "178fa415af99f925f9a8c9056089ae9e23641cfc6160e1ea0e07c1fd7245685e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-31",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "f53c02c0e6a1211f535f5cf605e4a5e09a17ebf0662e510069725c8b40a45fcf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-03",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "f0c67716fa7fd7142edaaf1a7863da14ffafae60e40170b62af7d2e416d75eb3",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "729210a1182e03cc5a520008259ba9512655af0209be9b46349815836103f42c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-05",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "cf4cf7e440b4238dfb7652382c041199b8b5b9a77d6f249b3857a593b957d7f7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-06",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "1ebdde174d63050969148b1802ef2fb24598b4356ffe8b34e597a8c2c2d3d9c4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-07",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "98dd29496d6bb6674f903ead8ebbc5c42435bfd56ae67e426ddb1ae88f283d2f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "d293deec685ff7b37b264087980f8a4fd167ca9a1fe8e02cf9a664a8d8e734d9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "f0cbfa775bffaba89ed7517b3b7af3ec9054dc1fce6d09253105271f53159abc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-12",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "03446fe98977e61231b21fbfcb2b1116000fe153e4f9d66b9cd6f37f311b6ac4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-13",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "60455f2ef9262286504d1608da84eea725f3e28cc053a38a9b8cf31bdad1ec96",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-14",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "62237bb1149b4fe3b86e967f9ad17c37de764269ddcc394392a4c6cd3697dabb",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "35c89c05663dfa4d8809bd7b2331cc2ab98f4393517516d9d0274a4d4c38f3bc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b0e53ffb4ebd11b28460a09bac413ef1596d5947358f098f7768c1725c7e7343",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-19",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "c4a49b602473f412639f48abb726be9c801edc1fd84ab5c47e43efd932fc0635",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-20",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "f2d018018183efa41ac9bc512a85b2f028add2f299925dc221a665d250d86bab",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-21",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a2b8096cd2b3816b7bdc14141f516e338d4d6c23e43e90822e534bdd96b755fc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "095c5a0deebf0702fb62535eb3e58645a0e5c70426b01a552110b26e98b8f042",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "6fe9833e240f00162bfd16d4dfbf2cb0f8b925507685f2ff721505d052290e81",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-26",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "d54d5b32a532a735549fe4b9632f5bdd9e1fa3b15714a69387bd5c40c10d2976",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-27",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "e940795e2446c6248c4dfc94eb81d7847193d62eabfb98fe59c049388d93b4e8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-28",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "63a284bd33ec318a59549b93bad979db75f6fc7f7dcd95944c87ec81d54e9f98",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-01",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "ebe69de5b84865f25cf0f8b2cd80ba9196a538f74874c5bb07df38f195fcfc43",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-02",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "8ba20164e5ed598a768e556d2a927b74ef00481b1684543cdcc02b8bbbcbd41f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-03",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "e5cd9f0e392672cf1308d8e9d9cb23d95dcbb6d541c73104d0cc8d0d14dacb50",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3b11e9228921e0a636b9e27f63af2405ef84afc57ad4be7799662c15bb7c2490",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-05",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "81d1fad63cac561a482d757ef90e206f76afd0470bb9a096319686f63515806d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-08",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "8b1fe66839a1fedb2eeba980f0142440e3c1076d139b2df25f3bb61a84d6b16d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-09",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "dce0ea347713a488679bb6d2bd878d74ed2be741b9345a296df64c83a2786079",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "5841c37d7f50e6dc253878cf20f235b372ced1f02097d6c1d83a489ff7d636ae",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "71ae8d22efaaba628bec62556f2ea551d661fab86dce9ed2cd1817a69afed9e3",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-12",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a6ad155071bd60d40772ed8a2d8ea16ad7be1220ddf6cd150bdfab2acf15016a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7b6c210ae10626dd66b113aa033901a6541d806fd7254ba7581301a5cb94fdc9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-16",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7d04367daddf24873c1bf20d6cec00383a862db7e486bb8924d8414d783ed71b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "88843d16801595f07dd8c9d37f013138a41b791b14dcff010e5ef670c96adf95",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "41284c582074ec6de07aa7943ed4c3fda8508085c1dd272fcce048b04428120e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-19",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "8c995c9fdc47aa59560a779b48376e34dbd768a3857908909cf6cb166382c959",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2ac8da8c7677ae9edfecd78481f4e48817eba98cdcef4ee98dae18d8d193b57a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-23",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "01a4d2944962c11747aa3f589423be18630127842d3ca8384c825152d3525de8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "fa39c50aa013f14fc0453ee52b851f33257881ce00ea2fe5a894dab87f69553b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7ced437bbe58d35f062cc08c46d8416f35d4abe543ca23756c92ef8e60f38689",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-26",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "ab7c7093fdcf2c55be3abadf633b996a5afd938a6a67c3567a2b75456b8f36dd",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "284f7088d3de9eb0d72a5d060c37a064bd029bc38653c75800c87bf9ec25eec1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-30",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7e67fcca14f7b6a54f18a17176aa4c0492bf2f66e3b26615a109037809596e53",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-31",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "dc9436ddf2287ce16a51c9fba5e98a96d754530c6b1256590dd81d2d45fcb362",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-01",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "0555f6900fc20f0a6cf4e566af22e3b6608ff31e302123ed909927f77b6c5a6a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-02",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "426550d7980921146f9f7e6e6d25ee21378b14b15c73c2906717eb914e283a1d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-03",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "dbaeea34151a03e4c564c182ed0193b0570b024c07ec6bce087d68360cbe7ecd",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "c146c065f5104fb29d684789d8ea0deba0660ff09b21527c4365ce1b43217c80",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-07",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "51a63b133f5e0b71d107876233b73eb40e3c2b9b8deb640c912988294c2044ae",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-08",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "690c352a2970b2cd9c20624f1fd613c6a5121dd595f473e5a91785ad5e014f7a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-09",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "55d8b3deef519f78cfe9b665e759ef7a6d65ae7b3704a580ad7e3e14672f75cb",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7b7582c959061452064e43cd8bfa6e48f6df12639da2fe0e7cf0c6f8aacf79fe",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "663ee8bd20d551ba046e0267a9012b292a70337135cca5ab18098cd422744c47",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-14",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3e400db60979e8e6c29fc831b40fd79618b92ba65f40cfb3ec02cb0bde88ec0f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "54497ec981c208428e6433ce3af82cf259fe5b66f2445c103812905c10dc0a9c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-16",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4c4a3318e3c22bee16a7a17396aa54bbff748dfa4b5309b375084779fbb9a24e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "766d3e08517447c7d3a9e4f27b1ed6849b3410a56d331eb296c3d962d20e39f8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "86afb43150d7bd6a78fdcb81011c39883fd38383cef5dee07e86b771a06aa92e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-21",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2335a1be02f1119c264cfc8d896c352a353b24fd696d826844214bcaaeab9631",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "855bada4036bb5d73e1a21b549cff27117bb33643330ab78de248680dfb2c447",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-23",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "691c731d558dd3123af5eb80790dd4539084535a8314fde48236269525b00dc5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "62e8e7422adcd9f6a78720ce98d2c42d4b9db4143b7fc8dd8a52fefd17a05f70",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "1f23e250a479685480038ea1016759b7d8b0399e35909d2efa36206159ba912a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-28",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "5e6f7b30f6c6d05b31b07faa176dc556e51153ab23e9fe6d81c6deb3da9ae042",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "193399bc4bab90f7d8eb19c57adf61f662f703f882fc91294ee67653fe52ff00",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-30",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b94b1c8eb91f389602de19c3b0f022e523dbcbbcc09aafa96c0e4d31854b9baf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-07-31",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "85b287ea930b0f57fe7e40698c5a07602901a1262cc90f7acdbeee4d86114a53",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-01",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a533990a2e307792e7b72abbcd04790e3d5a4eede73e6d975909e1b37ec83486",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "942ca33e503206b4527a6cc2fa1e0771bbe425bc68273b8381c6e3c684ae3b6e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-05",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a95e275e509707eb807e4c8dee340b7f4fac7fadaa93953d93375de027921152",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-06",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "069980b36b5580ba96ebb840d9b52fdc95a0e4300cb5c111a6e9d6a925ccaa30",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-07",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "e85568918ef6f291e2a79d5561f601179c33634e7a731f118cc0c70574665405",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-08",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "145979ada26d1674e0f36f7d09a40041167ff66d528417038638867e542c0ac5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "051c77e0f475446263559fc211385ade64292e42342a27aa3057a53aef13ba0f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-12",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "d69a7042767327460505b0f0b6b9d409a80a09afa8567ee5f7b9243d909315f7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-13",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "f8500d32d1cf750732cd89e26297de5f77713e89f96733d4c4483a0e7656c30d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-14",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "dbf7fba6544f7acc38680ebe1bbd9b45e05f0c9fe3da14613ca216bddecc5550",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "0af24e47b787caf42f6947ff47aa56507ac142e42f64209b1275d3fd7089780c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3f5bd9198587a5f593ad3794e4704db08d9fa8fcbe03cdd8842695c5c636458b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-19",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2d12ed011c3c9c35470916c4a6d3e9728d9af09f0d91188928172b9fffb3b164",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-20",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "667b5038c23c5ca78abf3248720589b2d409c3ea583db91b9ee9ac43b22223ba",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-21",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "21805fa0891cc507b48aa5d9391a2bc2199fefe0a28075ee954700ad1465f73f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "bbcdf28d34c4d29c3e85706c2b9f1d2fc86cbcfa45d7379964d4e656bd038842",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3d7b610e69d7823bc5b3b0e166d879419c0a75e00d84818ce9965d8778319fd9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-26",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "276fbb037c9e4ae9d9107d78e1afc74f9219bd1d9adb16fc93c1fe77ae100a9c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-27",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "db1f5a64f36332fac2f671cd596819be5fcfbe2aabb1cbe0529091fe56506300",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-28",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "71616dd7371f35caa89b8db8df03a467c65a9a8f045a3036942cbf58768fae12",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-08-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "081c2100d58f02d07748c9fb28ddff315273b6dd3706a18a771940d8d5d9ac9b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-01",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a6f56fbeaac932da037edc2f5528f53c7eee51ee19a74aa4e8d1e4880f9a44e1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-02",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2188eeb3dd02907222518016ab689436ce69fb1fdb55add664f6be9b2a613c2a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-03",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2fe5464308f542528b501d5f9c1a3eb65a9f20bb49c9be2c01efd8d37f2e168b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b4ae6f18db6765e3f308833ecba9ed121325570b96f8f7bb6cb3385555019e96",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-05",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7ab72ca163559e5dd2ff42fc29d15faca6bdd3add26b45c651782871dc17eaac",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-08",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "876c617dbd2522c9263fc31dcae77a58761776e77a6ab0695402035a5f3d13ba",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-09",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a8207d70115db73b0c02f8106929672ca0d68cc78a13be164a4f6c732699e089",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "290410f613bb67f0421b10a6185e831c57f259509b8c02d9e0e8882797fd3522",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "35aee14496b8825f230a5c896cd7b2ec0fc13d8f6a18dd040bde0b43109ce94f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-12",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "bcb550236d5572253a8ab0c9c392dab35a00cde83b4be5f4b4b2edcbf6f7b624",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "32dc557dd9ce0927ff7814b6f23406962bf8d5735354163def1dde8612f9a3b4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-16",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "2120c2fbc57936b3dd0a3e2b6f28ecf76541a34bd3f672b7bf6a1c8cbd84c186",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "bd54f76bad71c56b1e0193fd95c2b0d0aadc89629aee9c070ae26169645fa41b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "e686f79796ae7093ef77d2edeecd796ff8cc20b9862109f349bdf541f8889b98",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-19",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "0638da6c5447cdf6b0ec48e47a1627a49bf8b2c62f241797b170841808c5e52d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "fe2bc7ec61eeb99aa385703931d584cb595d5fdb16f92b3e6aa86d2e3b226cde",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-23",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "fc20e656e64e4970f219a84dba709f9a83a3b6517b67388a312b4bd487dede05",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "adf5d32bb02e54d3b8a044ce439e6c8024481920f283b756ef20b7b848e54f2c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3ab8bec974d9ae68562febc09a3a963e770b901923eaad8f2e21ec9a520e5a01",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-26",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "aef8f9a40188d28e6d63c849b60e79a2b5197eb3379422b58e4cdf8b7987305f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "af2c89d2f9c814602fc54e6649046331016217d8550482d00ab5eaa4777b8608",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-09-30",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4d5a0bbba261ba8edc5018cf8d9918d5a142523028f6e13b12cad3a9d1ca7dbf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-09",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "254fbae5365532b108ee10ab0e9e66947a5cc2567d364d0dc578bf65b6e7a0cf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "1933501a051735a37c770fea34a153e15494836da15dc43a16e9dad87d94cccd",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-13",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "1c9062fa61b3118ca1d76563cfe240ee6e3e182a09415dfa5d5c542955f9c8b1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-14",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4308202e4124dce801e3659948a1a192b7b722cd39778604db920d09c5034176",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "ea5dbc812f3f74c38de8ec1ed60846ae05e1cb9acf44e9ddac5437a3ce0eab3f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-16",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "5a493a3907706a5f82c3c2e0f2efef29ba6f12f5cbf947241fc26258764f2d18",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "207737f0dc9a4afc5a332323ce7125baed0782cbe49187bac9fa0923e53dbf47",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-20",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7626e234d35527d6b6dff6991682ed1c984b5ef79fc6d1770eb4d89489191263",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-21",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "6589ecc4587ebb8c9222aa1050a21568b96c29838887ec338854614c94df9ff6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "70257a8beaf28528a656640b9f2988b657b1dfb6fc9ff79911f717873c98d6db",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-23",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4712c1fc1178598752f83bf9984790f4bcdd920b1af26e273d8f4242993d8815",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3da2edc292be1bb9664c4185ab85b35a60bbacddaa9b416687fd780011e9865c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-27",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "5f36ca0f084533b3f0314f8b3019c25223eef72586c7f6f9249e174f6988bedc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-28",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "f812dec6d5b2ededec4eb85ce44eb3ddb2d030518125cddbd627265413b1a366",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "5609892dc57cb165d2ac2211a244235c4eba0c060523dac6688b02b83f4c5c9b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-30",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "95718815b0042c104efa3f5cc3949d5be7478594080e615caa63f01333020716",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-10-31",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "955f50d16ac44af4792c530b99e9a32318bf141ed2a4279e89109130ab1c32db",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-03",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "5bcb72b79d2f0ec9a9a6315d9264fe0a4acd9409d3011c1fba86568b23993b5d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "52b0c8da98568a21beda8fe605926dfaa7bd35b150dc100c84b74adba386b293",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-05",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3a7dbcb820b99f14dc792b10ff90df56f8532d5c4cda5281484277f323107736",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-06",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "60d503c55f476a480a6a894d40e0766e996fe0e3fe3083c6a43896479b93ee35",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-07",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "d27f6ba2127fb86a05a1fca351b85cb649007c30a30ee8cdc1d2457a1073953c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "0088df466c4f06b1e07cdd35cf2edbaa4ea53d193a012ccaad91348512d5b4dd",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "7a14d35bd08ca0307d39ee4bc71c970188e6ce5c3f8155d3be47b1db7239c220",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-12",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "16d054d2d462f1e194da0ad11b64d7c189a7e836ba04bbe467fe05023b91aec5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-13",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "9db680dfb8f3db990540b853d755f12a0e909515fb9d3698e002eee0e0e2682c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-14",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "c1f3e837bce455d60ed2964d74ca1963808d576ed926b5294f15765b2bde5b10",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b74704fc9fc1e9cc82080dd32a7a7f32408a423d925b2843f4ed28208ff01ff2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "c990dbcc14002797d683d87317aebfa54dcfd18f9ed3478dd60b335d0802af13",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-19",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "ea03617fc6fd435919ce4e1a9b4880b1d3985a393aebf3a9812c84b512c6a33e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-20",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "1fadfabc6094bac9e320ad8ac4d13244d5edbc9711379eb29eaaadadc24aefba",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-21",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "6162436b4f624b162a3caf70ab528289ff7a62f5cc07507b954fe36f96fd3239",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "5abd10c7d81a4f5c50d5614adc7f6b85149f3f6cdcba4abe2f58d4392ca1e6cf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "c546614a8918e8978dbd3757bef3e772331e5485d7c5a00acacb766284332ccf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-26",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a80aa57462513dcafcee0018355d347679c98e8b7ca805ae93654c91995b6957",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-27",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "9eda014e33ef555f448925aa5c8bedb1433927f642f759c50def30a11711a5fc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-11-28",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "92c8831230d248401f1474ae5bc49e674b7a31c70514afd3b38c3e1b7396c7b6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-01",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "32ff9a492905c96d5e38e3881e7c5e529059d933a70281954209302eec5f2d4b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-02",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "715003c1eb34d054cc6f3d13c3cfdabaa0c2ae4ccc06c4f25eb607aba03d03bf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-03",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "68859dd8a4cccd7a90e5ce76b7ff6c09dda6c42739d4f78eb5eecbb3cd2d0043",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "d74663054bdfb550c5b90e75d7ab37135bae5106dcdb9d7b014764cba8c89527",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-05",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "22e54fa75160df685a97333b7281d0441f0fc0a8121afad203c26c3cf8adc028",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-08",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "6beef99eb7a2d88fcd9288ee719a062595ea3e9d94a3cba94d9c9af93a3dd003",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-09",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "d84ce8498975940f07dc281f58656ee07dd5c6ab4390c047a871bf1b71b90de9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "9fb4b9b41cc19b286b4982ccbd9265ba4fb0760bfb37231ae04d043d4bd10788",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "1d1eb8a37c580e3fa9b9ecc7385b5c1525ff6965bbcf1157ee56279960e8aafc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-12",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a50c48d653fbb7b79c5b84b6d4ce9246b7892c1c7a3d7baca189fde992d0c48f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a3efdc200985dbbbc1c942fc0805775e8a4476e24e972f5f41388bd7df2e7c49",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-16",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "b3815e9def394f59d0f1c91078a2a9438bce1ee75a1b7bd66a3d51f44d6b1c78",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "3b4ecb81e297c73bb6543bc45504175b91f251ad9875a8fb461f8305fd2bd190",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4d733ba0021d018cf9fc220b0380aab0535205057d17184a0bf40abcf40a2811",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-19",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4d9053cc5708a8c07cc2be7d91a71e7be95107e00b0f307ff0b9447e4cd27e11",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "8e819205b88eba9ffda5f614307ae50b3834be69c5ccc8cef2bc6dd3f5462555",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-23",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4637855ff29061e7a56c2c7581282f7ca0fa06bb00418edca01e53acd58d17dd",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4d59ba170efe56a62cd99cb9546b59d44b040a317ea80234345b0f7a5b60ef36",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "a9fd839f1f66143e54c4bad1214ae2988e79ad4ce40d643235bec51a15f7614d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-26",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "4451ed71c64ca30ff3fd6e4717762a70217735a535cfa151e234240c729ab789",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "9e2ec04e58dcd9160c32773696e13900a88570596957ec776adf9af42afe695d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-30",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "211766439d56cad7273a105edd97c1f3f1646c261af39c174bf5e314aca883cc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "IM",
+      "day": "2025-12-31",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 43,
+      "marker_sha256": "90229c27ea26421c0a00ac9b1f17806c0ced90b75514c5d6589368ec1c34ee5b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-01",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "350fd880afa0bd8cb5d09cbd294aacd50bb2fdcf2a04d3f3ea0624673b595658",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-02",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a657f6fbb09020c8790e3ecd06230d30ee6fd271708cbc1fe160af8593ccb31d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-03",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "63383705ce4570aed7d16444782f3078c63447da362ef8ba02ff83d7d7a275b5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "c7732759dab0503ee94c7b8e3f7fe266ad8d8576a7c12ce750d56c3e1cc14479",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-07",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "449ee6d3247d2a15e38b25222319f4016e66271dbda877b15636d3fcf317176b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-08",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "2d1843687060ab708439db6ab1efe33fec338ab4112bc69877691afeaf36648d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-09",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e0c1517279857b46ba1580ac303428b39cf792552ac677563890017036efb109",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a5a0f7ce92283b47460a0ce3936291681bacc28a1c1a32f27e30f961dd5f179a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "45da9c8d59bdc26d0932adae82ad89068c8bbf8ab945590ab50bd9f25e3086e7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-14",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "591204cb19bbde9510339b6f2d640853318d11112113dd0f6f01ab97a968aa98",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "77386993f448d59d0a5e555c70ba110254b73c6eaadd2dde831bf418ce3708ac",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-16",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b64d10a0e361fedaf6934dbed5aea746bd04334157f2d041356e0621fa6c5d45",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "5b80d6623475379f27da5672e30fbcc57da003a6f0195d1478c129f51bafd51d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3494ee9a32ab8500610fdd23427ca976e6bae44bccfc073eeb63a23ae6a40e7e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-21",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "ffe17095d31057e29f311009d8bdcddd54b4520194f864570e1500b6b487ab78",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "ae646500aae1936cbec51d07b141e7c0ae0011162c7332f1556148f3c211abbf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-23",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "5aa6c50269ca146f3b05a3ab71467cbd6e33f10137b2d359a005be80f34f52b0",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b0436929547147c10a025f310713e5c5d94b86a4a00f8107c18c2a0ccf0b9473",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "1dfe55634ed2f17f629e4f9655d79f990dece6c49fba2494cda4d12b71c2c76d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-28",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "bceabc38e33355db6ad2a4aed1a549f7f222a101e2253d3a6d694445d4ef999b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9f825e5ea1f488957b1b54f12721a0e7638a16c4d8ff99990bd1178d85ab5389",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-30",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "69f6934a7a67c36a247178713d5152f9b0fa7da1fb3f7a45d9d92b71dafd32e0",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-31",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "7eaae182e9eadc33020f87c4d2c33a921f22385bebb9819f4abb67158d1ce577",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-01",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "440391e2c335b9715589eb4ed8b59d1de5122d3527a40295eb898295bbf426a9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9993447f382d92ba737fe33466142fc96d71b10d094a26fffa9eb9c6816e048b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-05",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "489739c0288f88bcc52313b6b6f549069b93e3278421f761d73590a18275d91b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-06",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "5df611a3a46bd913ab55a33700b18c121c7704aca61147bea5292149b29f18c2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-07",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "0be9315693dd26e013db15bc2da1a595d6dc9f3d583f6d0996d31d5dc4b2c9e7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-08",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "fa3cd9c47d055ccec678ca842e0447af5e1b3e6ade5a51c859a95692f4b233fc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b1b620125216888fb0271bf1bdc84ebc04c5bdb3ed1fc817214f022b196d75f8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-12",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "4e29774e3c5ee3495cfff249373a7532fe3fa37fccf5272ea3b27c7f9113e743",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-13",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a30cac937287edaf8018aac2189ec396059d224721931ef1af44c13100493c2d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-14",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "aa23bbde32e0fdca397f7944c3f6a1d5f5fb4ab899189be8da9736acd4fbb6c1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "686f09cc73d5f5aa6939061de9ac47db7de210c568f09f966d2125f456f70196",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "47c67c1bda186cd18da0c835eb05668b9bca94d50fbbd6fcec2320e4167174a9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-19",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "79159bea9a5631d4682d18dfae2bbe48c612e30315da74f27aaccef78dbe2640",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-20",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "317b2fba236f1851d8b9924f5f47ea1acaff09a7d18a29d01f8c559be435ae96",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-21",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "538cc6072db4f890f1bec1915cb8e30cb3bb3872b3afc967f314a933961a6d06",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "8db2f35cb2d4d50c488fd51c891e31a128997c9a83818f0224b0c9720485f187",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "220c9df523fbbdc5c03c907526f8e33764a8bf5b948f8b18f9e24030cb2c02a2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-26",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a94e1dd7d208ecb12a344c77313886869ddd4226749599bd40709437d84dd283",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-27",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "29017ed09833b8382edcb393b51a5bdadacc56e200e97c8c3e4abcc3c558ec8b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-28",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "80119acf8d3111ccaa5799872734f858b4d9abc21a9544338e47935631fa09c0",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "07e47a3eafc43476cff06b74842f04ec905d25205f8578e4db45a30f28058aaa",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-01",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "634967cca19942f4c88f7993e0acac6c89839c416df8abf832ea474e73eccaf6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-02",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "0da65899324503b665656d45e48df2b49d2e28d05ff582de50c21ed472bad391",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-03",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "c5f777689d9ad57a8b870f96f5b7020cfc5342cb77accae32fae42af64c7bda5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "81f2b58ceca936be54c2ac4fe4931fa371ba46459fa20a61ea3f0e6d32feb349",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-05",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "02546df72f579b6c0476e0192dc62318afdf86d6d563942d9c1f4a5aeed5662b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-08",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "919b2c55039ee2311fb7918d76f59d6b3c164ab3719bdf1124d8a72097b0dce5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-09",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b3524d86d14ba4060595f91de238edeb221c2470c871107cab6144b4805fd0f7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "4880120ac4172d3ed4e80feac16a1d76083c755526af69889f77c94833a6ff88",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "49d44b30b3c7f3a4262642ddc1d4b21daae7bc0f05d25bf589a24e35ca211c39",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-12",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "cb6e0eaa6b609969851f428789888cf21000c7b3e5a4a57816f93cd1364ac50a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "584bb6cbeac0cfa8d4c1860c8d0dffc989af838bf7484a05a6b46ffb725658fc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-16",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "ee0568eae1db1cfcbfda5ef497e06e2c06b00e4850a8d27567b5cbe1ffb72ae3",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "028919cc87c1398f1b7125cc83259f8e77524fd894a108932e87cdad11ae22e1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "96763262702e8b0c07eee85acc11517a3a020909ace347b83b4a87d1e5e896b2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-19",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "bf5d08f812df7b7f13881d08b2dc06d2c3803583db1046e214c9a022faaae3a3",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6251a1511e2d8436f669661db75374c27f579279b62bb8a59b2525e642f854f6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-23",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "734bbca014a47b4efe21fca720054d0c8486078aaed3a6c08b77aee52c6c6f81",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "853bb71c3b8ad163c6e581e67e4efce40f7fd692a4d4891dae3bb754a1aaa071",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "838e133b0e0c501a731f937da0ccbb0274b066899a0331748804c331b5e522bd",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-26",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9741b03aba6d4dbddb6995f9d00d39426ec1e6f31ffb1687e4ce596c0b68de79",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b5992a210cce42af0b4f6d8c12362305e033256806a603280f72c9cd1b48a1ef",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-30",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "83884156e93c1268da4439dc50118812f0ecf758f57048a57d4a9ced8a8835b4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-09",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "83263ba08c5c5465bc1697f6e2521b9bd76efd2fca3c34d60ab6a7ff5d01fe29",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "bd476c826fecb6dbd9a102ef4cea62019f2dbeb9ebb9acf15ab8d659c520c0e1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-13",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e1bc14ffd7c3fd3ca44ddbfd804d36000f3b81ad23f951a187e810fa03c3783f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-14",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "60ec19dfbe7e0afcbf4a8a768f5d00f971a727d8e76b17eeb88e3081c9ee6c90",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "1304146b312966ffe17299d3f066f9f2e51088d53de7c4723baaafdb886098e2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-16",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "1d850074da5eadb1ad6fc97d7473bbfd0c23f730d213b14484f93227552ea75d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "4b8ca23f5c9b7aa07e7c0755fca42baf38bef0ff97275d7766f243e04bdab1f0",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-20",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "423d2f22b52394ae7903df6da8a8b779b97407ff1f26ceb0fbafd8f988efb2b5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-21",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3d061408a52d988f67a3485d3967ab0beafc79693bb638cfd6d4eaaae9b63d2e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6f76e6d46aa46c9fa054c12e8985fd2e5834846262254a591b21f7b8227b35ce",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-23",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d9ed8fec23a1771516cf41e4f79addf077015474746efc4e92b17219f794e449",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "8a88d2f1691822c6f91f701074e46341870216ac7c83e38cf1d17aafcdb7bacf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-27",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "2278cbb4954556140ea1d8f46a351eda2c9d50350d41fba76415de549431b506",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-28",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "290e72bc46916978c697f322cf9228edfe786558adcda32be83559cd66872622",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a18b49595fa471229560f2816c4f8084014cf01285e8fbc0c046fa3b50d84472",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-30",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a86e8ce1a636c9c6d963d5298fd8f9deead1b4d5b459b38aac471880d56ea2fc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-31",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3852f40e87dd9b257561b73cb43d1b8c8d11955e4b11dc5e3e0bfc6a140ff0d7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-03",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "42a33f3e106077de900c4ad4d9a973641aca843ad2c337cf5d827b15be86e6e6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "04e6187618293fd616a31e12ab3c18dd007903325bafa3d05d28c6c859653ace",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-05",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "07991432611fffc496252c604db5248e3f3d413a5f2e04f9c3eb9150d8fa50eb",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-06",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "95650912355d82818999f19d1e2f5771ff355ae9499c5d823e20c48c78ee644c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-07",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "0126fff8aeb5522e3e6c0e9f679fa8a95d7cfec9e0c269f90b5bde2ad1259ef3",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "698710e50c94241b8acc8f18ff275f6784d2f306c9e4401a523dfe6b2e79c342",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e67376e5b45b98a1af7036a3f6f7b4c4a322f9c5fdd78e4b75b12e3ea6970d91",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-12",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a5d38a0ca43774a69f218fb62af8d278ab97f214dda6566683e936a3ff8a152b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-13",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e09801f1e30ea3988ad37096f3d48d8a80793e22b71cf6f7a172ebe05eb386e1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-14",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "74fab53a4f84adf61143306ac298f061e203f631f6f2ac485306e578a0de7f91",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9757d7c820e816bc3b56d56f02e33747ffc8392164507053694102c99c9cab9f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "386ad15e904643f902b0ac53c517efaf6395eff11a2832996b2f853c6129a636",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-19",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9fe4a4dedd48c25109d8cc61ae608bdbb753f4092e2f248812cff0d74ac50e14",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-20",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "54f91a3346278c0efc6a54d5fdfc43e5243e7eb9216126c676a69909070b5b68",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-21",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "fb0a703ac9315067c519d547bdaed56939547c4b7f62462be390ce32a67220f2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "85d8c0b33b4f695c5cdb6e74bfe7ca78b3305a442bd57ad91ac39e271d79fee1",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "2fb94043c20950d61c28db44dad76a0d23c364b4656ffe1ea2881331171cdd18",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-26",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d3f0b1fa262cb4081335c2df3cbc12453e1fe25ab4043bfa147756ed01624d85",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-27",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "2b148e0477f2d6ee82877b95e5a0ec0d5d8568c4f0d1d6656903b7b5f828c4a2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-28",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d04312a93282ff9891c46ca1bac81efe00fc6c169f1c11ee45fc60d21924c347",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-01",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "31b70f498e4ba109a92f19bcc4b007298ac897e643a7b7e83349d549e953d895",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-02",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b566c59d95bf6b1d775b49a41e23a31a958a529d68316379572d551f5035d556",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-03",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "409adee6570151fab9fe6150b67cb53dba4fd490bf06642543d9d8feea0bbc08",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-04",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a438f8990f5ba9fb263d0c0f5719747c6a423cd1f1f35eb48510eb35ffd4203a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-05",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "aaef340ef6a1b5853d776d85e25663075673d0f1001185000a8eba6166f2476f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-08",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "612568267cd80dca6bcde0033378bcee4470bba762fdd29e6f078e84633248e7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-09",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "fb6727532a37ddf70622c314f52304c143fd96f20b27c1756d53fe9ed7fd6ac7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-10",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "1e56f1b9ac401e7418e2df664d16fd9213daec83f6ccc9b96a8909e666791720",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-11",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e6cd74a49f21846495a80ae8c2ee80481838407bb2fafa880d356aab5a121582",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-12",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "69b3c59f7584a869c397f2872e1fe6824430f191b6a29aaa2016db3422a8791a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-15",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6958f0a9ca1b94750ebd9af04913b911e46f77dce24c7e9212e75c14ababd16b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-16",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "97ff32f4c2c104ce1c6645a5f7ae59c41d6a6d610270860d0784caa30ba862b6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-17",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "04dc4e8de54086e3cc7bb464fcecd97fb00c9355c2eed9966c55d9bf1055127c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-18",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "4ff8c9ddfc5f8465617fc6e8dc8582b58d09225268514bc455b385244b4cbe99",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-19",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e8b1d4e0ccb7ac8a4a60c483d62854cd5816b77951a4adf05031442d7bb9a0f9",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-22",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "12416eca9be092555d6b0c81facb565cb9a6d8cd6ad26b246e65bcfd67d7c207",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-23",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "cbaea92a04d4fc1fb6a0994635b3f690dd8d127438ee39761e1f89aa763dcd33",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-24",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "577a9d53ff464ae35d24f762e88055f5ed0a918476e3762150968dc414d2f98f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-25",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "83765cc22040915a905b4789df6b69407b75e4f6b942fffa62459c1c5eea5073",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-26",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "2ea3114157e9bfaae47e176c323b39e5595576ad202e2bd2b35bbaffdadef401",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-29",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d5fd2e52ecefd38520e5cf987a0308ae1797fa8bf0779db32b34ed81717db701",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-30",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6c4239605db38336794aa9e29c141e2bde48c28e46f33156317c0fada43601dc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-31",
+      "fill": "queue",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "0f9f8081663b812761a76de34414495f87a543b512a692f5d29bed323ca0d623",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-01",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "71ef97bb27ef577f0ced48fd640602601b1d10b51858844558242fdba2af4621",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-02",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b801dd8e661c2365c060f4ef3ebdb918915c0fcf99fc8a5cdfb36db0ab3e975d",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-03",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "78ef79388b4d43ccd68135ff9cdd99c1d20f7215152dc44b41f30a71c1bed7b6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9316b520d44238763a62a6f21e1862ee57489cbd1d01e9987d72d881c04b3d09",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-07",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "7bc49ffd4df50a4ad7c8da7603532be66769124108f608d4292733d7ea92707b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-08",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "043efcc3be2bc59aac606cec19b078a55d90f0f047b3e37fa8d78693854b2da3",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-09",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "16cabe17f0dfa74e5500739416d32b5c75409a00f2f81abaee56ec31a60067e0",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "76f5a6e461491c808c58419a5d0ff5d1cc5b8040de97de71bef1e3ef757042ce",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6e4c1252a87fbc33c7a1a4eeda4760c1e241a1e5b2f005f5dfe9d593b15589b4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-14",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "dc9e6940a955792b833f802ed66e4769f632bacb6da073113a870d7b35da21c2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3b9197bb58aa411cc5777ca39341af5c7de1179f3c27d426e5ca8cfbe732292c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-16",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d97f2c0fe80b2173be5fc12757eedb1c60b76b5a48713e58a3ccfbaf2b2414c4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "5efa692e8ef0e68eaeb372747cb84645d8a6e9eff5146db7e1e4408d61aed1d6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9c94d21ae6dc1dc784c03089a031e6e8214c079e8ed3002d3108fe6e36387f18",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-21",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "aae61d80032aff8741b86fc23a3d0ce82f968c0746de1e947ab00e952e8ec557",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d5d3ed6c2b26e1506f68464ea48be9501a719506e3f7d5e849c39d1c72d27855",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-23",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a4c9601393e5a5ef7cecae87ad514785c1f0e8a241d3adacaa42895e0dd19894",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "2a573131308b4137311a5647bc3d7863c5963fee90265f401528e672d656306e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b266f354c2bce454a7b0a99ff143cdd33da347d7830070631a9cb54cbade6721",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-28",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "31642cab930ea7cc2ff3f0b30e307b78c38fb60ab6ae9c4e570f6327a236a05b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "ed3f1f9d28aa2f3258ee03a498a933a6004ec7ce9f95f8ef0a981e48cef17427",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-30",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3d6847abcd0c0df707fca694772b4b5b41474e51994d3825be6fc21df099a991",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-07-31",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d39a80998f4e12f303acb71962980a6fcd3c259beef5f04a6edcb8d4ee70cada",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-01",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a67a61c3c904dd041d2acc5dca0ca9891ce882b6bae84f01da6e64c316715322",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "8a1a6756c67fa263438dd7ced869038a826243f60644967c8f3ab5dde80e7cca",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-05",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d0f3913937d25017ef1e6f84d1093f13b5883656d3df22637fcd8b1f0cd62c06",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-06",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "f08ed5f4496431a78d148cc136373d4ef966a7ef60b8b0b4bca46f8c4194810f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-07",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "38d1465aaed3f15b221e5ed89f4388c39e2686d09db81b50aaca614b2d33a380",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-08",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "5034f4779a3f175c6571ef4b70b62d338624127e979cd83800212ef7fa8fd41f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "649ee5157306d08ebdb9e7df0da8ec7e4400edcf56e8744199b9c945bfa82b6a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-12",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "8e64b0a22dd7f9dcfdc78a97293549ddc3a61ffa09b19cd4cac624bd185e5a78",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-13",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6666b41151eb2eac0419447b88f5ac8291ac5ed98045ff5fad4313380a169978",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-14",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e9a3d6c4f3590f1819578bb1961d4ba6a04994b4536f6c0efde4e7d556f353a8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "aaae761af9ee7d468ac3e3a008583d3c4ce53afac80dbdb5cf39e0953adacc05",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "8ab07b661f45b55f24dc2109143a296f1292d0ba023a2e6b9543927641b3c112",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-19",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "799a1f7f4c09da81fc8efb8da41199470a22458b9c31123c7dfc11970cf28035",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-20",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "8c6f04b163cc14ea72f02fbf801c37d2e18be5644b9eea05e941faca2539d4c8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-21",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "dd5f7a6847af54f925dbf7469a1b2b5633ddcb1f32199e839847865571f66cf6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3a6c918ac9071895733507a0d3e743ed08c0879cb907cd8d5ebd79c8453b45b8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9941b58a7c582e7a8b4d8bdaf13a65492f6e93b4f424f4c401bb0cae1690dbdd",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-26",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3ca9732731bc354a4cc03dcf8b6ce580793a0c74ac857b57f7decf90185b11e4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-27",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "1b5d748e789c788f7798943310222b1c55e7c1f6774c39c24fd443abc796d7f0",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-28",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d406b0a3d4d082d03db74500a5a2b050b076b8b0667f20b87e68dffa23eecdea",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-08-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "44852d4553fa188df58663b110c0e5bb8dba0d1f11cbfc90ce0e026d2f11e202",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-01",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "94df0814e75521511e047ecb995f87ff4cb3a826bd858fc98f30c8e0ed6cdbfa",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-02",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e681ba3014dbd61820b4c1eea50fec52e1680b32d65b15d577376f6812cfc7e6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-03",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "18bbdfa951beb01e0c36279fbbb807623a5d3bbb4246908990b30c212233c1fc",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "61d1f7390fbb6f7428fd00160cee82387de486e6aaf8d361e048f837adaf2ffd",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-05",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "353816d88c216275b1ace965d541348e1eb62bc5d2f5b69883d43edce2bfd118",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-08",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "ef30ae08bcf3db661e2478fe9f7e1052df66531410ca4e3223cd5ac948328095",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-09",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "f85cf0b318c86df742334a284d3ee1ddb281a47c3f0c1d5aad676c6d7cb748a0",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e2ec220ac1c0c289ebefe2b1c0e250b54c75442628977cffb2bb3eddd60266ca",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "1069f0949aefde88374689e546dfc1b8463fb964b32e0d8813f7f8e23f358e38",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-12",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d9e54345e852bab3644a2acb17202fa7d0704dfbd80f2b94ba06b905c3f7d6da",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "c060075a335cf943bf283e9974b76147fd90d4d60c0825d3594b62e5e3648a13",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-16",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "721c4d7eb363b539bdb5a98ac27372f375916edbde3324308eca8064a8a0acd7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "ee6f3a173aa45d9d88928866d4ba22c420415e723e43891b06fa17ac4fff095e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "7a72465e9c1e89d9a69edad7201c59676bfbb7dfa3555fe816fe84f71fd57bcf",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-19",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "98168cef7cea6248646b2996ac28585b6894df12fa645c13b794df077d095e0c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "0b74bc44aaffce3a26dd707360311910d2b21cdd89ec7a5d920c5e592a439d76",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-23",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "bd3d339fed319a36a82f1c6a7a784a512cdcab5635813078de68cfe467b083f7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "639bf5b1c09e43cd039f43f40f4ddc60ea09f9368f7deffe8a14a50a45ec6c64",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9eef8c1feb2c3a45f087d6ce59503fbfe0fb017e1f45b68b269414209d724fc8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-26",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "cb8427b64691d87f39e1fb37d795e4392a7e7c2bbc147b721264ec8e4222c5cb",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "8ff7eec6c08d80973ec4c03e7ad78dba5d53634a14e1fd00e43c7b9ae78ac212",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-09-30",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6b0cc31bdd833f2945962d9425783ba59bc696c699a7ead09b4f09dfe4208ac6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-09",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "bdf222c68734f51c768bfdc61681f1c89805fbd7c9760a699c098763f50782d6",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "2a813c6a77abef3e43a0553450a129ecc16c0a85f82d83f9b8f555b48209bb19",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-13",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "051e649eea800d3d7eef55fe74d1ef2acd68082f81b31d836c6721b25dc2e398",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-14",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "702816ec786107268427aa980a8ddb0ad31207ff5d33e6adc97746d583702568",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "ba06b2298a5d5a5a979fbdce2fad8c3171b3ea4fc4321f0c8d622508588000ad",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-16",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b54cfe59903505e07e2154d4b91796c12bf5a9ae8ea7fa4d618253fde8041049",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "8968f52d0bd91d716f7f561c1d6c202414c790cd88c63b52f2a3578cc53327f4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-20",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "aeb864bbe639ecdf56090f1a17d4c2d83b6ff2a94baffa72bff967fb07654061",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-21",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b007c6ce0e191d73a8427e0674348c571f30f8d4bd6a0d271b5596ff8891f63c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "5e27d2dc622163c3bdfa29bacd0e774ee93b93ed6fed132fe2f9f91c12c173e4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-23",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "754a47468fcf944442d57c968872f768750375ecc3f0b22d206d3458a53828a8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "70c89701a6d77d1de7c850f82326ce426d6ce4009c6045621cad5799e5257c7b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-27",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "7e53b457a7e706a6123c4308b630602521b8238c11b9c90ab92db2a960dcfe7b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-28",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "4a459df4ad86e396159591d0bda269a101806acc92c8b1829a619e44253073a2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "bd8a3c7c96bf19f940aec574144694e7ded177afa28b1390c405e19915386193",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-30",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "f3681f3691b0849cc2ecad478910a9a17cb8df08f2509ca041afbcbfca61e550",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-10-31",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d47d72b92ceab0c144708ea2236fe5411e7020e8cb0d27969f961b69f46ec305",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-03",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "1b0eea481c4370860477164639c23bd9327d44bce42c307aaed4afdb1846fa62",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "414408f51388982c178645cc4be3c09f9c0b19c5b4262e9fcaae85f16870e2df",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-05",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "5edcf1f1c70c258a6652309da7f494d4fbcd1326668f8502e07f4865f7b56dae",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-06",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6a7804c6050e8cda1b0393e7bc720ebb4ff3f030d7b60d5bb0e0ad26389d7120",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-07",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a29f24ff823730cecbed80b45a0d9be70b3f66a281ba3fd18d57ec4b1ab51c2b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "57d1756ce7e4a0f225b26d4fa7a02adf9dc41a3f12d8b7d4d8b24ca35bd50641",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "56072ab45114fd0f8b7886d284e0f5c48be97c2f4876670e1e7bcfabcb0772d8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-12",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "c4da4ec6a0ecdea4afeb07ad62232b67404b4aa11320f9145c99efad66986507",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-13",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "0972c5f52014ee2e592c394fabe8fac54eb122cd7fe5eb5a63138ef8873e9477",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-14",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "588652a6f8c11d2ab46e444c09ada70ad181bda086f725fb94d7e757a42333d3",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "e123e4a562801696a5e6d6f6654ed0e865ba41d90e736cfcb4ccb6d29bd997ff",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "68cb7263e8f6e1a7bbab99d2d5ed2aa88d98d812d3b64501cfe358dbcf395155",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-19",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9b7c307a26cb1a088bb4dfd02d0c354e743f5412911f3d615ffea01b4183d75f",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-20",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d761a85383da305f5a612508e5e54bcfd6233bbdb1b44f11a99a35fe94bf8750",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-21",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "7371af6885311f1b0be0078d91f31740764fd53e62bffdb588f78c62175d7751",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "f538c4f0cb4f4aa65044c54cae5c933b4efef9a6b291de8cd3ed3ff86c3b8b8c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "4b94f534d1a82f1d11b8a353efa49054ba5ab8a98f72e5cac977b95230d4eb31",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-26",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "4fad7a2642e281131c39b05ba3c6918e9ec085eb8be5bec8f7125bdbba30db95",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-27",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "4ba257ecd851e36eb034f95c490db804d8cee0f21d07d9b6d0cdcb869eec107a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-11-28",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d755a9f061960a9461795f233281d5b1fcf2a5d09f4a02bb586a96f1b00402c7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-01",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "d9cdd0d675839755ae1df9b0745405c7ed6b25e38402804ccef7641ac4a55b5a",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-02",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3044f99bc84a14471168b27c4696cfc66896c602702778d9a17d08a1129333a2",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-03",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "19a2f4a1868569deefed98378dd479b60f2353dd68a0b21ac834d1b51629d60e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-04",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "add70c8e35d1d1a92e026eac09b7cd34bc6cd4ac6d8e8677bd663c5e108f382b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-05",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "476402b3d469987f517ccfc5d4bd9cd84df77f7d4b5ec76382ff2bbd64ce7a6b",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-08",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3878db4f3206e2b35248d0ee8b5309c3bd791d8b249eaee909c2cd24615831b7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-09",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "23fd2a6828c74bde67ee95d8e04bce2d10a08dec76f8a2ad31879f192f2da688",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-10",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "95e037963d46095ed08227438b85184b1dc560354aae53cbe7f9914a16149a04",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-11",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "829036ad97852384a2358fc125718892913ec60f8ee0a908c585b1d3667a1f09",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-12",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "3e6be9ccb2c1f51d4d17abc722522a35d68d6daf3b2b5a945a43fbbab1febdf8",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-15",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9f8a4249ceffec9a9c7bec9d895b99bf6af078af3a1407636416d9d11c0e2a25",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-16",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "0bf46b667659b552d93eb8188016b44151ee767e3f1c5d6d97b2926e85c8952c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-17",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6219e103b0fbb5bde4390f30802a06aef0f385fa9d3499268e2851ef9336168c",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-18",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6ec87b35d3bfae2d53d89b0817625b77f00fc902401019877d7ae288a02e29b7",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-19",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "a848a419389d86a631496db3a606dbea74df4647f5861675af2e5c3998d028e5",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-22",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "6a809e5a228cd2ea49ccc57fc0a594f9515ed843fb627c6d76d297e1645942ee",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-23",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "9c25a4f1a5b339125b6353d61be9cc27915b6e1c00e20bbab64bcb91548082c4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-24",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "657ff1a3084bf8597ee13fe4d1d142ec290fb18c53b5c8613ee2c5f8a506fd9e",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-25",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "94147def3c28f5520a2602877c118c81a9f42df1165d6ea81fbf7e409a1473aa",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-26",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "b1ca8eb9b0f69ed5e85795b9d143223b59bb330ec712701da4a54126a90cacb4",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-29",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "89cca075368fda05294814fbdf8f61013a426448ee23888d040cea94aa2ecb78",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-30",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "0877ec92021efc15ee8b171dd94ae246eb29987bf1687d6396b7268f80709757",
+      "aliases_verified": 32
+    },
+    {
+      "symbol": "ETF",
+      "day": "2025-12-31",
+      "fill": "cross",
+      "parents": 92,
+      "strategies": 123,
+      "marker_sha256": "0fa059580103fe6e16a98a9a024e14c3a7180d97cb8f8ebb2aebaf6c29b13328",
+      "aliases_verified": 32
+    }
+  ],
+  "strategy_fill_combinations": 332,
+  "independent_parent_simulations": 3848544,
+  "strict_pairing": "passed",
+  "alias_independent_replays": "passed"
+}

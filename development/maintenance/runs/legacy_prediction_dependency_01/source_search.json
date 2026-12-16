@@ -1,0 +1,368 @@
+[
+  {
+    "path": "development/execution/model_run.py",
+    "sha256": "14b2122d49aa89b7041a7d291b1e617574cc31a9af04bbb2cf44a020dd73ab8d",
+    "lines": [
+      {
+        "line": 110,
+        "text": "saved = sorted((folder/'predictions/model_validation').glob('*.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/shared/decoupled_20261205_01/source_snapshot/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_02/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_02/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_04/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_04/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_05/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_05/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_07/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_07/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_03/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_03/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_08/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_08/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_06/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/predict/runs/predict_plan6_20261212_01/audit/unit_06/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/execution/runs/model_signal_twap_20261206_01/source/development/execution/model_run.py",
+    "sha256": "14b2122d49aa89b7041a7d291b1e617574cc31a9af04bbb2cf44a020dd73ab8d",
+    "lines": [
+      {
+        "line": 110,
+        "text": "saved = sorted((folder/'predictions/model_validation').glob('*.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/execution/runs/model_signal_twap_20261206_01/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/execution/runs/model_signal_twap_20261206_01/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/execution/runs/local_signal_sweep_20261211_01/source/development/execution/model_run.py",
+    "sha256": "14b2122d49aa89b7041a7d291b1e617574cc31a9af04bbb2cf44a020dd73ab8d",
+    "lines": [
+      {
+        "line": 110,
+        "text": "saved = sorted((folder/'predictions/model_validation').glob('*.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/execution/runs/local_signal_sweep_20261211_01/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/execution/runs/local_signal_sweep_20261211_01/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/execution/runs/joint_signal_sweep_20261206_01/source/development/execution/model_run.py",
+    "sha256": "14b2122d49aa89b7041a7d291b1e617574cc31a9af04bbb2cf44a020dd73ab8d",
+    "lines": [
+      {
+        "line": 110,
+        "text": "saved = sorted((folder/'predictions/model_validation').glob('*.parquet'))[0]"
+      }
+    ]
+  },
+  {
+    "path": "development/execution/runs/joint_signal_sweep_20261206_01/source/development/predict/common/reporting.py",
+    "sha256": "cf2eb92385153925d466c413bbb950a6cb545383ea574f4b88cbd94563ec9990",
+    "lines": [
+      {
+        "line": 83,
+        "text": "prediction_dir = folder/\"predictions\"/split"
+      },
+      {
+        "line": 84,
+        "text": "manifest = read_json(prediction_dir/\"complete.json\")"
+      },
+      {
+        "line": 89,
+        "text": "assert sha(prediction_dir/f\"{day['day']}.parquet\") == day[\"sha256\"]"
+      }
+    ]
+  },
+  {
+    "path": "development/execution/runs/joint_signal_sweep_20261206_01/source/development/predict/method/model_executor/verification.py",
+    "sha256": "a19daaa3970f3c9bf78aced1ed3ab036fa5faede4483201a95f40960c781d1ea",
+    "lines": [
+      {
+        "line": 28,
+        "text": "saved=sorted((model/'predictions/model_validation').glob('20??-??-??.parquet'))[0]"
+      }
+    ]
+  }
+]

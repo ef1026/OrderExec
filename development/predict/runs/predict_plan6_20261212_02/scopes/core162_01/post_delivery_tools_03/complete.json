@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "tests": 17,
+  "source_manifest_sha256": "3cced1b97850ca1cfeabf883d9d68dff6d3d6cc44736e79a2455582f9578cb27",
+  "production_retirement_enabled": false,
+  "requires_complete_local_delivery": true
+}

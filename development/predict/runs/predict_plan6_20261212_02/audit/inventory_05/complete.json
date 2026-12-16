@@ -1,0 +1,71 @@
+{
+  "run": "development/predict/runs/predict_plan6_20261212_02",
+  "snapshot_time_ns": 1797043374947683524,
+  "worker_sample_time_ns": 1797043363326635747,
+  "exporter_sha256": "2c33957b3d8557e9512e884739f0cace744248dd0bf80d8e2dd67bf4e595957b",
+  "frozen_code_hash": "45cf27066f6123592cda5c51838a86c8d36b0affe981bb36acf6c1939bc5cba9",
+  "plan_sha256": "4e03828b8728be453a53568e1e8caf4ea82bf5b2a113b0a0cf892e1354711718",
+  "development_registry_groups": 4299,
+  "logical_queue_references": 4893,
+  "states": {
+    "verified_completed": 20,
+    "pending": 4272,
+    "live_worker_observed": 7
+  },
+  "completed_receipts_verified": {
+    "ce87107eb257fb9f6fd7ff73": "968012bfd63736b8749191b95dc3b4e5dd0e301d060f2399e7b770f6aef75717",
+    "27d2a8851734bc9f47b84e67": "c22be43849d92b59537b2490ade51fa8fc50a74dcbb6298dd0bb0d9a216e873a",
+    "616dbd38a783c9d151e63166": "65a0074603b634402295c43793321ed18bd1da00fb8f5bf08dd857ebfb3d02cb",
+    "a314d5ecb75b6bb1ac0e3766": "ab48ae0fd317a8da2e4f6a70f4eb3d8aa326cee41cc2146a848aa198a233369a",
+    "e633faece0488bd3e5cbd208": "0b4f708740b2b43d38051dbc991ef7ca15eb13b6d23929fd35a0d58b7263887c",
+    "8258dcebe4c9ba3548f2f27a": "8c1eeddc283e0ecb51d1af902207603cd18b4d4630eb7d79d5da02aa5e406380",
+    "237110d0cf462e4e7a5f0afd": "73ffa1b337ebdf2ddf4193a9f51efd76bd348c2fcf9a106aa11172659ae41d27",
+    "c570f33cec52282751885afe": "dd80ef49448095f31d120e8cf4db1205e1c3fc9d1cca1a6e74978acc23c56441",
+    "2e90623bdec92e449b44d6c9": "15d90b161440c2314b0409264af50207663cb4efffd54d5bd77981fa0294788e",
+    "3c47191ccd40012da45ec369": "b288d013769aa80716c68e3bf30f4f64670ee0a91b70e0080ad4d2215e84e7b2",
+    "8ae8f1cce3246c9398e29079": "73d651bf2adaa942eab680712b0a68040ea2ba35493384911dd84f709eb9639a",
+    "75cace6c5d4bb71ee09ecc44": "707e9d73b0884208b483adbe74f9c52133b8cfd2a14edcc5e58dae4c936a9c10",
+    "b61eb365b8772c90c3a3434e": "0babd951ce53e9c63988d719d2dad3d0f4afbf2e9ebb1a1469260adfb4a3034d",
+    "f37363775811307ab57cd93d": "e3a96f275207c48ac464c7f5ee2c159f27a81883a01996059d5b7139c7ab8819",
+    "8068d303a18cf4e77cfd231a": "45df036d130cef776d1e189fd31f53a67a5d5c94b6f3f9f113d142015199b33d",
+    "8de6bec477db6914247d25c7": "4d69df0b83d1aba3922745d8cc69ebf4c46cdc4e555e90cc3376b5dbea39ba90",
+    "e26857395e688149f48146ca": "aec5c272bad866f5c76b4928da0c4130ff34a99a98c170d786b0ccd4e57fa9e7",
+    "d7241d0b53ed2f2202693693": "a02c26b62e7ad1ddc3d2ebb370bdeb850662574775af2c5fb047b21a3fa0429a",
+    "ab1ac9ff3f531703cd347a49": "1a40eb5e9e3b42ca3b5c6d0f58cf3b68bbddd58d1b866ce076d3d942cf41c510",
+    "8fc43ed8bcb7a402f9bebc61": "ed35791677b3eab295c86a4bfc4e10f8c0d208633035c46dc797b2552b30176a"
+  },
+  "completed_model_members_observed": 269,
+  "actual_completed_fits_by_stage": {
+    "inner_fit": 139,
+    "outer_refit": 130
+  },
+  "failed_attempts_observed": 0,
+  "development_coverage_complete": false,
+  "abandoned_writers_observed": 6,
+  "operator_interrupted_groups_observed": 6,
+  "all_experiments_complete": false,
+  "final_period_labels_read": false,
+  "interpretation": "Concurrent snapshot: new commits after receipt capture remain for the next snapshot; only captured task receipts count toward completed coverage.",
+  "files": {
+    "abandoned_writers.json": {
+      "bytes": 2603,
+      "sha256": "b27ac740bf75d8b589977f3e512a8bfa587313e85d506f51f7577530385f5e05"
+    },
+    "fit_inventory.jsonl": {
+      "bytes": 558669,
+      "sha256": "fd3b2e282339c8394423f87a7d4c5cae0abb42fa335b5b3344fe67e630354ba2"
+    },
+    "failed_attempts.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "scheduler_finishes.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "candidate_ledger.jsonl": {
+      "bytes": 1875813,
+      "sha256": "9c53f75898176cec0fb5cd14fd48e8281ac5ca239026ab37ff48570dec9400e0"
+    }
+  }
+}

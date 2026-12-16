@@ -1,0 +1,14 @@
+{
+  "status": "awaiting_user_decision",
+  "plan_section": "plan6.md section 6.2",
+  "current_rule": "IQR == 0 uses denominator 1; all positive IQR values are used unchanged",
+  "proposed_rule": "IQR <= 1e-12 * max(1, abs(Q25), abs(Q75)) uses denominator 1; affected columns are recorded; no value clipping",
+  "reason": "ETF spread is predominantly one tick, but floating price subtraction produces an IQR around 2e-13 and transformed inputs around 4.5e12 in the fixed early-date smoke population",
+  "evidence": "gradient_overflow_diagnosis_01.json and smoke/attempt_01 failure records",
+  "user_question_sent": true,
+  "plan_changed": false,
+  "scaling_changed": false,
+  "independent_fix_completed": "Gradient L2 norm accumulates in float64 without changing model/gradient/optimizer float32 or the clip threshold of 1.0",
+  "independent_work_continues": true,
+  "formal_training_started": false
+}

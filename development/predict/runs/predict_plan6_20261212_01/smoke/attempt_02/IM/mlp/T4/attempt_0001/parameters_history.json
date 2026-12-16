@@ -1,0 +1,60 @@
+{
+  "best_epoch": 2,
+  "best_validation_loss": 0.2268253149888886,
+  "epochs_executed": 2,
+  "early_stopping": true,
+  "history": [
+    {
+      "epoch": 1,
+      "training_online_loss": 0.24236539006233215,
+      "validation_loss": 0.22897916125880466,
+      "seconds": 0.0794185409322381
+    },
+    {
+      "epoch": 2,
+      "training_online_loss": 0.23907779157161713,
+      "validation_loss": 0.2268253149888886,
+      "seconds": 0.05444328114390373
+    }
+  ],
+  "parameter_count": 7619,
+  "architecture": "MLP(\n  (network): Sequential(\n    (0): Linear(in_features=84, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=32, bias=True)\n    (3): ReLU()\n    (4): Linear(in_features=32, out_features=3, bias=True)\n  )\n)",
+  "decay_groups": {
+    "decay": [
+      "network.0.weight",
+      "network.2.weight",
+      "network.4.weight"
+    ],
+    "exempt": [
+      "network.0.bias",
+      "network.2.bias",
+      "network.4.bias"
+    ]
+  },
+  "initial_state_sha256": "21221ca72f06d86d9d4e04f38a5315719fb7a0bf032ab4d645b5b1a727c4be3b",
+  "state_sha256": "1db765b00e2899249f6c2c5e14c39473279f7de9521d2292d4ee9b6a7817fbf8",
+  "optimizer": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": false,
+    "capturable": false,
+    "differentiable": false,
+    "fused": false,
+    "decoupled_weight_decay": true
+  },
+  "effective_batch_size": 1024,
+  "microbatch_size": 1024,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "gradient_clip_norm": 1.0,
+  "gradient_norm_accumulation_dtype": "float64",
+  "peak_cuda_allocated_bytes": 69435904,
+  "peak_cuda_reserved_bytes": 71303168
+}

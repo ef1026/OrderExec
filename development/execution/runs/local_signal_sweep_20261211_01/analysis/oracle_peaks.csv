@@ -1,0 +1,9 @@
+split,scheme,type,selected,gamma,xi_scale,saving_bps,cvar_saving_bps,completion_delta_pp,unfilled_reduction,passes,gate_mean,gate_tail,gate_completion,gate_quantity
+validation,A,mean_best,True,2.0,2.0,0.4994311869914418,1.2745915090685165,-0.0086266390614375,-13300.0,False,True,True,False,False
+validation,A,eligible_best,True,5.0,3.8,0.4811767725169806,1.2985896343249816,0.0,0.0,True,True,True,True,True
+validation,B,mean_best,True,2.0,2.0,0.2622767142455462,1.286496802318636,-0.0086266390614375,-8800.0,False,True,True,False,False
+validation,B,eligible_best,True,6.0,3.6,0.2416406146943357,1.1905178085071793,0.0,0.0,True,True,True,True,True
+evaluation,A,mean_best,True,1.0,1.0,1.128220745810428,3.1974507364139555,-0.0397061743101057,-1759900.0,False,True,True,False,False
+evaluation,A,eligible_best,False,,,,,,,,,,,
+evaluation,B,mean_best,True,2.0,2.0,0.5950971570052439,3.187564413609369,0.0,11200.0,True,True,True,True,True
+evaluation,B,eligible_best,True,2.0,2.0,0.5950971570052439,3.187564413609369,0.0,11200.0,True,True,True,True,True

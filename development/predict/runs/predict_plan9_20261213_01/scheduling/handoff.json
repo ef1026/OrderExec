@@ -1,0 +1,47 @@
+{
+  "adopting": {
+    "models/ETF/F3/P1_s0": 3866400,
+    "models/ETF/F3/P1_s1": 3866401,
+    "models/ETF/F3/P1_s2": 3866402,
+    "models/ETF/F4/P1_s0": 3874613,
+    "models/ETF/F4/P1_s1": 3874614,
+    "models/ETF/F4/P1_s2": 3874615,
+    "models/ETF/F5/P1_s0": 3911033,
+    "models/ETF/F7/P1_s0": 3873285,
+    "models/ETF/F7/P1_s1": 3873287,
+    "models/ETF/F7/P1_s2": 3873288,
+    "models/ETF/F7/P2_s0": 3873293,
+    "models/ETF/F7/P2_s1": 3873294,
+    "models/ETF/F7/P2_s2": 3873297,
+    "models/ETF/F7/P3_s0": 3873298,
+    "models/ETF/F7/P3_s1": 3877111,
+    "models/ETF/F7/P3_s2": 3877113,
+    "models/ETF/F7/P4_s0": 3877115,
+    "models/ETF/F7/P4_s1": 3877116,
+    "models/ETF/F7/P4_s2": 3877118,
+    "models/IM/F3/LSTM_s0": 3873474,
+    "models/IM/F3/LSTM_s1": 3874589,
+    "models/IM/F3/LSTM_s2": 3875778,
+    "models/IM/F3/P1_s1": 3883020,
+    "models/IM/F3/P2_s0": 3912015,
+    "models/IM/F3/P4_s0": 3873475,
+    "models/IM/F3/P4_s1": 3873476,
+    "models/IM/F3/P4_s2": 3873477,
+    "models/IM/F7/LSTM_s0": 3886452,
+    "models/IM/F7/P4_s0": 3886453,
+    "models/IM/F7/P4_s1": 3886456,
+    "models/IM/F7/P4_s2": 3886457
+  },
+  "controller": 3939000,
+  "gpu_limit": 3,
+  "manifest": "4b45a48774cbe5112b4cb8baa36063c9d1af36dbab6faea0a264f7d8a42000ff",
+  "previous": [
+    3723513,
+    3871330
+  ],
+  "ram_gib": [
+    256,
+    384
+  ],
+  "source": "48a0368921fb88ac5b9ad281da832d6d25a99bdbaaa9fa8e9b0e8d82787df61a"
+}

@@ -1,0 +1,7 @@
+test_all_families_negative_results_and_undefined_values_remain (development.predict.tests.test_plan6_report_text.ReportTextTests.test_all_families_negative_results_and_undefined_values_remain) ... ok
+test_table_escapes_embedded_markdown (development.predict.tests.test_plan6_report_text.ReportTextTests.test_table_escapes_embedded_markdown) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
