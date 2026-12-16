@@ -100,7 +100,7 @@ def check_tables(pool, split, sym, table):
 
 def fingerprints():
     paths=[OLD/f'{n}.json' for n in ['manifest','registry','freeze','review.lock','complete','config_snapshot','environment']]
-    paths += [PRED/'manifest.json',PRED/'freeze.json',CSV,Path('plan10.md')]
+    paths += [PRED/'manifest.json',PRED/'freeze.json',CSV,Path('plan/plan10.md')]
     for split in (V,H):
         paths += [OLD/'audit'/split/(s+'.json') for s in ('ETF','IM','receipts','released')]
         paths.append(OLD/'analysis'/split/'complete.json')

@@ -1,8 +1,8 @@
 # 盘口预测模块
 
-第一轮独立预测与 Oracle 实验见 [plan1.md](../../plan1.md)；第二轮全部 λ 的 Ridge／MLP 接入执行器见 [plan2.md](../../plan2.md)。两轮使用独立入口；第二轮只加载冻结模型，不训练。
+第一轮独立预测与 Oracle 实验见 [plan1.md](../../plan/plan1.md)；第二轮全部 λ 的 Ridge／MLP 接入执行器见 [plan2.md](../../plan/plan2.md)。两轮使用独立入口；第二轮只加载冻结模型，不训练。
 
-[实验方案](../../proposal.md)规定两类可训练模型和一类 Oracle 执行对照。Ridge 和 MLP 共用[特征扫描配置](configs/feature_scan.json)，各方法的说明如下。
+[实验方案](../../plan/plan1.md)规定两类可训练模型和一类 Oracle 执行对照。Ridge 和 MLP 共用[特征扫描配置](configs/feature_scan.json)，各方法的说明如下。
 
 - [Ridge](method/ridge/README.md)为每个输入配置拟合六维价格变化。
 - [MLP](method/mlp/README.md)在相同输入上学习非线性和特征交互。
@@ -34,7 +34,7 @@ ETF 支持 E1 至 E6，IM 支持 E3 和 E5。每组登记 `0.0、0.2、0.4、0.6
 3. 用 2025 年上半年的共同有效样本，以六个标准化目标的平均 MSE 选取模型参数并冻结。独立 Oracle 路线使用 2025 年下半年核对预先固定规则，不等待预测模型，也不选择新的执行参数；两条路线分别冻结后在 2026 年做历史留出评价。
 4. 预测按实际期限报告 MSE、MAE、Pearson IC 与相对零变化预测的 MSE 改善。执行在相同父单上报告 `queue` 与 `cross` 口径的 IS、完成率和尾部成本，统计不确定性按交易日成组处理。
 
-容差由 [plan1.md](../../plan1.md) 的训练期检查规则确定，P0 成功后写入配置。六维信号到执行动作的首轮固定规则见 plan1；P0 本身不运行该执行器。
+容差由 [plan1.md](../../plan/plan1.md) 的训练期检查规则确定，P0 成功后写入配置。六维信号到执行动作的首轮固定规则见 plan1；P0 本身不运行该执行器。
 
 ## P0 检查入口
 

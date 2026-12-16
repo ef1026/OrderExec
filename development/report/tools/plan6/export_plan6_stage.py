@@ -161,7 +161,7 @@ def main():
     new_json(output/'provenance.json', {'context': context, 'environment': read(run/'environment.json'),
         'code_manifest': read(run/'code_manifest.json'), 'retention_policy': read(run/'retention/policy.json'),
         'raw_and_legacy_protection': verify_sources(run), 'exporter_sha256': sha(__file__)})
-    shutil.copyfile(root/'plan6.md', output/'plan6_at_delivery.md')
+    shutil.copyfile(root/'plan/plan6.md', output/'plan6_at_delivery.md')
     new_json(output/'export_complete.json', {'passed': True, 'snapshot_sha256': sha(output/'snapshot.json'),
         'verified_tasks': len(tasks), 'model_members': members, 'day_statistics_recomputed': True,
         'exact_paired_populations': True, 'csv_roundtrip_verified': True,

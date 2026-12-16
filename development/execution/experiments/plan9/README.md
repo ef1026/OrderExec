@@ -1,6 +1,6 @@
 # Plan9 运行与恢复
 
-实验口径见 [Plan9](../../../../plan9.md) 和 [全量并行方案](../../../../plan9_run.md)。从项目根目录运行。执行训练只用 queue，验证、复核分别模拟 queue 和 cross。E0 普通 TWAP 为唯一执行基线。
+实验口径见 [Plan9](../../../../plan/plan9.md) 和 [全量并行方案](../../../../plan/plan9_run.md)。从项目根目录运行。执行训练只用 queue，验证、复核分别模拟 queue 和 cross。E0 普通 TWAP 为唯一执行基线。
 
 ## 分区与程序
 

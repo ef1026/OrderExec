@@ -6,6 +6,6 @@
 
 [图表](figures/) · [数据表](tables/)
 
-[研究方案](../../../plan9.md) · [相关程序](../../execution/experiments/plan9/)
+[研究方案](../../../plan/plan9.md) · [相关程序](../../execution/experiments/plan9/)
 
 [全部报告](../README.md)

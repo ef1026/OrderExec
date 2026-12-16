@@ -33,7 +33,7 @@ def main():
     keys={t['task_id'] for t in core}
     folder=RUN/'scopes/core162_01'
     folder.mkdir(parents=True,exist_ok=False)
-    shutil.copy2(ROOT/'plan6.md',folder/'plan6_before_scope_change.md')
+    shutil.copy2(ROOT/'plan/plan6.md',folder/'plan6_before_scope_change.md')
     new_json(folder/'registry.json',core)
     new_json(folder/'excluded_registry.json',[dict(t,scope_status='not_requested_after_user_scope_change') for t in tasks if t['task_id'] not in keys])
     parent,controller=identity(744913),identity(2829602)

@@ -67,7 +67,7 @@ def freeze(root, cache_run, output, preflight):
     admission = json.loads(Path(preflight).read_text())
     if not admission.get("passed") or not admission.get("measured_capacity") or not admission.get("preprocessing_decision_resolved"):
         raise ValueError("formal freeze requires measured capacity and a resolved preprocessing decision")
-    if admission["plan_sha256"] != digest(root/"plan6.md"):
+    if admission["plan_sha256"] != digest(root/"plan/plan6.md"):
         raise ValueError("capacity admission refers to another plan")
     output.mkdir(parents=True, exist_ok=False)
     tasks = registrations()
@@ -98,7 +98,7 @@ def freeze(root, cache_run, output, preflight):
     json_new(output/"registry.json", tasks)
     json_new(output/"registry_counts.json", verify_registry(tasks))
     json_new(output/"scheduling/admission.json", admission)
-    shutil.copy2(root/"plan6.md", output/"plan6_snapshot.md")
+    shutil.copy2(root/"plan/plan6.md", output/"plan6_snapshot.md")
     shutil.copy2(cache_run/"audit/environment_01.json", output/"environment.json")
     shutil.copy2(cache_run/"audit/data_01/complete.json", output/"data_manifest.json")
     shutil.copy2(cache_run/"audit/data_01/days.jsonl", output/"data_days.jsonl")

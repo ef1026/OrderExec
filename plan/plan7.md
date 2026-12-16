@@ -22,8 +22,8 @@ E0—E8 是执行器编号。预测输入组一律写作 `input_group=E3`，不�
 
 ### 1.1 选择依据
 
-- [第四轮候选表](development/execution/runs/joint_signal_sweep_20261206_01/analysis/selected_summary.csv) 中，IM B 一档 E3 Ridge 的有效优化有 256,388 次，累计目标偏离当时可行 TWAP 的只有 18 次。三种子 MLP 平均 18,500 次。IM 的关键验证是小信号能否改变一手决策，以及改变后是否真的降低成本。目标变化率本身不作为优化目标。
-- ETF B E3 Ridge 有 232,229 / 278,872 次目标变化。[第四轮](development/report/report4.md) 的历史均值节省为 0.0625 bp，[第五轮](development/execution/runs/local_signal_sweep_20261211_01/analysis/selected_summary.csv) 相应候选为 0.0495 bp，但 CVaR95 节省由 1.4430 增至 1.9094 bp。两套都保留。旧结果只作复现锚点，正式差值须重新在同一批父单上配对。
+- [第四轮候选表](../development/execution/runs/joint_signal_sweep_20261206_01/analysis/selected_summary.csv) 中，IM B 一档 E3 Ridge 的有效优化有 256,388 次，累计目标偏离当时可行 TWAP 的只有 18 次。三种子 MLP 平均 18,500 次。IM 的关键验证是小信号能否改变一手决策，以及改变后是否真的降低成本。目标变化率本身不作为优化目标。
+- ETF B E3 Ridge 有 232,229 / 278,872 次目标变化。[第四轮](../development/report/report4.md) 的历史均值节省为 0.0625 bp，[第五轮](../development/execution/runs/local_signal_sweep_20261211_01/analysis/selected_summary.csv) 相应候选为 0.0495 bp，但 CVaR95 节省由 1.4430 增至 1.9094 bp。两套都保留。旧结果只作复现锚点，正式差值须重新在同一批父单上配对。
 - 参照 [plan2 §4、§6–7](plan2.md) 的因果性与统计、[plan4 §2、§4、§10](plan4.md) 的短窗口与撮合、[plan5 §5–7](plan5.md) 的质量约束、[plan6 §1、§10、§21](plan6.md) 的预测隔离和权重留存。第二轮 120 秒结果不进入本轮数值对照。
 
 ## 2. 并行开发合同与文件归属
@@ -56,8 +56,8 @@ provider.get(ts_ns, horizon_seconds, deadline_ns) -> (ticks, reason, matched_ns)
 choose_target(state, scheduled, now) -> (target_quantity, diagnostics)
 ```
 
-- 复用 [ModelSignals.get](development/predict/method/signal_twap/provider.py) 的精确时点查询。公共代码按六期限逐项取值，返回原始 ticks、因果掩码和原因。模型的 `matched_ns` 始终为 −1。算法取到的是本时刻的只读数值，不能访问完整日缓存、未来时间戳或标签。Oracle 使用 [独立适配器](development/execution/signals.py)。
-- [ScheduledIOC](development/execution/method/signal_twap/executor.py) 在 `observe` 的每个新窗口首个有效双边快照更新一次目标，即使有在途订单也会观察。`decide` 只在无活动子单时调用。普通阶段按目标缺口逐快照重试对手一档 IOC。**一个窗口目标可以对应多次发单**。动作 0 要返回已成交量，不沿用前一窗口尚未完成的目标。E7 另见 §10。
+- 复用 [ModelSignals.get](../development/predict/method/signal_twap/provider.py) 的精确时点查询。公共代码按六期限逐项取值，返回原始 ticks、因果掩码和原因。模型的 `matched_ns` 始终为 −1。算法取到的是本时刻的只读数值，不能访问完整日缓存、未来时间戳或标签。Oracle 使用 [独立适配器](../development/execution/signals.py)。
+- [ScheduledIOC](../development/execution/method/signal_twap/executor.py) 在 `observe` 的每个新窗口首个有效双边快照更新一次目标，即使有在途订单也会观察。`decide` 只在无活动子单时调用。普通阶段按目标缺口逐快照重试对手一档 IOC。**一个窗口目标可以对应多次发单**。动作 0 要返回已成交量，不沿用前一窗口尚未完成的目标。E7 另见 §10。
 - 公共记录分为窗口目标、下单、实际成交三个层级。窗口记录至少有父单键、时间、窗口、剩余量、已成交、可行 TWAP、掩码、信号、预测来源、连续解、最终目标、动作原因、求解耗时。订单状态及成交从模拟器结束结果读取，严禁当作当前策略输入。
 
 ## 3. 数据、信号与回放合同
@@ -86,7 +86,7 @@ choose_target(state, scheduled, now) -> (target_quantity, diagnostics)
 | IM | 5 / 1 / 5 | 0.2 | 一档 | 1,2,4,8,16,32 | 32 / 2 / 4 秒 |
 | ETF | 1,000,000 / 100 / 1,000,000 | 0.001 | 五档 | 3,6,12,24,48,96 | 96 / 6 / 12 秒 |
 
-首批仅 B。两品种都是 16 个名义窗口，前 14 个可更新，末 2 个固定收尾。A 周期、其他输入组和新信号源留给单独扩展。沿用 [evaluate.py](evaluate.py) 的 `load_day → build → simulate → measure`，每 5 分钟、跳过开盘 5 分钟、双方向。名义起点 t₀，截止 D=t₀+T，实际到达不顺延。报撤延迟各 500ms，在达到延迟后的首条快照处理。ETF 约 3 秒快照，不能按 500ms 连续成交。单活动或在途子单，收尾按原最深可见对手价 sweep，撤单未生效前不能绕过旧单。
+首批仅 B。两品种都是 16 个名义窗口，前 14 个可更新，末 2 个固定收尾。A 周期、其他输入组和新信号源留给单独扩展。沿用 [evaluate.py](../evaluate.py) 的 `load_day → build → simulate → measure`，每 5 分钟、跳过开盘 5 分钟、双方向。名义起点 t₀，截止 D=t₀+T，实际到达不顺延。报撤延迟各 500ms，在达到延迟后的首条快照处理。ETF 约 3 秒快照，不能按 500ms 连续成交。单活动或在途子单，收尾按原最深可见对手价 sweep，撤单未生效前不能绕过旧单。
 
 每个策略、父单、撮合独立初始化。保护原显示量消耗、队列、成交和截止估值语义。未成交量按最后有效对手价估值，不能计为完成。历史回放缺少内生冲击，规模惩罚是策略假设。queue、cross 分别实跑，纯 IOC 要求动作与成本一致，存在 GTC 的 E7 分开解释。
 
@@ -320,7 +320,7 @@ loss  = −mean(min(ratio·A, clip(ratio,0.8,1.2)·A))
 
 | 研究线 | 理论依据 | 可参考的公开实现及用途 |
 |---|---|---|
-| E1、E5、E6 | [McAuliffe 等，Model Predictive Control For Trade Execution，§2–4](https://arxiv.org/abs/2603.28898)，[项目存档](development/wiki/2026_mcauliffe_model_predictive_control_for_trade_execution_arxiv_2603.28898v1.pdf) | [CVXPortfolio 多期示例](https://github.com/cvxgrp/cvxportfolio/blob/master/examples/multiperiod_tcost.py) 借鉴滚动规划，[策略价值评估](https://github.com/dennybritz/reinforcement-learning/blob/master/DP/Policy%20Evaluation%20Solution.ipynb) 借鉴固定策略续值。两者均非该论文官方复现 |
+| E1、E5、E6 | [McAuliffe 等，Model Predictive Control For Trade Execution，§2–4](https://arxiv.org/abs/2603.28898)，[项目存档](../development/wiki/2026_mcauliffe_model_predictive_control_for_trade_execution_arxiv_2603.28898v1.pdf) | [CVXPortfolio 多期示例](https://github.com/cvxgrp/cvxportfolio/blob/master/examples/multiperiod_tcost.py) 借鉴滚动规划，[策略价值评估](https://github.com/dennybritz/reinforcement-learning/blob/master/DP/Policy%20Evaluation%20Solution.ipynb) 借鉴固定策略续值。两者均非该论文官方复现 |
 | E2 | [Lehalle 与 Neuman，Incorporating Signals into Optimal Trading](https://arxiv.org/abs/1704.00847) | Jaimungal 的 [冲击模型](https://gist.github.com/sebjai/f87146f994cd5a115b123613ac5bece8) 与 [短期预测](https://gist.github.com/sebjai/efbf9a8bad51e2ba4a91f1c9361ded08) |
 | E3 | [Yam 与 Zhou，Optimal Liquidation of Child Limit Orders](https://research.cuhk.edu.hk/en/publications/optimal-liquidation-of-child-limit-orders-2/) | [Longstaff–Schwartz](https://github.com/luphord/longstaff_schwartz) 仅借鉴回归估计继续价值，原例为期权 |
 | E4 | [Bertsimas 与 Lo，Optimal Control of Execution Costs](https://www.sciencedirect.com/science/article/pii/S1386418197000128) | [PyMDPtoolbox 的 FiniteHorizon](https://github.com/sawcordwell/pymdptoolbox/blob/master/src/mdptoolbox/mdp.py) 借鉴有限时域反向递推 |

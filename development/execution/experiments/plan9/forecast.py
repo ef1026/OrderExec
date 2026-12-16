@@ -28,7 +28,7 @@ GIB = 2**30
 
 
 def source_files():
-    files = [Path('plan9.md'), Path('plan9_run.md'), Path(__file__).relative_to(Path.cwd())]
+    files = [Path('plan/plan9.md'), Path('plan/plan9_run.md'), Path(__file__).relative_to(Path.cwd())]
     files += [Path('development/execution')/s for s in
               ('experiments/plan9/registry.py','common/partitions.py','common/plan8_registry.py')]
     for path in (BASE/'common',BASE/'method'):

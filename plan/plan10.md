@@ -1,6 +1,6 @@
 # 第十轮研究计划｜预测与执行组合的过拟合检验
 
-**状态**　2026-12-14 制定方案，尚未启动实验。本轮以 [第九轮报告](development/report/report9.md) 展示的固定规则和 425 日训练策略为研究对象。冻结预测与执行两层模型，只补回放缺失的成绩。基线始终为普通 TWAP。
+**状态**　2026-12-14 制定方案，尚未启动实验。本轮以 [第九轮报告](../development/report/report9.md) 展示的固定规则和 425 日训练策略为研究对象。冻结预测与执行两层模型，只补回放缺失的成绩。基线始终为普通 TWAP。
 
 **研究问题**　在一半交易日中选出的成本最优组合，换到另一半交易日后，有多大比例落到候选的后半区？加入尾部风险和成交质量约束后，有多大比例仍能通过全部要求？
 
@@ -13,7 +13,7 @@
 
 ## 1. 时间边界与数据来源
 
-遵循 [Plan9 第 1、2、5 节](plan9.md) 和 [项目规则](AGENTS.md)。已逐品种核对[日期清单](development/execution/runs/execution_plan9_20261213_02/manifest.json)，日期含首尾，按实际交易日计数。
+遵循 [Plan9 第 1、2、5 节](plan9.md) 和 [项目规则](../AGENTS.md)。已逐品种核对[日期清单](../development/execution/runs/execution_plan9_20261213_02/manifest.json)，日期含首尾，按实际交易日计数。
 
 | 阶段 | 日历区间 | ETF | 股指期货 IM | 本轮用途 |
 |---|---|---:|---:|---|
@@ -30,10 +30,10 @@
 
 | 来源 | 复用方式 |
 |---|---|
-| [预测冻结清单](development/predict/runs/predict_plan9_20261213_01/freeze.json) | 按哈希引用服务器上的评价期模型、变换器和选择表。已有合规信号直接复用，缺失时按日推理 |
-| [执行冻结清单](development/execution/runs/execution_plan9_20261213_02/freeze.json)、[策略登记](development/execution/runs/execution_plan9_20261213_02/registry.json)、[复核锁](development/execution/runs/execution_plan9_20261213_02/review.lock.json) | 只读加载对应执行权重、参数、标准化器、种子及父单，逐一验签 |
-| [两期组合明细](development/report/report9_data/report9_combinations_execution_plan9_20261213_02.csv) 与运行目录的两期 analysis | 核对候选身份及整期结果。最终数值以未舍入的逐种子统计为准 |
-| [验证期释放回执](development/execution/runs/execution_plan9_20261213_02/audit/execution_validation/released.json)、[历史复核期释放回执](development/execution/runs/execution_plan9_20261213_02/audit/historical_test/released.json) | 旧临时结果分别涉及 9,300 和 33,945 个分区，已释放。回执仅用于校验，不能还原逐笔成绩 |
+| [预测冻结清单](../development/predict/runs/predict_plan9_20261213_01/freeze.json) | 按哈希引用服务器上的评价期模型、变换器和选择表。已有合规信号直接复用，缺失时按日推理 |
+| [执行冻结清单](../development/execution/runs/execution_plan9_20261213_02/freeze.json)、[策略登记](../development/execution/runs/execution_plan9_20261213_02/registry.json)、[复核锁](../development/execution/runs/execution_plan9_20261213_02/review.lock.json) | 只读加载对应执行权重、参数、标准化器、种子及父单，逐一验签 |
+| [两期组合明细](../development/report/report9_data/report9_combinations_execution_plan9_20261213_02.csv) 与运行目录的两期 analysis | 核对候选身份及整期结果。最终数值以未舍入的逐种子统计为准 |
+| [验证期释放回执](../development/execution/runs/execution_plan9_20261213_02/audit/execution_validation/released.json)、[历史复核期释放回执](../development/execution/runs/execution_plan9_20261213_02/audit/historical_test/released.json) | 旧临时结果分别涉及 9,300 和 33,945 个分区，已释放。回执仅用于校验，不能还原逐笔成绩 |
 
 原有整期均值、分位数与 bootstrap 抽样权重无法重建任意日期子集。先查找同指纹、同父单、同策略的完整结果，存在则直接复用。其余只补缺失部分。权重缺失或指纹不一致时优先查找同版本归档，无法恢复则标明阻塞，禁止静默缩小候选池或自动重训。
 
@@ -108,7 +108,7 @@ $$
 
 ### 4.2 含 CVaR95 的质量约束选优
 
-沿用 [Plan9 合格判定](development/execution/experiments/plan9/analysis.py)。在选择侧，每个种子及每种撮合必须同时满足以下条件。
+沿用 [Plan9 合格判定](../development/execution/experiments/plan9/analysis.py)。在选择侧，每个种子及每种撮合必须同时满足以下条件。
 
 1. 相对普通 TWAP 的平均节省大于 1e−10 bp。
 2. CVaR95 不高于基线加 1e−10 bp。

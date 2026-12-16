@@ -6,6 +6,6 @@ AU、AG 使用独立训练日历。下列报告是主项目阅读入口，生成
 
 [图表](figures/) · [数据表](tables/)
 
-[研究方案](../../full_model_ood/plan11.md) · [相关程序](../../full_model_ood/development/report/)
+[研究方案](../../../plan/plan11.md) · [相关程序](../../full_model_ood/development/report/)
 
 [全部报告](../README.md)

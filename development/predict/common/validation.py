@@ -89,7 +89,7 @@ def formal_guard(root, run_id):
     assert smoke_pass["passed"] and smoke_pass["code_sha256"] == code_hashes(root)
     assert smoke_pass["config_fingerprint"] == config_fingerprint(root, run_id)
     initial = read_json(out/"code_manifest.json")
-    for name in ("algos.py", "evaluate.py", "requirements.txt", "proposal.md"):
+    for name in ("algos.py", "evaluate.py", "requirements.txt", "plan/plan1.md"):
         assert sha(Path(root)/name) == initial[name], f"protected file changed: {name}"
     evidence = {"code_sha256": code_hashes(root), "config_fingerprint": config_fingerprint(root, run_id),
                 "data_manifest_sha256": sha(out/"data_manifest.json"), "smoke_pass_sha256": sha(out/"smoke_pass.json")}

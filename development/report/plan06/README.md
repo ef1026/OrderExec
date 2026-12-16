@@ -4,6 +4,6 @@
 
 [阶段阅读版](../report6_stage.md) · [固定交付版](stage6_delivery_01/report6_stage.md) · [参数说明](stage6_delivery_01/parameters.md) · [交付结果](stage6_delivery_01/results/) · [阅读版附件](stage6_readable_01/)
 
-[研究方案](../../../plan6.md) · [相关程序](../tools/plan6/)
+[研究方案](../../../plan/plan6.md) · [相关程序](../tools/plan6/)
 
 [全部报告](../README.md)

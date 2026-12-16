@@ -28,7 +28,7 @@ def freeze(run):
     root = ROOT/"development/execution"
     out = root/"runs"/run
     config = json.loads((root/"configs/signal_twap.json").read_text())
-    sources = [ROOT/"algos.py", ROOT/"evaluate.py", ROOT/"proposal2.md",
+    sources = [ROOT/"algos.py", ROOT/"evaluate.py",
                ROOT/"development/predict/common/market.py", ROOT/"development/predict/common/labels.py",
                ROOT/config["alignment_policy"], root/"README.md", root/"requirements.txt", root/"configs/signal_twap.json"]
     sources += [p for p in root.rglob("*.py") if "runs" not in p.relative_to(root).parts]

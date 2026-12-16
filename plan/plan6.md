@@ -1004,11 +1004,11 @@ development/report/figures/report6_<metric>_<RUN_ID>.*
 
 项目依据：
 
-- [AGENTS.md](AGENTS.md)：范围保护、自主排障、验收。
+- [AGENTS.md](../AGENTS.md)：范围保护、自主排障、验收。
 - [plan1.md](plan1.md)、[plan2.md](plan2.md)：源模型、特征、标签、因果接口和历史结果边界。
 - [plan5.md](plan5.md)：独立执行研究，保持只读。
-- [原训练配置](development/predict/configs/first_round_training.json)、[原特征配置](development/predict/configs/feature_scan.json)。
-- [特征实现](development/predict/common/features.py)、[标签实现](development/predict/common/labels.py)、[原MLP](development/predict/method/mlp/model.py)。
+- [原训练配置](../development/predict/configs/first_round_training.json)、[原特征配置](../development/predict/configs/feature_scan.json)。
+- [特征实现](../development/predict/common/features.py)、[标签实现](../development/predict/common/labels.py)、[原MLP](../development/predict/method/mlp/model.py)。
 
 官方文档用于核对实现能力，不证明本项目超参数最优：
 

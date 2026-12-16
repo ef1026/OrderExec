@@ -105,7 +105,7 @@ def freeze(run):
     dependencies += [n for n in old['sources'] if n.startswith('development/predict/') and n.endswith('.py')]
     for n in dependencies: assert sha(ROOT/n)==old['sources'][n], n
     files = [ROOT/n for n in dependencies]
-    files += [ROOT/'plan4.md', ROOT/'development/execution/experiment.py',
+    files += [ROOT/'plan/plan4.md', ROOT/'development/execution/experiment.py',
               ROOT/'development/execution/model_run.py', *sorted((ROOT/'development/execution').glob('sweep*.py')),
               *sorted((ROOT/'development/execution/tests').glob('*.py'))]
     sources = {str(p.relative_to(ROOT)):sha(p) for p in files}

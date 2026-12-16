@@ -301,7 +301,7 @@ def main():
 
 **开发期为 {gooddev}/20 个选择单位选出了合格参数，其中 {robust} 个具有完整合格邻域。冻结后进入历史复核，模型的 {len(chosen)}/16 个单位有候选，{len(passing)} 个单位仍全部通过四项要求。** 未选出的配置保留为空，不用复核期赢家替补。
 
-本轮复用 **4 个 Ridge＋12 个 MLP**，没有重新训练。模型 1568 组、Oracle 196 组、TWAP 4 组；两期、两种独立撮合共 **7072 个组合、112,176,064 次父单模拟**。运行编号 `{run}`；完整方案见 [plan4.md](../../plan4.md)，此前报告保留在 [report3.md](report3.md)。
+本轮复用 **4 个 Ridge＋12 个 MLP**，没有重新训练。模型 1568 组、Oracle 196 组、TWAP 4 组；两期、两种独立撮合共 **7072 个组合、112,176,064 次父单模拟**。运行编号 `{run}`；完整方案见 [plan4.md](../../plan/plan4.md)，此前报告保留在 [report3.md](report3.md)。
 
 {chr(10).join('- '+s for s in interpretation)}
 

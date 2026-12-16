@@ -230,7 +230,7 @@ def main():
     lines.append(f'[完整参数图册](figures/{index.name})')
     replay=read(out/'replay_complete.json')
     lines+=['',f'运行 `{run}`：4052 策略、16208 组合；实际新增回放 {replay["independent_simulations"]:,} 父单行，引用 {replay["referenced_parent_rows"]:,} 行，样本复现另计。8 个冻结模型、零训练；旧结果及 report1—4 保留。',
-      f'[方案](../../plan5.md) · [独立审计]({rel}independent_audit.json) · [回放验收]({rel}replay_complete.json)。']
+      f'[方案](../../plan/plan5.md) · [独立审计]({rel}independent_audit.json) · [回放验收]({rel}replay_complete.json)。']
     report=folder/'report5.md';report.write_text('\n'.join(lines)+'\n')
     for link in re.findall(r'\]\(([^)]+)\)',report.read_text()):assert (report.parent/link).exists(),link
     dump(out/'report_delivery.json',dict(report_sha256=sha(report),script_sha256=sha(Path(__file__)),figures=figures,

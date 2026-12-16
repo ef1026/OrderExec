@@ -1,6 +1,6 @@
 # E4 · Discrete DP
 
-[第八轮 §6–7](../../../plan8.md#7-e4im-离散拟合动态规划) 的 IM 离散动态规划已实现。只用于 IM B 的五手父单。训练和回放由轮次入口分区调度。
+[第八轮 §6–7](../../../plan/plan8.md#7-e4im-离散拟合动态规划) 的 IM 离散动态规划已实现。只用于 IM B 的五手父单。训练和回放由轮次入口分区调度。
 
 - `fit.collect(cases, folder)` 只接收 execution_fit。每个父单在原 queue 模拟器独立探索四次，随机流由种子 0、父单键、轨迹号派生。每槽等概率选可行 TWAP 欠量或 0…R 均匀抽样。该步骤不读取预测。
 - `transitions.parquet` 是 E3、E4 共用的只读表。按原行序用 `next_index` 指向下一真实观察，−1 表示终止。每段包含右端时点成交，成本 `g` 和探索后缀成本 `suffix` 单位均为每单位父单 ticks。末段含真实收尾和未成交估值。`trajectories.parquet` 和 `exploration.json` 保留与原 IS 的核账结果。没有普通更新的父单只进入核账。

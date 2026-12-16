@@ -156,7 +156,7 @@ Transformer 在三个折相对 Ridge 分别改善 **1.06%、1.33%、1.64%**，�
 
 完整结果保留：[全部三折配置](stage6_delivery_01/results/complete_three_fold.csv) · [共同两折比较](stage6_delivery_01/results/common_fold_1_2.csv) · [全部逐期限误差](stage6_delivery_01/results/horizon_errors.csv) · [分位数结果](stage6_delivery_01/results/quantile_results.json) · [原详细报告](stage6_delivery_01/report6_stage.md)。
 
-参数没有省略：[各层、Dropout、有效权重衰减与输入特征](stage6_delivery_01/parameters.md) · [1,692个训练成员的完整参数／曲线／预处理](stage6_delivery_01/results/model_parameters.jsonl) · [实验方案](../../plan6.md)。普通 MLP-A 的 Dropout 为0；AdamW 的实际权重组衰减为1e-4，bias／LayerNorm为0，不将保存的优化器默认值当作有效分组值。
+参数没有省略：[各层、Dropout、有效权重衰减与输入特征](stage6_delivery_01/parameters.md) · [1,692个训练成员的完整参数／曲线／预处理](stage6_delivery_01/results/model_parameters.jsonl) · [实验方案](../../plan/plan6.md)。普通 MLP-A 的 Dropout 为0；AdamW 的实际权重组衰减为1e-4，bias／LayerNorm为0，不将保存的优化器默认值当作有效分组值。
 
 本报告仅重组已核验结果与图表，不更改原实验产物。统计快照为 **2026年12月12日23:22（UTC+8）**；服务器复查仍为161/162组，未完成的随机森林和后续计算不作为本次交付前置条件。[原交付核验](stage6_delivery_01/delivery_complete.json) · [独立数值复核](stage6_delivery_01/independent_numeric_audit.json)。
 '''

@@ -6,4 +6,4 @@ IM 枚举全部可行手数，ETF 对零、TWAP 欠量、标准片倍数与剩�
 
 在项目根目录运行 `python -m unittest discover -s development/execution/rollout/tests`，核对候选、与 E0/E5 的代理成本关系、部分成交和未来扰动。
 
-[第八轮方案 §9](../../../plan8.md) · [执行方法目录](../../../plan8.md#2-并行开发合同与文件归属)
+[第八轮方案 §9](../../../plan/plan8.md) · [执行方法目录](../../../plan/plan8.md#2-并行开发合同与文件归属)

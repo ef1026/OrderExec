@@ -77,7 +77,7 @@ def main():
             'allowed_stages': ['inner_fit', 'outer_refit'],
             'source_sha256': {str(p.relative_to(run)): sha(p) for p in operational.iterdir()},
             'probe': str(probe/'complete.json'), 'probe_sha256': sha(probe/'complete.json'),
-            'plan6_sha256_at_activation': sha(root/'plan6.md'),
+            'plan6_sha256_at_activation': sha(root/'plan/plan6.md'),
             'scientific_code_hash': read(run/'context.json')['code_hash'],
             'scope': 'Completed, exited development candidates only. Final weights remain protected.',
             'recovery_entrypoint': str(operational/'run_with_retention.py'),

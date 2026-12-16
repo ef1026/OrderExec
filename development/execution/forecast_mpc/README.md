@@ -8,4 +8,4 @@
 
 在项目根目录运行 `python -m unittest discover -s development/execution/forecast_mpc/tests`，核对小维度活跃集穷举、Full/Short、迟到、临界取整和期限屏蔽。
 
-[第八轮方案 §8](../../../plan8.md) · [执行方法目录](../../../plan8.md#2-并行开发合同与文件归属)
+[第八轮方案 §8](../../../plan/plan8.md) · [执行方法目录](../../../plan/plan8.md#2-并行开发合同与文件归属)

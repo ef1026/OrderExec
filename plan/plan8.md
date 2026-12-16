@@ -1,6 +1,6 @@
 # 第八轮研究方案｜用 Oracle、验证集选定的 MLP 与 Ridge 比较订单执行方法
 
-**当前交付包含研究计划和执行方法目录整理。** 本文承接 [plan7.md](plan7.md)，独立给出实施所需的模型、训练、执行、回放和验收定义。执行文件归属以本文 §2 和 [AGENTS.md](AGENTS.md) 为准。没有改动算法、启动训练或回测。新增执行超参数均为预登记设计，历史模型与参数按来源单独标注。
+**当前交付包含研究计划和执行方法目录整理。** 本文承接 [plan7.md](plan7.md)，独立给出实施所需的模型、训练、执行、回放和验收定义。执行文件归属以本文 §2 和 [AGENTS.md](../AGENTS.md) 为准。没有改动算法、启动训练或回测。新增执行超参数均为预登记设计，历史模型与参数按来源单独标注。
 
 **主实验**　在每个方法适用的品种上，完整运行 Oracle、Ridge 和 MLP 三类信号。IM 用 E5，ETF 用 E6。历史选参依据是 2025 上半年最低六期限标准化预测误差。保留原 E3 输入、原执行参数的独立历史对照。全篇 E0—E8 表示执行器，输入组另用 input_group 标识。
 
@@ -31,8 +31,8 @@
 
 ### 1.1 选择依据
 
-- [第四轮候选表](development/execution/runs/joint_signal_sweep_20261206_01/analysis/selected_summary.csv) 中，IM B 一档 E3 Ridge 的有效优化有 256,388 次，累计目标偏离当时可行 TWAP 的只有 18 次。三种子 MLP 平均 18,500 次。IM 的关键验证是小信号能否改变一手决策，以及改变后是否真的降低成本。目标变化率本身不作为优化目标。
-- ETF B E3 Ridge 有 232,229 / 278,872 次目标变化。[第四轮](development/report/report4.md) 的历史均值节省为 0.0625 bp，[第五轮](development/execution/runs/local_signal_sweep_20261211_01/analysis/selected_summary.csv) 相应候选为 0.0495 bp，但 CVaR95 节省由 1.4430 增至 1.9094 bp。两套都保留。旧结果只作复现锚点，正式差值须重新在同一批父单上配对。
+- [第四轮候选表](../development/execution/runs/joint_signal_sweep_20261206_01/analysis/selected_summary.csv) 中，IM B 一档 E3 Ridge 的有效优化有 256,388 次，累计目标偏离当时可行 TWAP 的只有 18 次。三种子 MLP 平均 18,500 次。IM 的关键验证是小信号能否改变一手决策，以及改变后是否真的降低成本。目标变化率本身不作为优化目标。
+- ETF B E3 Ridge 有 232,229 / 278,872 次目标变化。[第四轮](../development/report/report4.md) 的历史均值节省为 0.0625 bp，[第五轮](../development/execution/runs/local_signal_sweep_20261211_01/analysis/selected_summary.csv) 相应候选为 0.0495 bp，但 CVaR95 节省由 1.4430 增至 1.9094 bp。两套都保留。旧结果只作复现锚点，正式差值须重新在同一批父单上配对。
 - 参照 [plan2 §4、§6–7](plan2.md) 的因果性与统计、[plan4 §2、§4、§10](plan4.md) 的短窗口与撮合、[plan5 §5–7](plan5.md) 的质量约束、[plan6 §1、§10、§21](plan6.md) 的预测隔离和权重留存。第二轮 120 秒结果不进入本轮数值对照。
 
 ## 2. 并行开发合同与文件归属
@@ -41,15 +41,15 @@
 
 | 编号 | 方法目录 | 品种 | 状态与职责 |
 |---|---|---|---|
-| E0 | [twap/](development/execution/twap/README.md) | IM、ETF | 已有。按名义窗口给出累计目标，不读取任何预测。 |
-| E1 | [signal_twap/](development/execution/signal_twap/README.md) | IM、ETF | 已有。用单期限价格信号修正累计目标，普通阶段发送对手一档 IOC。 |
-| E2 | [alpha_ac/](development/execution/alpha_ac/README.md) | IM、ETF | 待实现。依据预测漂移、交易规模与库存风险规划剩余量，仅输出首步目标。 |
-| E3 | [optimal_stopping/](development/execution/optimal_stopping/README.md) | IM | 待实现。按剩余手数和等待价值，在等待与尝试一手之间选择。 |
-| E4 | [discrete_dp/](development/execution/discrete_dp/README.md) | IM | 待实现。按真实成交递推续值，从 0 到剩余手数枚举新增目标。 |
-| E5 | [forecast_mpc/](development/execution/forecast_mpc/README.md) | ETF | 待实现。用当前多期限价格曲线规划后续窗口，每次只发首步。 |
-| E6 | [rollout/](development/execution/rollout/README.md) | IM、ETF | 待实现。枚举当前新增量，按匹配 TWAP 推算后续计划，选择总代价最低的首步。 |
-| E7 | [maker_taker/](development/execution/maker_taker/README.md) | IM、ETF | 待实现。固定匹配 TWAP 数量目标，按路由成本选择 WAIT、MAKE 或 TAKE。 |
-| E8 | [signal_rl/](development/execution/signal_rl/README.md) | IM、ETF | 待实现。将冻结预测和父单状态输入离散 PPO，输出本窗口新增目标。 |
+| E0 | [twap/](../development/execution/twap/README.md) | IM、ETF | 已有。按名义窗口给出累计目标，不读取任何预测。 |
+| E1 | [signal_twap/](../development/execution/signal_twap/README.md) | IM、ETF | 已有。用单期限价格信号修正累计目标，普通阶段发送对手一档 IOC。 |
+| E2 | [alpha_ac/](../development/execution/alpha_ac/README.md) | IM、ETF | 待实现。依据预测漂移、交易规模与库存风险规划剩余量，仅输出首步目标。 |
+| E3 | [optimal_stopping/](../development/execution/optimal_stopping/README.md) | IM | 待实现。按剩余手数和等待价值，在等待与尝试一手之间选择。 |
+| E4 | [discrete_dp/](../development/execution/discrete_dp/README.md) | IM | 待实现。按真实成交递推续值，从 0 到剩余手数枚举新增目标。 |
+| E5 | [forecast_mpc/](../development/execution/forecast_mpc/README.md) | ETF | 待实现。用当前多期限价格曲线规划后续窗口，每次只发首步。 |
+| E6 | [rollout/](../development/execution/rollout/README.md) | IM、ETF | 待实现。枚举当前新增量，按匹配 TWAP 推算后续计划，选择总代价最低的首步。 |
+| E7 | [maker_taker/](../development/execution/maker_taker/README.md) | IM、ETF | 待实现。固定匹配 TWAP 数量目标，按路由成本选择 WAIT、MAKE 或 TAKE。 |
+| E8 | [signal_rl/](../development/execution/signal_rl/README.md) | IM、ETF | 待实现。将冻结预测和父单状态输入离散 PPO，输出本窗口新增目标。 |
 
 每条线独占本方法目录。方法说明必须写明实施状态、输入、输出、对应章节和验收方式。方法私有文件按需创建，禁止空实现占位。同一方法的 IM/ETF、A/B、Oracle/Ridge/MLP、Full/Short、置零与不同种子只在登记表中展开。方法参数若有独立配置，轮次总配置引用该文件并登记哈希，最终展开到 `config_snapshot.json`，禁止手工维护两套相同默认值。
 
@@ -89,8 +89,8 @@ provider.get(ts_ns, horizon_seconds, deadline_ns) -> (ticks, reason, matched_ns)
 choose_target(state, scheduled, now) -> (target_quantity, diagnostics)
 ```
 
-- 复用 [ModelSignals.get](development/predict/method/signal_twap/provider.py) 的精确时点查询。公共代码按六期限逐项取值，返回原始 ticks、因果掩码和原因。模型的 `matched_ns` 始终为 −1。算法取到的是本时刻的只读数值，不能访问完整日缓存、未来时间戳或标签。主 Oracle 按 §3.2.3 独立生成，[原一档适配器](development/execution/signals.py) 只用于历史复现。
-- [ScheduledIOC](development/execution/signal_twap/executor.py) 在 `observe` 的每个新窗口首个有效双边快照更新一次目标，即使有在途订单也会观察。`decide` 只在无活动子单时调用。普通阶段按目标缺口逐快照重试对手一档 IOC。**一个窗口目标可以对应多次发单**。动作 0 要返回已成交量，不沿用前一窗口尚未完成的目标。E7 另见 §10。
+- 复用 [ModelSignals.get](../development/predict/method/signal_twap/provider.py) 的精确时点查询。公共代码按六期限逐项取值，返回原始 ticks、因果掩码和原因。模型的 `matched_ns` 始终为 −1。算法取到的是本时刻的只读数值，不能访问完整日缓存、未来时间戳或标签。主 Oracle 按 §3.2.3 独立生成，[原一档适配器](../development/execution/signals.py) 只用于历史复现。
+- [ScheduledIOC](../development/execution/signal_twap/executor.py) 在 `observe` 的每个新窗口首个有效双边快照更新一次目标，即使有在途订单也会观察。`decide` 只在无活动子单时调用。普通阶段按目标缺口逐快照重试对手一档 IOC。**一个窗口目标可以对应多次发单**。动作 0 要返回已成交量，不沿用前一窗口尚未完成的目标。E7 另见 §10。
 - 公共记录分为窗口目标、下单、实际成交三个层级。窗口记录至少有父单键、时间、窗口、剩余量、已成交、可行 TWAP、掩码、信号、预测来源、连续解、最终目标、动作原因、求解耗时。订单状态及成交从模拟器结束结果读取，严禁当作当前策略输入。
 
 ### 2.2 现有文件整理与兼容验收
@@ -112,12 +112,12 @@ choose_target(state, scheduled, now) -> (target_quantity, diagnostics)
 | `experiment.py`、`signals.py` 既含特定实验逻辑又被预测与报告引用 | 按实际调用关系拆分，跨方法部分归 `common/`，Oracle 专用逻辑归对应实验 | 旧 provider 和报告导入可用，普通回放不依赖未来标签 |
 | `reporting.py`、`sweep_analysis.py`、`local_analysis.py` 平铺且名称相近 | 随所属实验归到对应轮次，阅读报告与图片仍发布到 `development/report/` | 核验父单、统计口径、图表来源和旧报告链接 |
 | `tests/test_sweep.py`、`tests/test_local.py` 混有登记和选参检查 | 保留历史入口，后续把轮次专用测试随对应实验整理，公共合同测试留在 `tests/` | 比较发现的测试名集合，防止漏测或同一文件运行两次 |
-| `execution/README.md` 仅描述早期 Oracle 实验 | 因旧冻结清单引用，原文保留。现行索引见 [开发目录](development/README.md) 和本节 | 不覆盖历史说明，不把旧命令标为第八轮入口 |
+| `execution/README.md` 仅描述早期 Oracle 实验 | 因旧冻结清单引用，原文保留。现行索引见 [开发目录](../development/README.md) 和本节 | 不覆盖历史说明，不把旧命令标为第八轮入口 |
 | 历史 `runs/` 体量大，含同名源码和失败记录 | 不搬动、不清理。新运行只显式登记所需源码和依赖，排除旧运行、兼容别名、字节码、临时目录 | 新清单无重复实体；保留旧路径、快照、回执及失败证据 |
 
 迁移验证在项目根执行 `python -m unittest discover -s development/execution/tests`，另用 `python -m unittest discover -s development/execution/signal_twap/tests` 检查直属入口。两次是兼容性复核，不能相加作为不同测试。同步时保留相对链接，先校验新目标再切换旧路径。逐项核对原文件 SHA-256、旧路径解析、基线行为和新旧入口可用性；历史快照与当前工作副本已有的版本差异应单列，禁止改旧 manifest 消除差异。
 
-**历史复现注意事项**　早期运行 `oracle_twap_20261205_02` 的 `experiment.py` 和 `method/signal_twap/executor.py` 在此次整理前已与当前工作副本版本不同。已核对该运行 [source 快照](development/execution/runs/oracle_twap_20261205_02/source/development/execution/) 中的两个文件与其 [manifest](development/execution/runs/oracle_twap_20261205_02/manifest.json) 一致。复核该次运行请使用对应快照。兼容链接仅维持旧路径可访问，不能替换版本校验。
+**历史复现注意事项**　早期运行 `oracle_twap_20261205_02` 的 `experiment.py` 和 `method/signal_twap/executor.py` 在此次整理前已与当前工作副本版本不同。已核对该运行 [source 快照](../development/execution/runs/oracle_twap_20261205_02/source/development/execution/) 中的两个文件与其 [manifest](../development/execution/runs/oracle_twap_20261205_02/manifest.json) 一致。复核该次运行请使用对应快照。兼容链接仅维持旧路径可访问，不能替换版本校验。
 
 ## 3. 数据、信号与回放合同
 
@@ -135,7 +135,7 @@ choose_target(state, scheduled, now) -> (target_quantity, diagnostics)
 
 ### 3.2 三类信号的选择依据与真实模型清单
 
-**主实验采用第一轮预测验证集选出的配置。** 在 [2025 上半年逐模型指标](development/predict/runs/shared/decoupled_20261205_03/prediction_model_validation_metrics.csv) 中去除一档的等价 λ，六期限汇总列每个配置和种子只计一次。Ridge 直接比较，MLP 对三个种子的六期限标准化 MSE 取算术平均，再在各品种、各家族内部取最小值。已重新核对全部可用输入组和 λ，与 [report1 的选参记录](development/report/report1.md) 一致。
+**主实验采用第一轮预测验证集选出的配置。** 在 [2025 上半年逐模型指标](../development/predict/runs/shared/decoupled_20261205_03/prediction_model_validation_metrics.csv) 中去除一档的等价 λ，六期限汇总列每个配置和种子只计一次。Ridge 直接比较，MLP 对三个种子的六期限标准化 MSE 取算术平均，再在各品种、各家族内部取最小值。已重新核对全部可用输入组和 λ，与 [report1 的选参记录](../development/report/report1.md) 一致。
 
 | 品种 | 主信号 | 输入组 | λ | 维度 | 2025H1 标准化 MSE | 训练行数 |
 |---|---|---|---:|---:|---:|---:|
@@ -146,7 +146,7 @@ choose_target(state, scheduled, now) -> (target_quantity, diagnostics)
 
 IM 的 E5 只有一档，λ 全部等价。IM 的 E3 MLP 验证均值 0.762095784 与 E5 很接近，仍执行事先的选择。ETF 的 Ridge、MLP 使用相同列但档位权重不同，比较的是历史选定的整套预测流程。2026 的事后最低点不参与改选。第六轮另有自己的模型、选参和留存流程，本轮不依赖其候选或重新训练已释放模型。
 
-**实体核查**　原运行环境中的 [models_frozen.json](development/predict/runs/shared/decoupled_20261205_03/models_frozen.json) 与本地 SHA-256 均为 `5fc931f8a26dd564595e1a6d4935e5e0d834f89d6de2bf017de3ef51805430ea`。下表按种子顺序 0、1、2 列 MLP 信息。已只读核对 16 个实体的 complete.json 与其中列出的文件哈希。指纹前缀用于查阅，正式入口必须比对全部 64 位并实际重载。
+**实体核查**　原运行环境中的 [models_frozen.json](../development/predict/runs/shared/decoupled_20261205_03/models_frozen.json) 与本地 SHA-256 均为 `5fc931f8a26dd564595e1a6d4935e5e0d834f89d6de2bf017de3ef51805430ea`。下表按种子顺序 0、1、2 列 MLP 信息。已只读核对 16 个实体的 complete.json 与其中列出的文件哈希。指纹前缀用于查阅，正式入口必须比对全部 64 位并实际重载。
 
 | 用途 | 品种/输入 | Ridge α | MLP 最佳轮 / 实际停止轮 | Ridge 与三个 MLP 的 complete 指纹前 12 位 |
 |---|---|---:|---|---|
@@ -159,23 +159,23 @@ IM 的 E5 只有一档，λ 全部等价。IM 的 E3 MLP 验证均值 0.76209578
 
 #### 3.2.1 行情、输入和标签
 
-1. [市场读取器](development/predict/common/market.py) 按 int64 纳秒和 seq 排序，重复时点保留最后 seq。IM 校验原一档，ETF 主实验校验原五档。有效盘口要求有限、价格和数量为正、买一不高于卖一、深档有序。IM 相邻快照间隔超过 2 秒、ETF 超过 4 秒、无效盘口、午休或换约都会打断历史。需要连续 60 秒历史和有效相邻更新。父单到达前的历史可预热。
-2. [特征](development/predict/common/features.py) 保持五块顺序 [当前,5,15,30,60 秒]。每块前三列为价差 ticks、log1p(买一量/lot)、log1p(卖一量/lot)。E5 加一档 Imbalance、OFI，5×5=25；E6 加五档 Imbalance 再加五档 OFI，5×13=65；旧 E3 只加一档 OFI，5×4=20。
+1. [市场读取器](../development/predict/common/market.py) 按 int64 纳秒和 seq 排序，重复时点保留最后 seq。IM 校验原一档，ETF 主实验校验原五档。有效盘口要求有限、价格和数量为正、买一不高于卖一、深档有序。IM 相邻快照间隔超过 2 秒、ETF 超过 4 秒、无效盘口、午休或换约都会打断历史。需要连续 60 秒历史和有效相邻更新。父单到达前的历史可预热。
+2. [特征](../development/predict/common/features.py) 保持五块顺序 [当前,5,15,30,60 秒]。每块前三列为价差 ticks、log1p(买一量/lot)、log1p(卖一量/lot)。E5 加一档 Imbalance、OFI，5×5=25；E6 加五档 Imbalance 再加五档 OFI，5×13=65；旧 E3 只加一档 OFI，5×4=20。
 3. 第 j 档买卖价为 B、A，量为 b、a，前一快照用下标 prev。Imbalance=(b−a)/(b+a)。单次 OFI=1[B≥Bprev]b−1[B≤Bprev]bprev−1[A≤Aprev]a+1[A≥Aprev]aprev。历史块对状态量按盘口持续时间积分求均值，对 OFI 在 (t−h,t] 求和。禁止从模拟器压缩盘口重建深档特征。
-4. [标签](development/predict/common/labels.py) 为 yₕ=(m(τₕ)−m(t))/tick。τₕ 取同一段内首个 ≥t+h 的快照，不跳过无效点寻找更有利的价格。原始六期限按 §3.3 顺序，[冻结容差](development/predict/runs/shared/decoupled_20261205_03/alignment_policy.json) 分别为 IM [0.1,0.2,0.4,0.8,1,1] 秒、ETF [0.3,0.6,1.2,2.4,3.082,3.080] 秒。容差等号有效。
-5. [旧训练样本](development/predict/common/dataset.py) 要求全部输入组和六标签共同有效。仅训练期按上午、下午各 1,000 个等时长分箱，每非空箱随机取一条，少于 1,000 行时全部保留。随机源为 [0,品种编号,YYYYMMDD,时段编号]，IM=0、ETF=1。验证期用全部共同有效行。**执行推理使用所有因果就绪时点，不得复用该完整标签索引。**
+4. [标签](../development/predict/common/labels.py) 为 yₕ=(m(τₕ)−m(t))/tick。τₕ 取同一段内首个 ≥t+h 的快照，不跳过无效点寻找更有利的价格。原始六期限按 §3.3 顺序，[冻结容差](../development/predict/runs/shared/decoupled_20261205_03/alignment_policy.json) 分别为 IM [0.1,0.2,0.4,0.8,1,1] 秒、ETF [0.3,0.6,1.2,2.4,3.082,3.080] 秒。容差等号有效。
+5. [旧训练样本](../development/predict/common/dataset.py) 要求全部输入组和六标签共同有效。仅训练期按上午、下午各 1,000 个等时长分箱，每非空箱随机取一条，少于 1,000 行时全部保留。随机源为 [0,品种编号,YYYYMMDD,时段编号]，IM=0、ETF=1。验证期用全部共同有效行。**执行推理使用所有因果就绪时点，不得复用该完整标签索引。**
 
 #### 3.2.2 预处理和两个预测器如何训练
 
-- [预处理](development/predict/common/preprocessing.py) 仅训练期拟合逐列 QuantileTransformer，256 个分位点、正态输出、subsample=10,000、random_state=0。变换后 E6 对每块两类深档特征施加 wⱼ=exp(−λ(j−1))。ETF MLP 权重约为 [1,0.548812,0.301194,0.165299,0.090718]，Ridge 全 1。前三列和一档 E3/E5 不衰减。推理只施加一次权重。
+- [预处理](../development/predict/common/preprocessing.py) 仅训练期拟合逐列 QuantileTransformer，256 个分位点、正态输出、subsample=10,000、random_state=0。变换后 E6 对每块两类深档特征施加 wⱼ=exp(−λ(j−1))。ETF MLP 权重约为 [1,0.548812,0.301194,0.165299,0.090718]，Ridge 全 1。前三列和一档 E3/E5 不衰减。推理只施加一次权重。
 - 每品种每期限 zₕ=(yₕ−μₕ)/σₕ。μ、σ 仅用训练样本，总体标准差 ddof=0，常量列尺度取 1。验证指标为所有样本、六列的标准化误差平方均值。执行时按保存尺度做逆变换得到 ticks，再由执行器乘方向符号。
-- [Ridge](development/predict/method/ridge/model.py) 为带截距的六输出线性回归，目标 ‖Z−XW−b‖²_F+α‖W‖²_F，截距不罚。候选为 {20} 并 {Nρ，ρ∈[10⁻⁶,10⁻⁵,10⁻⁴,10⁻³,10⁻²]}，去重后逐一训练，验证损失相同选大 α。IM 主模型与 ETF 主模型均选 N×0.01。不要将这里的 α 用作执行价值回归的 α。
-- [MLP](development/predict/method/mlp/model.py) 为 Linear(d,64) → ReLU → Linear(64,32) → ReLU → Linear(32,6)。三层均有偏置，输出线性，无 Dropout、无 BatchNorm。参数量 64d+2,342，IM E5 为 3,942，ETF E6 为 6,502。输入与网络 float32，六输出等权 MSE。AdamW 学习率 0.001、β=(0.9,0.999)、ε=1e−8，矩阵权重衰减 1e−4、偏置 0。每轮 randperm 无放回打乱，batch=2,048，保留尾批，最多 50 轮。每轮评估完整验证集，严格改善才保存，连续 5 轮无改善停止，恢复最佳轮。固定 Python、NumPy、PyTorch、CUDA 种子 0/1/2，启用确定性算法，禁用 TF32 与 cuDNN benchmark。三个 checkpoint 独立回放，禁止平均预测或按收益挑种子。
-- [推理](development/predict/common/training.py) 复用 Predictor，CPU 单线程、eval、无梯度，建议 8,192 行一批。对原共同样本核验原预测或重算逐期限指标，分开记录 Ridge 与 MLP 误差。重载同批与单行推理的 ticks 最大绝对差分别要求 ≤1e−10、≤1e−5，报告取整或动作阈值两侧分歧。原始配置见 [first_round_training.json](development/predict/configs/first_round_training.json)。
+- [Ridge](../development/predict/method/ridge/model.py) 为带截距的六输出线性回归，目标 ‖Z−XW−b‖²_F+α‖W‖²_F，截距不罚。候选为 {20} 并 {Nρ，ρ∈[10⁻⁶,10⁻⁵,10⁻⁴,10⁻³,10⁻²]}，去重后逐一训练，验证损失相同选大 α。IM 主模型与 ETF 主模型均选 N×0.01。不要将这里的 α 用作执行价值回归的 α。
+- [MLP](../development/predict/method/mlp/model.py) 为 Linear(d,64) → ReLU → Linear(64,32) → ReLU → Linear(32,6)。三层均有偏置，输出线性，无 Dropout、无 BatchNorm。参数量 64d+2,342，IM E5 为 3,942，ETF E6 为 6,502。输入与网络 float32，六输出等权 MSE。AdamW 学习率 0.001、β=(0.9,0.999)、ε=1e−8，矩阵权重衰减 1e−4、偏置 0。每轮 randperm 无放回打乱，batch=2,048，保留尾批，最多 50 轮。每轮评估完整验证集，严格改善才保存，连续 5 轮无改善停止，恢复最佳轮。固定 Python、NumPy、PyTorch、CUDA 种子 0/1/2，启用确定性算法，禁用 TF32 与 cuDNN benchmark。三个 checkpoint 独立回放，禁止平均预测或按收益挑种子。
+- [推理](../development/predict/common/training.py) 复用 Predictor，CPU 单线程、eval、无梯度，建议 8,192 行一批。对原共同样本核验原预测或重算逐期限指标，分开记录 Ridge 与 MLP 误差。重载同批与单行推理的 ticks 最大绝对差分别要求 ≤1e−10、≤1e−5，报告取整或动作阈值两侧分歧。原始配置见 [first_round_training.json](../development/predict/configs/first_round_training.json)。
 
 #### 3.2.3 Oracle 怎样进入每一种方法
 
-**三类信号使用同一外部接口。** 主实验的就绪判定参照 [第二轮因果推理流程](development/predict/method/model_executor/pipeline.py) 的原档位 kernel 和 feature_matrix。旧 [signal_twap/provider.py](development/predict/method/signal_twap/provider.py) 的 inputs 会先裁成一档且只构造 E3/E5，不能直接送入 ETF E6。新增适配只在第八轮执行侧实现。先提交普通预测及其身份，再用独立离线对象生成 Oracle。
+**三类信号使用同一外部接口。** 主实验的就绪判定参照 [第二轮因果推理流程](../development/predict/method/model_executor/pipeline.py) 的原档位 kernel 和 feature_matrix。旧 [signal_twap/provider.py](../development/predict/method/signal_twap/provider.py) 的 inputs 会先裁成一档且只构造 E3/E5，不能直接送入 ETF E6。新增适配只在第八轮执行侧实现。先提交普通预测及其身份，再用独立离线对象生成 Oracle。
 
 | 输入 | 允许看见的内容 | 哪些期限能用 | 缺失处理 |
 |---|---|---|---|
@@ -196,7 +196,7 @@ IM 的 E5 只有一档，λ 全部等价。IM 的 E3 MLP 验证均值 0.76209578
 | IM | 5 / 1 / 5 | 0.2 | 一档 | 1,2,4,8,16,32 | 32 / 2 / 4 秒 |
 | ETF | 1,000,000 / 100 / 1,000,000 | 0.001 | 五档 | 3,6,12,24,48,96 | 96 / 6 / 12 秒 |
 
-首批仅 B。两品种都是 16 个名义窗口，前 14 个可更新，末 2 个固定收尾。A 周期、其他输入组和新信号源留给单独扩展。沿用 [evaluate.py](evaluate.py) 的 `load_day → build → simulate → measure`，每 5 分钟、跳过开盘 5 分钟、双方向。名义起点 t₀，截止 D=t₀+T，实际到达不顺延。报撤延迟各 500ms，在达到延迟后的首条快照处理。ETF 约 3 秒快照，不能按 500ms 连续成交。单活动或在途子单，收尾按原最深可见对手价 sweep，撤单未生效前不能绕过旧单。
+首批仅 B。两品种都是 16 个名义窗口，前 14 个可更新，末 2 个固定收尾。A 周期、其他输入组和新信号源留给单独扩展。沿用 [evaluate.py](../evaluate.py) 的 `load_day → build → simulate → measure`，每 5 分钟、跳过开盘 5 分钟、双方向。名义起点 t₀，截止 D=t₀+T，实际到达不顺延。报撤延迟各 500ms，在达到延迟后的首条快照处理。ETF 约 3 秒快照，不能按 500ms 连续成交。单活动或在途子单，收尾按原最深可见对手价 sweep，撤单未生效前不能绕过旧单。
 
 每个策略、父单、撮合独立初始化。保护原显示量消耗、队列、成交和截止估值语义。未成交量按最后有效对手价估值，不能计为完成。历史回放缺少内生冲击，规模惩罚是策略假设。queue、cross 分别实跑，纯 IOC 要求动作与成本一致，存在 GTC 的 E7 分开解释。
 
@@ -569,7 +569,7 @@ development/execution/runs/<RUN_ID>/
 
 | 研究线 | 理论依据 | 可参考的公开实现及用途 |
 |---|---|---|
-| E1、E5、E6 | [McAuliffe 等，Model Predictive Control For Trade Execution，§2–4](https://arxiv.org/abs/2603.28898)，[项目存档](development/wiki/2026_mcauliffe_model_predictive_control_for_trade_execution_arxiv_2603.28898v1.pdf) | [CVXPortfolio 多期示例](https://github.com/cvxgrp/cvxportfolio/blob/master/examples/multiperiod_tcost.py) 借鉴滚动规划，[策略价值评估](https://github.com/dennybritz/reinforcement-learning/blob/master/DP/Policy%20Evaluation%20Solution.ipynb) 借鉴固定策略续值。两者均非该论文官方复现 |
+| E1、E5、E6 | [McAuliffe 等，Model Predictive Control For Trade Execution，§2–4](https://arxiv.org/abs/2603.28898)，[项目存档](../development/wiki/2026_mcauliffe_model_predictive_control_for_trade_execution_arxiv_2603.28898v1.pdf) | [CVXPortfolio 多期示例](https://github.com/cvxgrp/cvxportfolio/blob/master/examples/multiperiod_tcost.py) 借鉴滚动规划，[策略价值评估](https://github.com/dennybritz/reinforcement-learning/blob/master/DP/Policy%20Evaluation%20Solution.ipynb) 借鉴固定策略续值。两者均非该论文官方复现 |
 | E2 | [Lehalle 与 Neuman，Incorporating Signals into Optimal Trading](https://arxiv.org/abs/1704.00847) | Jaimungal 的 [冲击模型](https://gist.github.com/sebjai/f87146f994cd5a115b123613ac5bece8) 与 [短期预测](https://gist.github.com/sebjai/efbf9a8bad51e2ba4a91f1c9361ded08) |
 | E3 | [Yam 与 Zhou，Optimal Liquidation of Child Limit Orders](https://research.cuhk.edu.hk/en/publications/optimal-liquidation-of-child-limit-orders-2/) | [Longstaff–Schwartz](https://github.com/luphord/longstaff_schwartz) 仅借鉴回归估计继续价值，原例为期权 |
 | E4 | [Bertsimas 与 Lo，Optimal Control of Execution Costs](https://www.sciencedirect.com/science/article/pii/S1386418197000128) | [PyMDPtoolbox 的 FiniteHorizon](https://github.com/sawcordwell/pymdptoolbox/blob/master/src/mdptoolbox/mdp.py) 借鉴有限时域反向递推 |

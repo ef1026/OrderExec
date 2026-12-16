@@ -78,7 +78,7 @@ def freeze(run):
         for n,h in previous[key].items():assert sha(ROOT/n)==h,n
     assert read(ROOT/SOURCE/'complete.json')['status']=='complete'
     dependencies=list(previous['sources'])
-    dependencies += ['plan5.md','development/execution/local_run.py','development/execution/local_analysis.py',
+    dependencies += ['plan/plan5.md','development/execution/local_run.py','development/execution/local_analysis.py',
                      'development/execution/tests/test_local.py']
     sources={n:sha(ROOT/n) for n in sorted(set(dependencies))}
     protected={str(p.relative_to(ROOT)):sha(p) for p in (ROOT/'development/report').glob('report*.md')}

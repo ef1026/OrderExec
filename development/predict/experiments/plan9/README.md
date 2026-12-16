@@ -1,6 +1,6 @@
 # 第九轮季度样本外预测
 
-[研究方案](../../../../plan9.md) · [预测接口](../../run_plan9.py) · [调度与恢复](../../../execution/experiments/plan9/README.md) · [研究报告](../../../report/plan09/README.md)
+[研究方案](../../../../plan/plan9.md) · [预测接口](../../run_plan9.py) · [调度与恢复](../../../execution/experiments/plan9/README.md) · [研究报告](../../../report/plan09/README.md)
 
 | 环节 | 文件 |
 |---|---|

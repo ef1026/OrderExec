@@ -6,6 +6,6 @@
 
 [图表](figures/)
 
-[研究方案](../../../plan3.md) · [相关程序](../tools/plan3/)
+[研究方案](../../../plan/plan3.md) · [相关程序](../tools/plan3/)
 
 [全部报告](../README.md)

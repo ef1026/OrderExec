@@ -14,7 +14,7 @@ PREDICT=Path('development/predict/runs')
 
 
 def files():
-    fileset = {Path(x) for x in ('plan9.md','plan9_run.md','plan8.md','evaluate.py','algos.py')}
+    fileset = {Path(x) for x in ('plan/plan9.md','plan/plan9_run.md','plan/plan8.md','evaluate.py','algos.py')}
     fileset.update((BASE/'signals.py',BASE/'experiment.py',BASE/'experiments/plan8/analysis.py'))
     for folder in ('common','tests','experiments/plan9',*METHODS,*PPO):
         fileset.update(p for p in (BASE/folder).rglob('*')

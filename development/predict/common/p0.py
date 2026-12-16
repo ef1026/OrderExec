@@ -40,7 +40,7 @@ def write_csv(path, rows):
 
 
 def code_hashes(root):
-    paths = [root / n for n in ("AGENTS.md", "plan1.md", "plan2.md", "proposal.md", "algos.py", "evaluate.py", "requirements.txt")]
+    paths = [root / n for n in ("AGENTS.md", "plan/plan1.md", "plan/plan2.md", "algos.py", "evaluate.py", "requirements.txt")]
     dev = root / "development"
     paths += [p for p in dev.rglob("*") if p.is_file()
               and p.suffix in (".py", ".json", ".txt", ".md")

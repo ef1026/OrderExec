@@ -63,7 +63,7 @@ def freeze(run):
                     registry.append({**base, 'strategy': f"{symbol}_{scheme}_{m['group']}_{m['method']}_s{m['seed']}",
                         'kind': 'model', **{k: m[k] for k in ('model_id', 'group', 'method', 'seed', 'registered_lambda')}})
     assert len(registry) == len({r['strategy'] for r in registry}) == 40
-    sources = [ROOT/'algos.py', ROOT/'evaluate.py', ROOT/'plan3.md', ROOT/config['alignment_policy'],
+    sources = [ROOT/'algos.py', ROOT/'evaluate.py', ROOT/'plan/plan3.md', ROOT/config['alignment_policy'],
                ROOT/MODEL_SOURCE/'models_frozen.json', ROOT/SOURCE/'manifest.json', ROOT/SOURCE/'selected.json']
     for relative in ('development/execution', 'development/predict'):
         sources += [p for p in (ROOT/relative).rglob('*.py') if 'runs' not in p.relative_to(ROOT/relative).parts]

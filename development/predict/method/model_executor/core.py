@@ -43,7 +43,7 @@ def registry():
     return rows
 
 def code_hashes():
-    paths = [ROOT/'algos.py',ROOT/'evaluate.py',ROOT/'requirements.txt',ROOT/'plan2.md',
+    paths = [ROOT/'algos.py',ROOT/'evaluate.py',ROOT/'requirements.txt',ROOT/'plan/plan2.md',
              ROOT/'development/predict/configs/model_execution.json',ROOT/'development/predict/run_execution.py']
     # Reporting is downstream only and excluded from execution freeze.
     for base in ('common','method/ridge','method/mlp','method/oracle_executor','method/model_executor'):

@@ -4,7 +4,7 @@
 
 **固定四套执行参数，保留 A／B 两种时间设置，复用 16 个已训练模型，运行 32 个模型策略，与 4 个 Oracle、4 个匹配 TWAP 比较。** 本轮回答：真实预测能否降低执行成本，能保留多少 Oracle 收益，以及 A 的优势能否延续到真实预测。
 
-本计划承接 [研究提案](proposal2.md)、[Oracle 实验结果](development/report/report2.md) 和 [已冻结的执行约定](development/execution/README.md)。[plan1.md](plan1.md)、[plan2.md](plan2.md) 及 [report1.md](development/report/report1.md) 作为历史来源，不将原 120 秒任务与本轮 32／96 秒任务直接相减。本文规定新的模型接入范围，取代 proposal2 中“第二阶段尚未启动”的范围限制；历史实验及其冻结文件保持只读。
+本计划承接 [Oracle 实验结果](../development/report/report2.md) 和 [已冻结的执行约定](../development/execution/README.md)。[plan1.md](plan1.md)、[plan2.md](plan2.md) 及 [report1.md](../development/report/report1.md) 作为历史来源，不将原 120 秒任务与本轮 32／96 秒任务直接相减。本文规定新的模型接入范围，取代早期提案中“第二阶段尚未启动”的范围限制；历史实验及其冻结文件保持只读。
 
 **本次仅创建计划，不启动实现、推理、训练或回测。** 用户后续指派执行本计划时，可依次完成准备、实现、验收、小规模试运行、正式回放和报告；若只指定一个阶段，则实施该阶段及必要前置工作。执行前阅读根目录 AGENTS.md 和本文。
 

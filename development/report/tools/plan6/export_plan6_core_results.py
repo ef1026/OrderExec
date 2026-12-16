@@ -225,7 +225,7 @@ def main():
         'core_scope_source_manifest':read(scope/'source_manifest.json'),
         'final_scope_source_manifest':read(final_scope/'source_manifest.json'),
         'retention_policy':read(run/'retention/policy.json'),'selection_requires_original_core_receipts':True,
-        'original_registry_sha256':sha(run/'registry.json'),'current_plan_sha256':sha(root/'plan6.md'),
+        'original_registry_sha256':sha(run/'registry.json'),'current_plan_sha256':sha(root/'plan/plan6.md'),
         'frozen_plan_sha256':sha(run/'plan6_snapshot.md'),'seed_alone_does_not_guarantee_cross_environment_bitwise_reproduction':True})
     new_json(output/'complete.json',{'passed':True,'core_groups':162,'supplemental_groups':24,'final_groups':14,
         'original_registry_groups':len(original),'not_requested_original_groups':len(original)-186,

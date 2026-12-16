@@ -50,7 +50,7 @@ def threads():
 
 
 def files():
-    paths = [Path('plan8.md'), Path('evaluate.py'),Path('algos.py'),BASE/'signals.py',BASE/'experiment.py',
+    paths = [Path('plan/plan8.md'), Path('evaluate.py'),Path('algos.py'),BASE/'signals.py',BASE/'experiment.py',
              PREDICT/'method/mlp/model.py',PREDICT/'method/ridge/model.py',
              PREDICT/'configs/first_round_training.json',
              Path('development/maintenance/reconstruct_legacy_prediction.py'),

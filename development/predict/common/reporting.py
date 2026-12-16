@@ -105,12 +105,12 @@ def report(root, run_id):
                 assert (folder/required).exists()
         checked(f"B/C {split} 两品种双撮合三策略严格配对", complete)
     protected = read_json(out/"code_manifest.json")
-    for name in ("algos.py", "evaluate.py", "requirements.txt", "proposal.md"):
+    for name in ("algos.py", "evaluate.py", "requirements.txt", "plan/plan1.md"):
         assert sha(Path(root)/name)==protected[name]
     data_files = read_json(out/"data_manifest.json")["files"]
     for entry in data_files:
         assert sha(Path(root)/entry["path"])==entry["sha256"]
-    checked("原代码与全部原始行情未改", {"parquet_files": len(data_files), "protected_code": ["algos.py", "evaluate.py", "requirements.txt", "proposal.md"]})
+    checked("原代码与全部原始行情未改", {"parquet_files": len(data_files), "protected_code": ["algos.py", "evaluate.py", "requirements.txt", "plan/plan1.md"]})
     for gate in ("p0_pass.json", "tests_pass.json", "smoke_pass.json", "models_frozen.json", "execution_frozen.json", "formal_stage_frozen.json"):
         assert (out/gate).exists()
         checked(gate, {"sha256": sha(out/gate)})

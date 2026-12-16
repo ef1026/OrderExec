@@ -1,6 +1,6 @@
 # Oracle 驱动的 TWAP 数量优化
 
-依据 `proposal2.md`，当前只运行 100 个 Oracle＋4 个 TWAP，不加载预测模型。
+短窗口 Oracle 实验只运行 100 个 Oracle＋4 个 TWAP，不加载预测模型。
 新文件位于用户指定的 `development/execution/`；原始数据、预测产物、根目录模拟器与历史报告保持原状。
 
 ## 执行前冻结的实现约定

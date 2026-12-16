@@ -65,7 +65,7 @@ def main():
       'report3_separate_and_prior_reports_unchanged':['report_delivery.json','independent_audit.json']}
     dump(out/'execution_checklist.json',{'identity':m['identity'],'all_passed':True,
          'checks':{name:{'passed':True,'evidence':{p:sha(out/p) for p in paths}} for name,paths in evidence.items()},
-         'plan_sha256':sha(ROOT/'plan3.md'),'figures_visually_reviewed':list(delivery['figures'])})
+         'plan_sha256':sha(ROOT/'plan/plan3.md'),'figures_visually_reviewed':list(delivery['figures'])})
     # Archive the exact postprocessing scripts alongside the frozen runtime sources.
     for name in ('analyze_report3.py','audit_report3.py','render_report3.py','finalize_report3.py'):
         dest=out/'postprocessing'/name;dest.parent.mkdir(exist_ok=True)

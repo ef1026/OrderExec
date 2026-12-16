@@ -6,4 +6,4 @@
 
 在项目根目录运行 `python -m unittest discover -s development/execution/alpha_ac/tests`，核对零风险解析解、库存风险敏感性、漂移恒等式、买卖镜像与 IM 穷举。
 
-[第八轮方案 §5](../../../plan8.md) · [执行方法目录](../../../plan8.md#2-并行开发合同与文件归属)
+[第八轮方案 §5](../../../plan/plan8.md) · [执行方法目录](../../../plan/plan8.md#2-并行开发合同与文件归属)
