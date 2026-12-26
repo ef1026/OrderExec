@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410"
+     role="img" aria-labelledby="title desc" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <title id="title">黄金期货纸面撮合 · PPO 与 TWAP 同信号对照</title>
+  <desc id="desc">资金 500 万元。PPO 较 TWAP 节省 400 元，单边节省 0.27 bps，平均每手节省 1.05 tick。16 对母单中 10 对成本更低、2 对持平、4 对更高，不高于 TWAP 的占 75.0%。19 手中有 4 手被动、3 手近似被动、12 手主动，含近似被动的被动成交率为 36.8%。</desc>
+
+  <rect x="1" y="1" width="958" height="408" rx="14" fill="#fff" stroke="#d8e1e9" stroke-width="2"/>
+  <path d="M14 0H946Q960 0 960 14V68H0V14Q0 0 14 0Z" fill="#132c40"/>
+  <g font-weight="700">
+    <rect x="32" y="17" width="52" height="34" rx="6" fill="#f5ce7c"/>
+    <text x="58" y="41" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#132c40">AU</text>
+    <text x="100" y="42" font-size="23" fill="#fff">黄金期货 · PPO 纸面撮合</text>
+  </g>
+  <text x="926" y="41" text-anchor="end" font-size="19" fill="#f2f6fa">资金 500 万元</text>
+
+  <path d="M320 98V184M640 98V184M34 212H926" stroke="#d8e1e9" stroke-width="1.5"/>
+  <g text-anchor="middle" fill="#132c40">
+    <g font-size="19" fill="#43586b">
+      <text x="160" y="116">单边滑点节省</text>
+      <text x="480" y="116">平均每手节省</text>
+      <text x="800" y="116">较 TWAP 合计节省</text>
+    </g>
+    <g font-size="46" font-weight="700">
+      <text x="160" y="174" font-family="Arial,sans-serif">0.27<tspan font-size="24"> bps</tspan></text>
+      <text x="480" y="174" font-family="Arial,sans-serif">1.05<tspan font-size="24"> tick</tspan></text>
+      <text x="800" y="174" fill="#007769"><tspan font-family="Arial,sans-serif">400</tspan><tspan font-size="24"> 元</tspan></text>
+    </g>
+  </g>
+
+  <g fill="#20394e" font-size="19" font-weight="600">
+    <text x="34" y="256">成本不高于 TWAP</text>
+    <text x="34" y="345">被动成交率</text>
+  </g>
+  <g font-size="17" fill="#52687b">
+    <text x="34" y="286">12 / 16 对母单</text>
+    <text x="34" y="375">7 / 19 手（含近似）</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#132c40">
+    <text x="926" y="272">75.0%</text>
+    <text x="926" y="361">36.8%</text>
+  </g>
+
+  <!-- 每格代表一对母单，按成本比较结果分组。 -->
+  <g fill="none" stroke-width="21" stroke-dasharray="35 3">
+    <path d="M214 249h380" stroke="#078577"/>
+    <path d="M594 249h76" stroke="#85cdc1"/>
+    <path d="M670 249h152" stroke="#c9d5df"/>
+  </g>
+  <!-- 每格代表一手，按 PPO 成交类型分组。 -->
+  <g fill="none" stroke-width="21" stroke-dasharray="29 3">
+    <path d="M214 338h128" stroke="#078577"/>
+    <path d="M342 338h96" stroke="#85cdc1"/>
+    <path d="M438 338h384" stroke="#c9d5df"/>
+  </g>
+  <g font-size="17" fill="#43586b">
+    <rect x="214" y="274" width="12" height="12" rx="2" fill="#078577"/>
+    <text x="234" y="287">更低 10 对</text>
+    <rect x="420" y="274" width="12" height="12" rx="2" fill="#85cdc1"/>
+    <text x="440" y="287">持平 2 对</text>
+    <rect x="640" y="274" width="12" height="12" rx="2" fill="#c9d5df"/>
+    <text x="660" y="287">更高 4 对</text>
+    <rect x="214" y="363" width="12" height="12" rx="2" fill="#078577"/>
+    <text x="234" y="376">被动 4 手</text>
+    <rect x="420" y="363" width="12" height="12" rx="2" fill="#85cdc1"/>
+    <text x="440" y="376">近似被动 3 手</text>
+    <rect x="640" y="363" width="12" height="12" rx="2" fill="#c9d5df"/>
+    <text x="660" y="376">主动 12 手</text>
+  </g>
+</svg>
